@@ -59,6 +59,23 @@ describe("computeStats", () => {
     expect(s.seen).toEqual({ count: 3, total: 4 });
   });
 
+  it("新しいルールの回答は、自信度ごとの点数表で「得た点・渡した点」を数える", () => {
+    const later = (cardId: number, correct: boolean, bet: number): AnswerRecord => ({
+      ...a(cardId, "guesser", correct, bet),
+      answeredAt: "2027-01-05T00:00:00Z",
+    });
+    const s = computeStats(
+      {
+        answers: [later(1, true, 3), later(2, false, 3), later(3, false, 2), later(4, true, 1), a(1, "guesser", false, 3)],
+        games: [],
+        seenCount: 0,
+      },
+      cards,
+    );
+    // 得た点: 自信大あり当たり3 + 自信無し当たり1 / 渡した点: 自信大あり外れ7 + 自信あり外れ3 + 以前のルールの外れ3
+    expect(s.guess).toMatchObject({ pointsWon: 4, pointsLost: 13 });
+  });
+
   it("勝敗と相手ごとの成績を集計する（名前は最新のもの）", () => {
     const games = [
       g("1", true, "p2", "たろう", "2026-11-01"),

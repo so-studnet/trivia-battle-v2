@@ -225,7 +225,7 @@ const SORTS: { key: SortKey; label: string }[] = [
   { key: "answers", label: "回答数" },
   { key: "correctRate", label: "正答率" },
   { key: "pickRate", label: "選ばれやすさ" },
-  { key: "avgBet", label: "平均賭け点" },
+  { key: "avgBet", label: "平均の自信度" },
   { key: "id", label: "ID" },
 ];
 
@@ -336,7 +336,7 @@ function Questions({ rows }: { rows: QuestionRow[] }) {
               <th className="px-3 py-2 text-right">回答</th>
               <th className="px-3 py-2 text-right">正答率</th>
               <th className="px-3 py-2 text-right" title="回答者が「本当」と答えた割合">「本当」と答えた</th>
-              <th className="px-3 py-2 text-right">平均賭け点</th>
+              <th className="px-3 py-2 text-right" title="1 = 自信無し、2 = 自信あり、3 = 自信大あり">平均の自信度</th>
               <th className="px-3 py-2 text-right" title="手札に来たときに出題者が選んだ割合">選ばれやすさ</th>
             </tr>
           </thead>

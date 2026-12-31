@@ -1,6 +1,6 @@
 // プレイヤーの成績の集計（純粋関数）。
 // サーバーからは記録をそのまま受け取り、ジャンルなどの問題の情報と合わせてここで集計する。
-import { type Bet, BETS, GENRES, type Genre, type TriviaCard } from "./game";
+import { type Bet, BETS, GENRES, type Genre, type TriviaCard, betPoints } from "./game";
 
 /** 1問ごとの記録（自分が回答者または出題者だったもの） */
 export interface AnswerRecord {
@@ -92,8 +92,8 @@ export function computeStats(data: StatsData, cards: readonly TriviaCard[]): Sta
     },
     guess: {
       ...rate(guesses.length, guesses.filter((a) => a.correct).length),
-      pointsWon: guesses.filter((a) => a.correct).reduce((s, a) => s + a.bet, 0),
-      pointsLost: guesses.filter((a) => !a.correct).reduce((s, a) => s + a.bet, 0),
+      pointsWon: guesses.filter((a) => a.correct).reduce((s, a) => s + betPoints(a.bet, true, a.answeredAt), 0),
+      pointsLost: guesses.filter((a) => !a.correct).reduce((s, a) => s + betPoints(a.bet, false, a.answeredAt), 0),
     },
     byGenre,
     byBet,
