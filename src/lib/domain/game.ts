@@ -27,7 +27,7 @@ export const BET_TABLE: Record<Bet, { label: string; win: number; lose: number }
  * この時刻より前の回答は、以前のルール（当たっても外れても賭けた点数）で点が入っていた。
  * 成績の「回答で得た点・相手に渡した点」を正しく計算するために使う。
  */
-export const BET_TABLE_SINCE = "2026-12-31T11:45:00Z";
+export const BET_TABLE_SINCE = "2026-12-31T11:00:00Z";
 
 /** その回答で入った点（当たりなら回答者に、外れなら出題者に） */
 export function betPoints(bet: Bet | number, correct: boolean, answeredAt?: string): number {
