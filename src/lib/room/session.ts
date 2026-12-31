@@ -3,6 +3,7 @@
 import { type Action, type DealInfo, reduce, type RuleContext, type TriviaCard } from "@/lib/domain/game";
 import type { StatsData } from "@/lib/domain/stats";
 import {
+  type CardStats,
   type FeedbackInput,
   type LoginResult,
   type Player,
@@ -158,6 +159,10 @@ export class RoomSession {
 
   sendFeedback(input: FeedbackInput): Promise<void> {
     return this.client.sendFeedback(input);
+  }
+
+  getCardStats(cardId: number): Promise<CardStats | null> {
+    return this.client.getCardStats(cardId);
   }
 
   /** ゲームの操作。相手と同時に更新してぶつかったら、最新を読み直してやり直す */

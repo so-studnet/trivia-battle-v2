@@ -1,4 +1,5 @@
 import type { DealInfo, RoomState, Seat } from "@/lib/domain/game";
+import type { AdminDashboard } from "@/lib/domain/admin";
 import type { StatsData } from "@/lib/domain/stats";
 
 export const MAX_NAME_LENGTH = 12;
@@ -23,6 +24,12 @@ export interface Player {
 }
 
 export type LoginResult = { status: "ok"; player: Player } | { status: "new" };
+
+/** みんなの回答の数と正解の数（回答が少ない問題は null） */
+export interface CardStats {
+  answers: number;
+  correct: number;
+}
 
 export interface FeedbackInput {
   message: string;
@@ -91,6 +98,10 @@ export interface RoomClient {
   /** 自分の成績のもとになる記録 */
   getStats(): Promise<StatsData>;
   sendFeedback(input: FeedbackInput): Promise<void>;
+  /** 問題のみんなの正答率（回答が5回未満なら null） */
+  getCardStats(cardId: number): Promise<CardStats | null>;
+  /** 管理者画面のデータ（メールアドレスは伏せてある） */
+  getAdminDashboard(): Promise<AdminDashboard>;
 }
 
 export function seatOf(room: Room, userId: string | null): Seat | null {

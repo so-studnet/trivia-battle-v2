@@ -182,3 +182,23 @@ describe("フィードバック", () => {
     await expect(f.client.sendFeedback({ message: "x" })).rejects.toMatchObject({ code: "too_many" });
   });
 });
+
+describe("集計", () => {
+  it("みんなの正答率と管理者画面のデータを RPC から受け取る", async () => {
+    const f = fake((name) =>
+      name === "trivia_battle_card_stats"
+        ? { data: { answers: 8, correct: 3 }, error: null }
+        : name === "trivia_battle_admin_dashboard"
+          ? { data: { overview: { players: 2 } }, error: null }
+          : undefined,
+    );
+    expect(await f.client.getCardStats(5)).toEqual({ answers: 8, correct: 3 });
+    expect(f.rpc).toHaveBeenLastCalledWith("trivia_battle_card_stats", { p_card_id: 5 });
+    expect((await f.client.getAdminDashboard()).overview.players).toBe(2);
+  });
+
+  it("回答が少ない問題は null", async () => {
+    const f = fake(() => ({ data: null, error: null }));
+    expect(await f.client.getCardStats(5)).toBeNull();
+  });
+});

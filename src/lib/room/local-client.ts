@@ -2,9 +2,11 @@
 // 同じブラウザの別タブ同士で対戦できる。データは localStorage に保存し、
 // 変更は BroadcastChannel で他のタブに知らせる。ログイン状態はタブごと（sessionStorage）。
 // Supabase 側の RPC（supabase/migrations）と同じ振る舞いになるようにしている。
+import type { AdminDashboard } from "@/lib/domain/admin";
 import { type DealInfo, initialRoomState, normalizeRoomState, type RoomState } from "@/lib/domain/game";
 import type { AnswerRecord, GameRecord, StatsData } from "@/lib/domain/stats";
 import {
+  type CardStats,
   type FeedbackInput,
   type LoginResult,
   type Player,
@@ -34,9 +36,19 @@ interface LocalAnswer {
   cardId: number;
   questionerId: string;
   guesserId: string;
+  guess?: boolean;
   correct: boolean;
   bet: number;
   answeredAt: string;
+}
+
+interface LocalOffer {
+  gameId: string;
+  round: number;
+  cardId: number;
+  questionerId: string;
+  picked: boolean;
+  offeredAt: string;
 }
 
 interface LocalGame {
@@ -57,6 +69,7 @@ export interface LocalDb {
   sessions: Record<string, string>; // token → playerId
   seen: Record<string, Record<string, number>>; // playerId → cardId → 時刻
   answers: Record<string, LocalAnswer>; // `${gameId}:${round}`
+  offers?: Record<string, LocalOffer>; // `${gameId}:${round}:${cardId}`
   games: Record<string, LocalGame>;
   feedback: { message: string; page?: string; playerId: string | null; createdAt: string }[];
 }
@@ -97,10 +110,22 @@ export function recordGame(db: LocalDb, room: Room, now = Date.now()): void {
       cardId: t.cardId,
       questionerId,
       guesserId,
+      guess: t.guess,
       correct: t.correct,
       bet: t.bet,
       answeredAt: new Date(now).toISOString(),
     };
+    // 出題者が選んだときの手札（SQL の trivia_battle_record_offers と同じ）
+    for (const cardId of new Set(t.offered ?? [])) {
+      (db.offers ??= {})[`${g.id}:${t.round}:${cardId}`] ??= {
+        gameId: g.id,
+        round: t.round,
+        cardId,
+        questionerId,
+        picked: cardId === t.cardId,
+        offeredAt: new Date(now).toISOString(),
+      };
+    }
   }
   if (g.phase === "over" && g.winner) {
     db.games[g.id] ??= {
@@ -344,6 +369,15 @@ export class LocalRoomClient implements RoomClient {
     });
   }
 
+  async getCardStats(cardId: number): Promise<CardStats | null> {
+    const list = Object.values(readDb().answers).filter((a) => a.cardId === cardId);
+    return list.length >= 5 ? { answers: list.length, correct: list.filter((a) => a.correct).length } : null;
+  }
+
+  async getAdminDashboard(): Promise<AdminDashboard> {
+    return adminDashboardOf(readDb());
+  }
+
   subscribe(id: string, onChange: (room: Room) => void): () => void {
     const notify = () => {
       const room = readDb().rooms[id];
@@ -363,4 +397,113 @@ export class LocalRoomClient implements RoomClient {
       window.removeEventListener("storage", onStorage);
     };
   }
+}
+
+/** メールアドレスを伏せる（SQL の trivia_battle_mask_email と同じ） */
+export function maskEmail(email: string | null | undefined): string | null {
+  if (!email || !email.includes("@")) return null;
+  const [local, domain] = [email.slice(0, email.indexOf("@")), email.slice(email.indexOf("@") + 1)];
+  return `${local.slice(0, Math.max(Math.min(2, local.length - 1), 1))}***@${domain}`;
+}
+
+const dayOf = (iso: string) => new Date(new Date(iso).getTime() + 9 * 3600_000).toISOString().slice(0, 10);
+
+/** 管理者画面のデータ（SQL の trivia_battle_admin_dashboard と同じ形） */
+export function adminDashboardOf(db: LocalDb, now = Date.now()): AdminDashboard {
+  const answers = Object.values(db.answers);
+  const offers = Object.values(db.offers ?? {});
+  const games = Object.values(db.games);
+  const players = Object.values(db.players);
+  const lastActive = (pid: string) =>
+    answers
+      .filter((a) => a.questionerId === pid || a.guesserId === pid)
+      .reduce<string | null>((m, a) => (!m || a.answeredAt > m ? a.answeredAt : m), null);
+  const active = (days: number) =>
+    players.filter((p) => {
+      const t = lastActive(p.id);
+      return t !== null && new Date(t).getTime() > now - days * 86400_000;
+    }).length;
+
+  const qs = new Map<number, AdminDashboard["questions"][number]>();
+  const q = (cardId: number) => {
+    let v = qs.get(cardId);
+    if (!v) {
+      v = { cardId, answers: 0, correct: 0, guessedTrue: 0, betSum: 0, offered: 0, picked: 0, lastAnsweredAt: null };
+      qs.set(cardId, v);
+    }
+    return v;
+  };
+  for (const a of answers) {
+    const v = q(a.cardId);
+    v.answers++;
+    if (a.correct) v.correct++;
+    if (a.guess) v.guessedTrue++;
+    v.betSum += a.bet;
+    if (!v.lastAnsweredAt || a.answeredAt > v.lastAnsweredAt) v.lastAnsweredAt = a.answeredAt;
+  }
+  for (const o of offers) {
+    const v = q(o.cardId);
+    v.offered++;
+    if (o.picked) v.picked++;
+  }
+
+  const daily = new Map<string, AdminDashboard["daily"][number]>();
+  const d = (day: string) => {
+    let v = daily.get(day);
+    if (!v) {
+      v = { day, games: 0, answers: 0, players: 0, newPlayers: 0 };
+      daily.set(day, v);
+    }
+    return v;
+  };
+  const dayPlayers = new Map<string, Set<string>>();
+  for (const a of answers) {
+    const day = dayOf(a.answeredAt);
+    d(day).answers++;
+    const set = dayPlayers.get(day) ?? new Set();
+    set.add(a.questionerId).add(a.guesserId);
+    dayPlayers.set(day, set);
+  }
+  for (const [day, set] of dayPlayers) d(day).players = set.size;
+  for (const g of games) d(dayOf(g.finishedAt)).games++;
+
+  return {
+    generatedAt: new Date(now).toISOString(),
+    overview: {
+      players: players.length,
+      activePlayers7: active(7),
+      activePlayers30: active(30),
+      games: games.length,
+      answers: answers.length,
+      offers: offers.length,
+      feedback: db.feedback.length,
+      openRooms: Object.values(db.rooms).filter((r) => !r.closed).length,
+    },
+    daily: [...daily.values()].sort((a, b) => (a.day < b.day ? -1 : 1)),
+    questions: [...qs.values()],
+    players: players
+      .map((p) => {
+        const mine = games.filter((g) => g.hostId === p.id || g.guestId === p.id);
+        const guessed = answers.filter((a) => a.guesserId === p.id);
+        const asked = answers.filter((a) => a.questionerId === p.id);
+        return {
+          nickname: p.nickname,
+          email: maskEmail(p.email),
+          games: mine.length,
+          wins: mine.filter((g) => g.winnerId === p.id).length,
+          answers: guessed.length,
+          correct: guessed.filter((a) => a.correct).length,
+          asked: asked.length,
+          fooled: asked.filter((a) => !a.correct).length,
+          seen: Object.keys(db.seen[p.id] ?? {}).length,
+          createdAt: "",
+          lastActiveAt: lastActive(p.id),
+        };
+      })
+      .sort((a, b) => ((b.lastActiveAt ?? "") > (a.lastActiveAt ?? "") ? 1 : -1)),
+    feedback: [...db.feedback].reverse().map((f) => {
+      const p = f.playerId ? db.players[f.playerId] : undefined;
+      return { createdAt: f.createdAt, nickname: p?.nickname ?? null, email: maskEmail(p?.email), message: f.message, page: f.page ?? null };
+    }),
+  };
 }

@@ -155,6 +155,17 @@ describe("ターンの進行", () => {
     expect(s2.game?.hands.A).not.toContain(card);
   });
 
+  it("出題したときの手札（選んだカードも含む）が記録に残る", () => {
+    const s = started("A", 10);
+    const hand = s.game!.hands.A;
+    const r = apply(s, [
+      ["A", { type: "selectCard", cardId: hand[2] }],
+      ["B", { type: "guess", answer: true, bet: 1 }],
+    ]);
+    expect(r.game!.history[0].offered).toEqual(hand);
+    expect(r.game!.history[0].cardId).toBe(hand[2]);
+  });
+
   it("正解なら回答者に、不正解なら出題者に賭けた点が入る", () => {
     const s = started("A", 10);
     const trueCard = s.game!.hands.A.find((id) => id % 2 === 1)!;

@@ -5,10 +5,12 @@
 // - 部屋の操作はすべて trivia_battle_* の RPC で行う
 // - 相手への通知は Realtime Broadcast（「部屋が変わったよ」とだけ送り、受け取った側が読み直す）
 import type { RealtimeChannel, SupabaseClient } from "@supabase/supabase-js";
+import type { AdminDashboard } from "@/lib/domain/admin";
 import type { DealInfo, RoomState } from "@/lib/domain/game";
 import type { StatsData } from "@/lib/domain/stats";
 import { type PlayerRow, type RoomRow, rowToPlayer, rowToRoom, toRoomError } from "./rows";
 import {
+  type CardStats,
   type FeedbackInput,
   type LoginResult,
   type Player,
@@ -171,6 +173,15 @@ export class SupabaseRoomClient implements RoomClient {
     if (res.ok) return;
     const body = (await res.json().catch(() => ({}))) as { error?: string };
     throw toRoomError({ message: body.error ?? `status ${res.status}` });
+  }
+
+  async getCardStats(cardId: number): Promise<CardStats | null> {
+    const data = (await this.call("trivia_battle_card_stats", { p_card_id: cardId })) as CardStats | null;
+    return data && typeof data.answers === "number" ? { answers: data.answers, correct: data.correct } : null;
+  }
+
+  async getAdminDashboard(): Promise<AdminDashboard> {
+    return (await this.call("trivia_battle_admin_dashboard", {})) as AdminDashboard;
   }
 
   /** 相手に「部屋が変わった」と知らせる。届かなくても相手は定期的に読み直すので、失敗は無視する */
