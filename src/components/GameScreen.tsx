@@ -142,7 +142,13 @@ function Phase({
   switch (game.phase) {
     case "select":
       return iAmQuestioner ? (
-        <SelectPhase key={game.round} game={game} onDecide={(cardId) => session.dispatch({ type: "selectCard", cardId })} />
+        <SelectPhase
+          key={game.round}
+          game={game}
+          onDecide={(cardId) => session.dispatch({ type: "selectCard", cardId })}
+          onRedraw={(cardId) => session.dispatch({ type: "redraw", cardId })}
+          onOpeningSwap={(cardIds) => session.dispatch({ type: "openingSwap", cardIds })}
+        />
       ) : (
         <Waiting message={`${opponent}さんが出題する雑学を選んでいます…`} />
       );
@@ -202,46 +208,138 @@ function Waiting({ message }: { message: string }) {
   );
 }
 
-function SelectPhase({ game, onDecide }: { game: Game; onDecide: (cardId: number) => void }) {
-  const [selected, setSelected] = useState<number | null>(null);
+function SelectPhase({
+  game,
+  onDecide,
+  onRedraw,
+  onOpeningSwap,
+}: {
+  game: Game;
+  onDecide: (cardId: number) => void;
+  onRedraw: (cardId: number) => void;
+  onOpeningSwap: (cardIds: number[]) => void;
+}) {
+  const seat = game.questioner;
+  const hand = game.hands[seat];
+  const redrawsLeft = game.redrawsLeft?.[seat] ?? 0;
+  const openingLeft = game.openingLeft?.[seat] ?? 0;
+  const [picked, setPicked] = useState<number | null>(null);
+  const [swapMode, setSwapMode] = useState(false);
+  const [marked, setMarked] = useState<number[]>([]);
+  // 引き直しで手札から消えたカードは選ばれていないことにする
+  const selected = picked !== null && hand.includes(picked) ? picked : null;
+  const marks = marked.filter((id) => hand.includes(id));
+
+  const tap = (id: number) => {
+    if (!swapMode) {
+      setPicked(id);
+      return;
+    }
+    setMarked((m) => (m.includes(id) ? m.filter((x) => x !== id) : m.length < openingLeft ? [...m, id] : m));
+  };
+
   return (
     <section className="flex flex-1 flex-col gap-3">
       <div>
-        <h2 className="text-lg font-black">あなたが出題者です</h2>
+        <h2 className="text-lg font-black">{swapMode ? "入れ替えるカードを選んでください" : "あなたが出題者です"}</h2>
         <p className="text-sm text-muted">
-          相手が間違えそうな雑学を1つ選びましょう。答えはあなたにだけ見えています。選ばなかったカードは手札に残ります。
+          {swapMode
+            ? `${openingLeft}枚まで選べます。入れ替えたカードは、もう配られません。`
+            : "相手が間違えそうな雑学を1つ選びましょう。答えはあなたにだけ見えています。選ばなかったカードは手札に残ります。"}
         </p>
       </div>
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2" role="radiogroup" aria-label="出題する雑学">
-        {game.hands[game.questioner].map((id, i) => {
+
+      {openingLeft > 0 && !swapMode && (
+        <div className="flex items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-primary/5 px-4 py-3" data-testid="opening-swap">
+          <p className="text-sm">
+            <b>試合の最初だけ</b>：手札を{openingLeft}枚まで入れ替えられます
+          </p>
+          <Button variant="outline" className="min-h-10 shrink-0 px-3 text-sm" onClick={() => setSwapMode(true)}>
+            入れ替える
+          </Button>
+        </div>
+      )}
+
+      <div
+        className="grid grid-cols-1 gap-3 sm:grid-cols-2"
+        role={swapMode ? "group" : "radiogroup"}
+        aria-label={swapMode ? "入れ替えるカード" : "出題する雑学"}
+      >
+        {hand.map((id, i) => {
           const card = getCard(id);
           if (!card) return null;
-          const active = selected === id;
+          const active = swapMode ? marks.includes(id) : selected === id;
           return (
             <button
               key={id}
               type="button"
-              role="radio"
+              role={swapMode ? "checkbox" : "radio"}
               aria-checked={active}
-              onClick={() => setSelected(id)}
+              onClick={() => tap(id)}
               style={{ animationDelay: `${i * 0.08}s` }}
               className={`animate-deal flex flex-col items-start gap-2 rounded-2xl border-2 bg-surface p-4 text-left shadow-md transition ${
-                active ? "border-primary ring-4 ring-primary/20" : "border-border hover:border-primary/50"
+                active
+                  ? swapMode
+                    ? "border-false ring-4 ring-false/20 opacity-80"
+                    : "border-primary ring-4 ring-primary/20"
+                  : "border-border hover:border-primary/50"
               }`}
             >
-              <span className="flex flex-wrap gap-1.5">
+              <span className="flex w-full flex-wrap items-center gap-1.5">
                 <TruthBadge isTrue={card.isTrue} />
                 <GenreBadge label={genreLabel(card.genre)} />
+                {swapMode && active && <span className="ml-auto text-xs font-bold text-false">入れ替える</span>}
               </span>
               <TriviaText text={card.text} />
             </button>
           );
         })}
       </div>
-      <div className="sticky bottom-0 -mx-4 mt-auto bg-gradient-to-t from-bg via-bg/90 to-transparent px-4 pt-6 pb-4">
-        <Button className="w-full text-lg" disabled={selected === null} onClick={() => selected !== null && onDecide(selected)}>
-          この雑学で出題する
-        </Button>
+
+      <div className="sticky bottom-0 -mx-4 mt-auto flex flex-col gap-2 bg-gradient-to-t from-bg via-bg/90 to-transparent px-4 pt-6 pb-4">
+        {swapMode ? (
+          <div className="flex gap-2">
+            <Button
+              variant="outline"
+              className="flex-1"
+              onClick={() => {
+                setSwapMode(false);
+                setMarked([]);
+              }}
+            >
+              やめる
+            </Button>
+            <Button
+              className="flex-1"
+              disabled={marks.length === 0}
+              onClick={() => {
+                onOpeningSwap(marks);
+                setSwapMode(false);
+                setMarked([]);
+              }}
+            >
+              {marks.length > 0 ? `${marks.length}枚を入れ替える` : "カードを選んでください"}
+            </Button>
+          </div>
+        ) : (
+          <>
+            <Button className="w-full text-lg" disabled={selected === null} onClick={() => selected !== null && onDecide(selected)}>
+              この雑学で出題する
+            </Button>
+            <Button
+              variant="ghost"
+              className="min-h-10 w-full text-sm"
+              disabled={selected === null || redrawsLeft === 0}
+              onClick={() => selected !== null && onRedraw(selected)}
+            >
+              {redrawsLeft === 0
+                ? "引き直しはもう使えません"
+                : selected === null
+                  ? `カードを選ぶと引き直せます（この試合あと${redrawsLeft}回）`
+                  : `選んだカードを捨てて引き直す（この試合あと${redrawsLeft}回）`}
+            </Button>
+          </>
+        )}
       </div>
     </section>
   );

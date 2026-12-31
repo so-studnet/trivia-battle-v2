@@ -11,6 +11,11 @@ export const MAX_TARGET = 10;
 export const DEFAULT_TARGET = 10;
 export const HAND_SIZE = 4;
 export const BETS: readonly Bet[] = [1, 2, 3];
+/** 引き直し（1試合に1人あたり）と、試合開始時に入れ替えられる枚数（1人あたり）の範囲と初期値 */
+export const MAX_REDRAWS = 4;
+export const DEFAULT_REDRAWS = 2;
+export const MAX_OPENING_SWAPS = 4;
+export const DEFAULT_OPENING_SWAPS = 2;
 
 export type Genre =
   | "animals"
@@ -48,6 +53,10 @@ export interface TriviaCard {
 export interface Settings {
   firstPlayer: FirstPlayerMode;
   targetScore: number;
+  /** ターン中の引き直し（1試合に1人あたりの回数） */
+  redraws: number;
+  /** その試合で最初に出題者になったときに入れ替えられる枚数（1人あたり） */
+  openingSwaps: number;
 }
 
 export interface Turn {
@@ -91,8 +100,14 @@ export interface Game {
   /** 2人のどちらかが出会った問題と、その時刻。ここにある問題は新しく配らない */
   seenAt: Record<string, number>;
   cardId: number | null; // 出題中のカード
-  /** 出題中のカードを選んだときの手札（選んだカードも含む） */
+  /** 出題中のカードを選んだときの手札（選んだカードと、このターンに捨てたカードも含む） */
   offered?: number[];
+  /** 残りの引き直しの回数 */
+  redrawsLeft?: Record<Seat, number>;
+  /** 試合開始時の入れ替えで、まだ入れ替えられる枚数（最初の出題を選ぶと 0 になる） */
+  openingLeft?: Record<Seat, number>;
+  /** このターンに捨てたカード（出題を選ぶと offered に入れて空にする） */
+  discarded?: number[];
   acks: Seat[]; // 結果画面で「次へ」を押した人
   history: Turn[];
   winner: Seat | null;
@@ -106,9 +121,11 @@ export interface RoomState {
 
 export type Action =
   | { type: "setReady"; ready: boolean }
-  | { type: "updateSettings"; settings: Settings }
+  | { type: "updateSettings"; settings: Pick<Settings, "firstPlayer" | "targetScore"> & Partial<Settings> }
   | { type: "start" }
   | { type: "selectCard"; cardId: number }
+  | { type: "redraw"; cardId: number }
+  | { type: "openingSwap"; cardIds: number[] }
   | { type: "guess"; answer: boolean; bet: Bet }
   | { type: "next" }
   | { type: "rematch" };
@@ -126,7 +143,12 @@ export interface RuleContext {
 export function initialRoomState(): RoomState {
   return {
     ready: { A: false, B: false },
-    settings: { firstPlayer: "random", targetScore: DEFAULT_TARGET },
+    settings: {
+      firstPlayer: "random",
+      targetScore: DEFAULT_TARGET,
+      redraws: DEFAULT_REDRAWS,
+      openingSwaps: DEFAULT_OPENING_SWAPS,
+    },
     game: null,
   };
 }
@@ -143,6 +165,12 @@ export function clampTarget(value: unknown): number {
   const n = typeof value === "number" ? value : Number.parseInt(String(value), 10);
   if (!Number.isFinite(n)) return DEFAULT_TARGET;
   return Math.min(MAX_TARGET, Math.max(MIN_TARGET, Math.round(n)));
+}
+
+export function clampCount(value: unknown, max: number, fallback: number): number {
+  const n = typeof value === "number" ? value : Number.parseInt(String(value), 10);
+  if (!Number.isFinite(n)) return fallback;
+  return Math.min(max, Math.max(0, Math.round(n)));
 }
 
 export function isBet(value: unknown): value is Bet {
@@ -265,10 +293,21 @@ function startGame(state: RoomState, ctx: RuleContext): Game {
     hands,
     seenAt,
     cardId: null,
+    redrawsLeft: { A: state.settings.redraws, B: state.settings.redraws },
+    openingLeft: { A: state.settings.openingSwaps, B: state.settings.openingSwaps },
+    discarded: [],
     acks: [],
     history: [],
     winner: null,
   };
+}
+
+/** 手札から cardIds を捨てて、同じ枚数を補充する（捨てたカードは出会った問題のままなので、もう配られない） */
+function discardAndRefill(game: Game, seat: Seat, cardIds: readonly number[], ctx: RuleContext): Game {
+  const drop = new Set(cardIds);
+  const base = { ...game, hands: { ...game.hands, [seat]: game.hands[seat].filter((id) => !drop.has(id)) } };
+  const { hands, seenAt } = refillHand(base, seat, ctx.cards, ctx.random, ctx.now());
+  return { ...base, hands, seenAt, discarded: [...(game.discarded ?? []), ...cardIds] };
 }
 
 /**
@@ -297,10 +336,18 @@ export function reduce(
       const settings: Settings = {
         firstPlayer: mode,
         targetScore: clampTarget(action.settings.targetScore),
+        redraws: clampCount(action.settings.redraws ?? state.settings.redraws, MAX_REDRAWS, DEFAULT_REDRAWS),
+        openingSwaps: clampCount(
+          action.settings.openingSwaps ?? state.settings.openingSwaps,
+          MAX_OPENING_SWAPS,
+          DEFAULT_OPENING_SWAPS,
+        ),
       };
       if (
         settings.firstPlayer === state.settings.firstPlayer &&
-        settings.targetScore === state.settings.targetScore
+        settings.targetScore === state.settings.targetScore &&
+        settings.redraws === state.settings.redraws &&
+        settings.openingSwaps === state.settings.openingSwaps
       ) {
         return null;
       }
@@ -321,10 +368,30 @@ export function reduce(
           ...game,
           phase: "guess",
           cardId: action.cardId,
-          offered: [...game.hands[seat]],
+          offered: [...game.hands[seat], ...(game.discarded ?? [])],
+          discarded: [],
+          // 試合開始時の入れ替えは、最初の出題を選んだら終わり
+          openingLeft: { ...(game.openingLeft ?? { A: 0, B: 0 }), [seat]: 0 },
           hands: { ...game.hands, [seat]: game.hands[seat].filter((id) => id !== action.cardId) },
         },
       };
+    }
+    case "redraw": {
+      // ターン中の引き直し：選んだ1枚を捨てて1枚引く
+      if (!game || game.phase !== "select" || game.questioner !== seat) return null;
+      const left = game.redrawsLeft?.[seat] ?? 0;
+      if (left <= 0 || !game.hands[seat].includes(action.cardId)) return null;
+      const next = discardAndRefill(game, seat, [action.cardId], ctx);
+      return { ...state, game: { ...next, redrawsLeft: { ...(game.redrawsLeft ?? { A: 0, B: 0 }), [seat]: left - 1 } } };
+    }
+    case "openingSwap": {
+      // 試合開始時の入れ替え：その試合で最初に出題者になったときに、決められた枚数まで1回だけ
+      if (!game || game.phase !== "select" || game.questioner !== seat) return null;
+      const left = game.openingLeft?.[seat] ?? 0;
+      const ids = [...new Set(action.cardIds)];
+      if (ids.length === 0 || ids.length > left || !ids.every((id) => game.hands[seat].includes(id))) return null;
+      const next = discardAndRefill(game, seat, ids, ctx);
+      return { ...state, game: { ...next, openingLeft: { ...(game.openingLeft ?? { A: 0, B: 0 }), [seat]: 0 } } };
     }
     case "guess": {
       if (!game || game.phase !== "guess" || guesserOf(game) !== seat) return null;
@@ -400,6 +467,9 @@ export function normalizeRoomState(raw: unknown): RoomState {
   const settings: Settings = {
     firstPlayer: mode === "A" || mode === "B" || mode === "random" ? mode : "random",
     targetScore: clampTarget(r.settings?.targetScore),
+    // 以前の部屋には無い設定なので、なければ初期値
+    redraws: clampCount(r.settings?.redraws, MAX_REDRAWS, DEFAULT_REDRAWS),
+    openingSwaps: clampCount(r.settings?.openingSwaps, MAX_OPENING_SWAPS, DEFAULT_OPENING_SWAPS),
   };
   const g = r.game;
   const game = g && typeof g === "object" && isGame(g) ? g : null;

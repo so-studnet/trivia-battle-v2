@@ -115,7 +115,7 @@ describe("ロビー", () => {
       reduce(s0, "B", { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 5 } }, ctx),
     ).toBeNull();
     const s1 = reduce(s0, "A", { type: "updateSettings", settings: { firstPlayer: "B", targetScore: 99 } }, ctx);
-    expect(s1?.settings).toEqual({ firstPlayer: "B", targetScore: 10 });
+    expect(s1?.settings).toEqual({ firstPlayer: "B", targetScore: 10, redraws: 2, openingSwaps: 2 });
   });
 
   it("設定を変えるとゲストの準備完了が外れる", () => {
@@ -315,12 +315,118 @@ describe("出会った問題と手札の持ち越し", () => {
   });
 });
 
+describe("引き直しと試合開始時の入れ替え", () => {
+  it("初期値は、引き直し1試合2回・開始時の入れ替え2枚", () => {
+    const s = started("A", 10);
+    expect(s.settings).toMatchObject({ redraws: 2, openingSwaps: 2 });
+    expect(s.game).toMatchObject({ redrawsLeft: { A: 2, B: 2 }, openingLeft: { A: 2, B: 2 } });
+  });
+
+  it("引き直すと、選んだ1枚を捨てて新しい1枚を引き、回数が減る", () => {
+    const s = started("A", 10);
+    const [drop] = s.game!.hands.A;
+    const r = reduce(s, "A", { type: "redraw", cardId: drop }, ctx)!;
+    expect(r.game!.hands.A).toHaveLength(HAND_SIZE);
+    expect(r.game!.hands.A).not.toContain(drop);
+    expect(r.game!.redrawsLeft).toEqual({ A: 1, B: 2 });
+    expect(r.game!.discarded).toEqual([drop]);
+    // 捨てたカードは出会った問題のまま（もう配られない）
+    expect(r.game!.seenAt[String(drop)]).toBeDefined();
+  });
+
+  it("回数を使い切ったら引き直せない。出題者以外・出題後も引き直せない", () => {
+    let s = started("A", 10);
+    s = reduce(s, "A", { type: "redraw", cardId: s.game!.hands.A[0] }, ctx)!;
+    s = reduce(s, "A", { type: "redraw", cardId: s.game!.hands.A[0] }, ctx)!;
+    expect(reduce(s, "A", { type: "redraw", cardId: s.game!.hands.A[0] }, ctx)).toBeNull();
+    expect(reduce(s, "B", { type: "redraw", cardId: s.game!.hands.A[0] }, ctx)).toBeNull();
+    const asked = reduce(s, "A", { type: "selectCard", cardId: s.game!.hands.A[0] }, ctx)!;
+    const fresh = started("A", 10);
+    expect(reduce(asked, "A", { type: "redraw", cardId: asked.game!.hands.A[0] }, ctx)).toBeNull();
+    expect(fresh.game!.redrawsLeft!.A).toBe(2);
+  });
+
+  it("試合開始時は決められた枚数までまとめて入れ替えられ、1回だけ", () => {
+    const s = started("A", 10);
+    const [a, b, c] = s.game!.hands.A;
+    expect(reduce(s, "A", { type: "openingSwap", cardIds: [a, b, c] }, ctx)).toBeNull(); // 3枚は多すぎる
+    const r = reduce(s, "A", { type: "openingSwap", cardIds: [a, b] }, ctx)!;
+    expect(r.game!.hands.A).toHaveLength(HAND_SIZE);
+    expect(r.game!.hands.A).not.toContain(a);
+    expect(r.game!.hands.A).not.toContain(b);
+    expect(r.game!.openingLeft).toEqual({ A: 0, B: 2 });
+    expect(reduce(r, "A", { type: "openingSwap", cardIds: [r.game!.hands.A[0]] }, ctx)).toBeNull();
+    // 入れ替えたあとでも、ターン中の引き直しは使える
+    expect(reduce(r, "A", { type: "redraw", cardId: r.game!.hands.A[0] }, ctx)).not.toBeNull();
+  });
+
+  it("入れ替えずに最初の出題を選ぶと、開始時の入れ替えはできなくなる", () => {
+    const s = started("A", 10);
+    let r = apply(s, [
+      ["A", { type: "selectCard", cardId: s.game!.hands.A[0] }],
+      ["B", { type: "guess", answer: true, bet: 1 }],
+      ["A", { type: "next" }],
+      ["B", { type: "next" }],
+    ]);
+    // B はまだ最初の出題前なので入れ替えられる
+    expect(r.game!.openingLeft).toEqual({ A: 0, B: 2 });
+    r = reduce(r, "B", { type: "openingSwap", cardIds: [r.game!.hands.B[0]] }, ctx)!;
+    expect(r.game!.openingLeft!.B).toBe(0);
+  });
+
+  it("捨てたカードは、そのターンの「手札にあったが選ばれなかった」記録に入る", () => {
+    let s = started("A", 10);
+    const drop = s.game!.hands.A[0];
+    s = reduce(s, "A", { type: "redraw", cardId: drop }, ctx)!;
+    const pick = s.game!.hands.A[1];
+    s = apply(s, [
+      ["A", { type: "selectCard", cardId: pick }],
+      ["B", { type: "guess", answer: true, bet: 1 }],
+    ]);
+    const turn = s.game!.history[0];
+    expect(turn.offered).toContain(drop);
+    expect(turn.offered).toContain(pick);
+    expect(turn.offered).toHaveLength(HAND_SIZE + 1);
+    expect(s.game!.discarded).toEqual([]);
+  });
+
+  it("0回・0枚に設定すると使えない", () => {
+    const s = started("A", 10, ctx);
+    const none = apply(initialRoomState(), [
+      ["A", { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 10, redraws: 0, openingSwaps: 0 } }],
+      ["A", { type: "setReady", ready: true }],
+      ["B", { type: "setReady", ready: true }],
+      ["A", { type: "start" }],
+    ]);
+    expect(reduce(none, "A", { type: "redraw", cardId: none.game!.hands.A[0] }, ctx)).toBeNull();
+    expect(reduce(none, "A", { type: "openingSwap", cardIds: [none.game!.hands.A[0]] }, ctx)).toBeNull();
+    expect(s.game!.redrawsLeft!.A).toBe(2);
+  });
+
+  it("設定は0〜4に収まる", () => {
+    const r = reduce(
+      initialRoomState(),
+      "A",
+      { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 10, redraws: 9, openingSwaps: -1 } },
+      ctx,
+    )!;
+    expect(r.settings).toMatchObject({ redraws: 4, openingSwaps: 0 });
+  });
+
+  it("引き直しの記録がない以前の対戦でも壊れない", () => {
+    const s = started("A", 10);
+    const old = { ...s, game: { ...s.game!, redrawsLeft: undefined, openingLeft: undefined, discarded: undefined } };
+    expect(reduce(old, "A", { type: "redraw", cardId: old.game.hands.A[0] }, ctx)).toBeNull();
+    expect(reduce(old, "A", { type: "selectCard", cardId: old.game.hands.A[0] }, ctx)?.game?.phase).toBe("guess");
+  });
+});
+
 describe("normalizeRoomState", () => {
   it("壊れた値は初期値になる", () => {
     expect(normalizeRoomState(null)).toEqual(initialRoomState());
     expect(normalizeRoomState({ settings: { firstPlayer: "X", targetScore: "7" } })).toEqual({
       ...initialRoomState(),
-      settings: { firstPlayer: "random", targetScore: 7 },
+      settings: { firstPlayer: "random", targetScore: 7, redraws: 2, openingSwaps: 2 },
     });
     expect(normalizeRoomState({ game: { phase: "select" } }).game).toBeNull();
   });

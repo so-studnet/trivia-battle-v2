@@ -1,7 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { type FirstPlayerMode, MAX_TARGET, MIN_TARGET, type Seat } from "@/lib/domain/game";
+import {
+  type FirstPlayerMode,
+  MAX_OPENING_SWAPS,
+  MAX_REDRAWS,
+  MAX_TARGET,
+  MIN_TARGET,
+  type Seat,
+} from "@/lib/domain/game";
 import type { RoomSession } from "@/lib/room/session";
 import type { Room } from "@/lib/room/types";
 import { Avatar, Button, Panel, Spinner } from "./ui";
@@ -51,6 +58,9 @@ export function LobbyScreen({
     session.dispatch({ type: "updateSettings", settings: { ...settings, firstPlayer } });
   const setTarget = (targetScore: number) =>
     session.dispatch({ type: "updateSettings", settings: { ...settings, targetScore } });
+  const setRedraws = (redraws: number) => session.dispatch({ type: "updateSettings", settings: { ...settings, redraws } });
+  const setOpeningSwaps = (openingSwaps: number) =>
+    session.dispatch({ type: "updateSettings", settings: { ...settings, openingSwaps } });
 
   const names: Record<Seat, string> = { A: room.hostName, B: room.guestName ?? "ゲスト" };
   const firstOptions: { value: FirstPlayerMode; label: string }[] = [
@@ -187,6 +197,27 @@ export function LobbyScreen({
             )}
           </div>
         </div>
+
+        <Stepper
+          label="試合開始時の入れ替え"
+          note="最初の出題で入れ替えられる枚数"
+          unit="枚"
+          value={settings.openingSwaps}
+          max={MAX_OPENING_SWAPS}
+          editable={isHost}
+          onChange={setOpeningSwaps}
+          testId="opening-swaps"
+        />
+        <Stepper
+          label="引き直し"
+          note="1試合に1枚ずつ引き直せる回数"
+          unit="回"
+          value={settings.redraws}
+          max={MAX_REDRAWS}
+          editable={isHost}
+          onChange={setRedraws}
+          testId="redraws"
+        />
       </Panel>
 
       <div className="mt-auto flex flex-col gap-3 pt-2">
@@ -216,5 +247,62 @@ export function LobbyScreen({
         </div>
       </div>
     </main>
+  );
+}
+
+function Stepper({
+  label,
+  note,
+  unit,
+  value,
+  max,
+  editable,
+  onChange,
+  testId,
+}: {
+  label: string;
+  note: string;
+  unit: string;
+  value: number;
+  max: number;
+  editable: boolean;
+  onChange: (v: number) => void;
+  testId: string;
+}) {
+  return (
+    <div className="flex items-center justify-between gap-3">
+      <div className="min-w-0">
+        <span className="text-sm font-bold text-muted">{label}</span>
+        <p className="text-xs text-muted">{note}</p>
+      </div>
+      <div className="flex shrink-0 items-center gap-2">
+        {editable && (
+          <button
+            type="button"
+            aria-label={`${label}を減らす`}
+            disabled={value <= 0}
+            onClick={() => onChange(value - 1)}
+            className="grid size-10 place-items-center rounded-xl bg-surface-2 text-xl font-black disabled:opacity-40"
+          >
+            −
+          </button>
+        )}
+        <span className="w-14 text-center text-2xl font-black" data-testid={testId}>
+          {value}
+          <span className="text-sm font-bold text-muted">{unit}</span>
+        </span>
+        {editable && (
+          <button
+            type="button"
+            aria-label={`${label}を増やす`}
+            disabled={value >= max}
+            onClick={() => onChange(value + 1)}
+            className="grid size-10 place-items-center rounded-xl bg-surface-2 text-xl font-black disabled:opacity-40"
+          >
+            ＋
+          </button>
+        )}
+      </div>
+    </div>
   );
 }

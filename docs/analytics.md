@@ -10,7 +10,7 @@ Claude に「正答率の高い問題を外して」などと頼むときは、�
 |---|---|---|
 | `trivia_battle_questions` | 問題（アプリの `src/data/trivia.json` と同じ内容） | `id`, `genre`, `is_true`, `text`, `explanation`, `active`（アプリから消した問題は false） |
 | `trivia_battle_answers` | 出題された1問 | `game_id`, `round`, `card_id`, `questioner_id`, `guesser_id`, `guess`（回答者が「本当」と答えたか）, `correct`, `bet`, `answered_at` |
-| `trivia_battle_offers` | 出題者が選ぶときに手札にあった1枚（2026-12-31 以降の対戦から） | `game_id`, `round`, `card_id`, `questioner_id`, `picked`（実際に出題されたか） |
+| `trivia_battle_offers` | 出題者が選ぶときに手札にあった1枚と、そのターンに入れ替え・引き直しで捨てた1枚（2026-12-31 以降の対戦から） | `game_id`, `round`, `card_id`, `questioner_id`, `picked`（実際に出題されたか。捨てたカードは false） |
 | `trivia_battle_games` | 終わった対戦 | `host_id`, `guest_id`, `winner_id`, `host_score`, `guest_score`, `target_score`, `finished_at` |
 | `trivia_battle_players` | プレイヤー | `email`, `nickname`, `created_at`, `last_login_at` |
 | `trivia_battle_seen` | プレイヤーが出会った問題 | `player_id`, `card_id`, `first_seen_at`, `last_seen_at` |
