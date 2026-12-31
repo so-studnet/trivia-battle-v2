@@ -8,9 +8,34 @@ export type Bet = 1 | 2 | 3;
 
 export const MIN_TARGET = 1;
 export const MAX_TARGET = 10;
-export const DEFAULT_TARGET = 10;
+export const DEFAULT_TARGET = 8;
 export const HAND_SIZE = 4;
 export const BETS: readonly Bet[] = [1, 2, 3];
+
+/**
+ * 自信度（賭け方）ごとの点数。当たれば回答者に win、外れれば出題者に lose が入る。
+ * 外れたときの点を当たりより速く増やしているので、手ごたえに合った自信度を選ぶのが一番得になる
+ * （手ごたえ 67% 未満なら「自信無し」、67〜80% なら「自信あり」、80% 以上なら「自信大あり」）。
+ */
+export const BET_TABLE: Record<Bet, { label: string; win: number; lose: number }> = {
+  1: { label: "自信無し", win: 1, lose: 1 },
+  2: { label: "自信あり", win: 2, lose: 3 },
+  3: { label: "自信大あり", win: 3, lose: 7 },
+};
+
+/**
+ * この時刻より前の回答は、以前のルール（当たっても外れても賭けた点数）で点が入っていた。
+ * 成績の「回答で得た点・相手に渡した点」を正しく計算するために使う。
+ */
+export const BET_TABLE_SINCE = "2026-12-31T11:45:00Z";
+
+/** その回答で入った点（当たりなら回答者に、外れなら出題者に） */
+export function betPoints(bet: Bet | number, correct: boolean, answeredAt?: string): number {
+  if (answeredAt && answeredAt < BET_TABLE_SINCE) return bet;
+  const t = BET_TABLE[bet as Bet];
+  if (!t) return bet;
+  return correct ? t.win : t.lose;
+}
 /** 引き直し（1試合に1人あたり）と、試合開始時に入れ替えられる枚数（1人あたり）の範囲と初期値 */
 export const MAX_REDRAWS = 4;
 export const DEFAULT_REDRAWS = 2;
@@ -64,8 +89,10 @@ export interface Turn {
   cardId: number;
   questioner: Seat;
   guess: boolean; // 回答者の答え（true = 本当）
-  bet: Bet;
+  bet: Bet; // 自信度（1 = 自信無し, 2 = 自信あり, 3 = 自信大あり）
   correct: boolean;
+  /** 入った点（以前の対戦の記録にはない） */
+  points?: number;
   scorer: Seat; // 点が入った人（正解なら回答者、不正解なら出題者）
   /** 出題者が選んだときに手札にあったカード（選んだカードも含む）。集計の「選ばれやすさ」に使う */
   offered?: number[];
@@ -400,7 +427,8 @@ export function reduce(
       if (!card) return null;
       const correct = action.answer === card.isTrue;
       const scorer = correct ? seat : game.questioner;
-      const scores = { ...game.scores, [scorer]: game.scores[scorer] + action.bet };
+      const points = correct ? BET_TABLE[action.bet].win : BET_TABLE[action.bet].lose;
+      const scores = { ...game.scores, [scorer]: game.scores[scorer] + points };
       const turn: Turn = {
         round: game.round,
         cardId: card.id,
@@ -408,6 +436,7 @@ export function reduce(
         guess: action.answer,
         bet: action.bet,
         correct,
+        points,
         scorer,
         ...(game.offered ? { offered: game.offered } : {}),
       };

@@ -28,6 +28,7 @@ Supabase と Vercel のダッシュボードは Claude からは操作できな�
 | [`20261109000000_trivia_battle_players.sql`](https://github.com/so-studnet/trivia-battle-v2/blob/main/supabase/migrations/20261109000000_trivia_battle_players.sql) | メールでのログイン・出会った問題・成績・フィードバック |
 | [`20261110000000_trivia_battle_default_target.sql`](https://github.com/so-studnet/trivia-battle-v2/blob/main/supabase/migrations/20261110000000_trivia_battle_default_target.sql) | 勝利に必要な点数の初期値を10点に |
 | [`20261231000000_trivia_battle_analytics.sql`](https://github.com/so-studnet/trivia-battle-v2/blob/main/supabase/migrations/20261231000000_trivia_battle_analytics.sql) | 集計（手札の記録・問題データ・集計ビュー・管理者画面用の関数） |
+| [`20270101000000_trivia_battle_bet_table.sql`](https://github.com/so-studnet/trivia-battle-v2/blob/main/supabase/migrations/20270101000000_trivia_battle_bet_table.sql) | 勝利に必要な点数の初期値を8点に |
 
 マイグレーションのあとに、問題データ [`supabase/questions.sql`](https://github.com/so-studnet/trivia-battle-v2/blob/main/supabase/questions.sql) も実行します（問題を追加・変更したときも毎回。何度実行してもかまいません）。
 Supabase コネクタがつながっているセッションでは、Claude が実行します。

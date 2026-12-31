@@ -7,6 +7,8 @@ import {
   type RuleContext,
   type Seat,
   type TriviaCard,
+  BET_TABLE,
+  betPoints,
   cleanHands,
   initialRoomState,
   normalizeRoomState,
@@ -83,8 +85,8 @@ function playTurn(s: RoomState, bet: 1 | 2 | 3 = 1, c: RuleContext = ctx): RoomS
 }
 
 describe("ロビー", () => {
-  it("勝利に必要な点数の初期値は10点", () => {
-    expect(initialRoomState().settings.targetScore).toBe(10);
+  it("勝利に必要な点数の初期値は8点", () => {
+    expect(initialRoomState().settings.targetScore).toBe(8);
   });
 
   it("両者が準備完了ならホストが開始でき、先攻に手札が配られる", () => {
@@ -166,22 +168,38 @@ describe("ターンの進行", () => {
     expect(r.game!.history[0].cardId).toBe(hand[2]);
   });
 
-  it("正解なら回答者に、不正解なら出題者に賭けた点が入る", () => {
-    const s = started("A", 10);
+  it("当たれば回答者に、外れれば出題者に、自信度ごとの点が入る（1/1・2/3・3/7）", () => {
+    const s = started("A", 30);
     const trueCard = s.game!.hands.A.find((id) => id % 2 === 1)!;
-    const correct = apply(s, [
-      ["A", { type: "selectCard", cardId: trueCard }],
-      ["B", { type: "guess", answer: true, bet: 2 }],
-    ]);
-    expect(correct.game?.scores).toEqual({ A: 0, B: 2 });
-    expect(correct.game?.phase).toBe("result");
-    expect(correct.game?.history[0]).toMatchObject({ correct: true, scorer: "B", bet: 2 });
+    const play = (answer: boolean, bet: 1 | 2 | 3) =>
+      apply(s, [
+        ["A", { type: "selectCard", cardId: trueCard }],
+        ["B", { type: "guess", answer, bet }],
+      ]).game!;
+    expect(play(true, 1).scores).toEqual({ A: 0, B: 1 });
+    expect(play(false, 1).scores).toEqual({ A: 1, B: 0 });
+    expect(play(true, 2).scores).toEqual({ A: 0, B: 2 });
+    expect(play(false, 2).scores).toEqual({ A: 3, B: 0 });
+    expect(play(true, 3).scores).toEqual({ A: 0, B: 3 });
+    expect(play(false, 3).scores).toEqual({ A: 7, B: 0 });
+    expect(play(false, 3).history[0]).toMatchObject({ correct: false, scorer: "A", bet: 3, points: 7 });
+    expect(play(true, 2).history[0]).toMatchObject({ correct: true, scorer: "B", bet: 2, points: 2 });
+  });
 
-    const wrong = apply(s, [
-      ["A", { type: "selectCard", cardId: trueCard }],
-      ["B", { type: "guess", answer: false, bet: 3 }],
-    ]);
-    expect(wrong.game?.scores).toEqual({ A: 3, B: 0 });
+  it("手ごたえに合った自信度を選ぶのが一番得になる（期待値の境目は67%と80%）", () => {
+    const ev = (bet: 1 | 2 | 3, p: number) => BET_TABLE[bet].win * p - BET_TABLE[bet].lose * (1 - p);
+    const best = (p: number) => ([1, 2, 3] as const).reduce((b, x) => (ev(x, p) > ev(b, p) ? x : b), 1 as 1 | 2 | 3);
+    expect(best(0.55)).toBe(1);
+    expect(best(0.65)).toBe(1);
+    expect(best(0.7)).toBe(2);
+    expect(best(0.78)).toBe(2);
+    expect(best(0.85)).toBe(3);
+  });
+
+  it("以前のルールの回答は、賭けた点数のまま数える", () => {
+    expect(betPoints(3, false, "2026-11-20T00:00:00Z")).toBe(3);
+    expect(betPoints(3, false, "2027-01-05T00:00:00Z")).toBe(7);
+    expect(betPoints(2, true)).toBe(2);
   });
 
   it("回答者以外は回答できず、賭け点は1〜3だけ", () => {

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { type Bet, BETS, type Game, genreLabel, other, type Seat, type Turn } from "@/lib/domain/game";
+import { type Bet, BET_TABLE, BETS, type Game, genreLabel, other, type Seat, type Turn } from "@/lib/domain/game";
 import { formatRate, headToHead } from "@/lib/domain/stats";
 import type { RoomSession } from "@/lib/room/session";
 import type { CardStats, Room } from "@/lib/room/types";
@@ -392,24 +392,33 @@ function GuessPhase({ game, onGuess }: { game: Game; onGuess: (answer: boolean, 
 
       <div className="flex flex-col gap-2">
         <p className="text-sm font-bold text-muted">
-          自信度を賭ける <span className="font-normal">（当たれば自分に、外れたら相手に入る点数）</span>
+          自信度を選ぶ <span className="font-normal">（自信が大きいほど、外れたときに相手に入る点も大きい）</span>
         </p>
-        <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="賭ける点数">
-          {BETS.map((b) => (
-            <button
-              key={b}
-              type="button"
-              role="radio"
-              aria-checked={bet === b}
-              onClick={() => setBet(b)}
-              className={`flex min-h-14 flex-col items-center justify-center rounded-2xl border-2 font-black transition ${
-                bet === b ? "border-gold bg-gold/15 text-text" : "border-border bg-surface text-muted"
-              }`}
-            >
-              <span className="text-xl">{b}点</span>
-              <span className="text-[10px] font-bold">{b === 1 ? "自信なし" : b === 2 ? "まあまあ" : "自信あり！"}</span>
-            </button>
-          ))}
+        <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="自信度">
+          {BETS.map((b) => {
+            const t = BET_TABLE[b];
+            return (
+              <button
+                key={b}
+                type="button"
+                role="radio"
+                aria-checked={bet === b}
+                aria-label={`${t.label}（当たれば自分に${t.win}点、外れたら相手に${t.lose}点）`}
+                onClick={() => setBet(b)}
+                className={`flex min-h-20 flex-col items-center justify-center gap-1 rounded-2xl border-2 px-1 transition ${
+                  bet === b ? "border-gold bg-gold/15 text-text" : "border-border bg-surface text-muted"
+                }`}
+              >
+                <span className="text-sm font-black">{t.label}</span>
+                <span className="text-xs font-bold tabular-nums">
+                  当たり <span className="text-true">+{t.win}</span>
+                </span>
+                <span className="text-xs font-bold tabular-nums">
+                  外れ <span className="text-false">相手+{t.lose}</span>
+                </span>
+              </button>
+            );
+          })}
         </div>
       </div>
 
@@ -423,6 +432,11 @@ function GuessPhase({ game, onGuess }: { game: Game; onGuess: (answer: boolean, 
       </div>
     </section>
   );
+}
+
+/** そのターンに入った点（以前の対戦の記録には points がないので賭け点） */
+function turnPoints(turn: Turn): number {
+  return turn.points ?? turn.bet;
 }
 
 function TurnSummary({ turn, names, me }: { turn: Turn; names: Record<Seat, string>; me: Seat }) {
@@ -440,9 +454,9 @@ function TurnSummary({ turn, names, me }: { turn: Turn; names: Record<Seat, stri
       <TriviaText text={card.text} />
       <p className="rounded-xl bg-surface-2 px-3 py-2 text-sm leading-relaxed">{card.explanation}</p>
       <p className="text-sm text-muted">
-        {names[guesser]}さんの回答：<b className="text-text">{turn.guess ? "本当" : "ウソ"}</b>（{turn.bet}点賭け）→{" "}
+        {names[guesser]}さんの回答：<b className="text-text">{turn.guess ? "本当" : "ウソ"}</b>（{BET_TABLE[turn.bet]?.label ?? `${turn.bet}点賭け`}）→{" "}
         <b className="text-text">
-          {names[turn.scorer]}さん{turn.scorer === me ? "（あなた）" : ""}に +{turn.bet}点
+          {names[turn.scorer]}さん{turn.scorer === me ? "（あなた）" : ""}に +{turnPoints(turn)}点
         </b>
       </p>
     </Panel>
@@ -505,7 +519,7 @@ function ResultPhase({
           {heading}
         </p>
         <p className="mt-1 text-sm font-bold text-muted">
-          {good ? `あなたに +${turn.bet}点` : `${opponent}さんに +${turn.bet}点`}
+          {good ? `あなたに +${turnPoints(turn)}点` : `${opponent}さんに +${turnPoints(turn)}点`}
         </p>
       </div>
       <TurnSummary turn={turn} names={names} me={me} />
@@ -604,7 +618,7 @@ function OverPhase({
                   <TruthBadge isTrue={card.isTrue} />
                   <GenreBadge label={genreLabel(card.genre)} />
                   <span className="text-xs text-muted">
-                    {names[t.scorer]}さんに+{t.bet}
+                    {names[t.scorer]}さんに+{turnPoints(t)}
                   </span>
                 </div>
                 <p className="text-sm font-bold">{card.text}</p>

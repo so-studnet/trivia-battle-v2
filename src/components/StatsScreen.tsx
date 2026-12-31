@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { BET_TABLE } from "@/lib/domain/game";
 import { type Rate, type Stats, computeStats, formatRate } from "@/lib/domain/stats";
 import type { RoomSession } from "@/lib/room/session";
 import type { Player } from "@/lib/room/types";
@@ -84,10 +85,10 @@ function StatsBody({ stats }: { stats: Stats }) {
       </Panel>
 
       <Panel className="flex flex-col gap-3">
-        <SectionTitle title="自信度（賭け点）別の正答率" note="自信があるときほど当たっている？" />
+        <SectionTitle title="自信度別の正答率" note="自信があるときほど当たっている？" />
         <ul className="flex flex-col gap-2.5" aria-label="賭け点別の正答率">
           {stats.byBet.map((b) => (
-            <BarRow key={b.bet} label={`${b.bet}点賭け`} rate={b} />
+            <BarRow key={b.bet} label={BET_TABLE[b.bet].label} rate={b} />
           ))}
         </ul>
         <p className="text-sm text-muted">

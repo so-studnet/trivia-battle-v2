@@ -9,7 +9,7 @@ Claude に「正答率の高い問題を外して」などと頼むときは、�
 | テーブル | 1行が表すもの | 主な列 |
 |---|---|---|
 | `trivia_battle_questions` | 問題（アプリの `src/data/trivia.json` と同じ内容） | `id`, `genre`, `is_true`, `text`, `explanation`, `active`（アプリから消した問題は false） |
-| `trivia_battle_answers` | 出題された1問 | `game_id`, `round`, `card_id`, `questioner_id`, `guesser_id`, `guess`（回答者が「本当」と答えたか）, `correct`, `bet`, `answered_at` |
+| `trivia_battle_answers` | 出題された1問 | `game_id`, `round`, `card_id`, `questioner_id`, `guesser_id`, `guess`（回答者が「本当」と答えたか）, `correct`, `bet`（自信度 1 = 自信無し、2 = 自信あり、3 = 自信大あり）, `answered_at` |
 | `trivia_battle_offers` | 出題者が選ぶときに手札にあった1枚と、そのターンに入れ替え・引き直しで捨てた1枚（2026-12-31 以降の対戦から） | `game_id`, `round`, `card_id`, `questioner_id`, `picked`（実際に出題されたか。捨てたカードは false） |
 | `trivia_battle_games` | 終わった対戦 | `host_id`, `guest_id`, `winner_id`, `host_score`, `guest_score`, `target_score`, `finished_at` |
 | `trivia_battle_players` | プレイヤー | `email`, `nickname`, `created_at`, `last_login_at` |
@@ -24,6 +24,18 @@ Claude に「正答率の高い問題を外して」などと頼むときは、�
 | `trivia_battle_genre_stats` | ジャンルごとの合計と正答率・選ばれやすさ |
 | `trivia_battle_daily_stats` | 日ごと（日本時間）の対戦数・回答数・遊んだ人数・新しく登録した人数 |
 | `trivia_battle_player_stats` | プレイヤーごとの対戦数・勝ち数・回答数・正解数・出題数・だませた数・出会った問題の数・最後に遊んだ時刻 |
+
+## 自信度と点数
+
+`bet` は自信度で、点数そのものではありません。入った点は次の表で決まります（アプリの `BET_TABLE`）。
+
+| bet | 自信度 | 当たり（回答者に） | 外れ（出題者に） |
+|---|---|---|---|
+| 1 | 自信無し | 1 | 1 |
+| 2 | 自信あり | 2 | 3 |
+| 3 | 自信大あり | 3 | 7 |
+
+2026-12-31 11:45（UTC、`BET_TABLE_SINCE`）より前の回答は「当たっても外れても `bet` 点」のルールでした。点数を集計するときは `answered_at` で使い分けます。
 
 ## 数字の読み方
 
