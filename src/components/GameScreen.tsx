@@ -2,9 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { type Bet, BETS, type Game, genreLabel, other, type Seat, type Turn } from "@/lib/domain/game";
-import { headToHead } from "@/lib/domain/stats";
+import { formatRate, headToHead } from "@/lib/domain/stats";
 import type { RoomSession } from "@/lib/room/session";
-import type { Room } from "@/lib/room/types";
+import type { CardStats, Room } from "@/lib/room/types";
 import { getCard } from "@/lib/trivia";
 import { Avatar, Button, GenreBadge, Panel, Spinner, TriviaText, TruthBadge } from "./ui";
 
@@ -159,6 +159,7 @@ function Phase({
     case "result":
       return (
         <ResultPhase
+          session={session}
           turn={game.history[game.history.length - 1]}
           names={names}
           me={me}
@@ -350,7 +351,37 @@ function TurnSummary({ turn, names, me }: { turn: Turn; names: Record<Seat, stri
   );
 }
 
+/** この問題の「みんなの正答率」（回答が少ない問題は出さない） */
+function CrowdRate({ session, cardId }: { session: RoomSession; cardId: number }) {
+  const [stats, setStats] = useState<CardStats | null>(null);
+  useEffect(() => {
+    let active = true;
+    session
+      .getCardStats(cardId)
+      .then((s) => active && setStats(s))
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [session, cardId]);
+  if (!stats) return null;
+  const rate = stats.correct / stats.answers;
+  return (
+    <div className="animate-fade-up flex items-center gap-3 rounded-2xl border border-border bg-surface px-4 py-3" data-testid="crowd-rate">
+      <span className="shrink-0 text-xs font-bold text-muted">みんなの正答率</span>
+      <span className="h-2 flex-1 overflow-hidden rounded bg-surface-2" aria-hidden>
+        <span className="block h-full rounded bg-primary" style={{ width: `${Math.max(rate * 100, 2)}%` }} />
+      </span>
+      <span className="shrink-0 text-sm tabular-nums">
+        <b>{formatRate(rate)}</b>
+        <span className="text-xs text-muted">（回答 {stats.answers}回）</span>
+      </span>
+    </div>
+  );
+}
+
 function ResultPhase({
+  session,
   turn,
   names,
   me,
@@ -358,6 +389,7 @@ function ResultPhase({
   opponent,
   onNext,
 }: {
+  session: RoomSession;
   turn: Turn;
   names: Record<Seat, string>;
   me: Seat;
@@ -379,6 +411,7 @@ function ResultPhase({
         </p>
       </div>
       <TurnSummary turn={turn} names={names} me={me} />
+      <CrowdRate session={session} cardId={turn.cardId} />
       <div className="mt-auto pt-2">
         {waiting ? (
           <p className="flex min-h-12 items-center justify-center gap-2 font-bold text-muted" role="status">
@@ -456,6 +489,7 @@ function OverPhase({
         <div className="flex flex-col gap-2">
           <h3 className="text-sm font-bold text-muted">最後の問題</h3>
           <TurnSummary turn={last} names={names} me={me} />
+          <CrowdRate session={session} cardId={last.cardId} />
         </div>
       )}
 

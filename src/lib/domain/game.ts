@@ -58,6 +58,8 @@ export interface Turn {
   bet: Bet;
   correct: boolean;
   scorer: Seat; // 点が入った人（正解なら回答者、不正解なら出題者）
+  /** 出題者が選んだときに手札にあったカード（選んだカードも含む）。集計の「選ばれやすさ」に使う */
+  offered?: number[];
 }
 
 export type Phase = "select" | "guess" | "result" | "over";
@@ -89,6 +91,8 @@ export interface Game {
   /** 2人のどちらかが出会った問題と、その時刻。ここにある問題は新しく配らない */
   seenAt: Record<string, number>;
   cardId: number | null; // 出題中のカード
+  /** 出題中のカードを選んだときの手札（選んだカードも含む） */
+  offered?: number[];
   acks: Seat[]; // 結果画面で「次へ」を押した人
   history: Turn[];
   winner: Seat | null;
@@ -317,6 +321,7 @@ export function reduce(
           ...game,
           phase: "guess",
           cardId: action.cardId,
+          offered: [...game.hands[seat]],
           hands: { ...game.hands, [seat]: game.hands[seat].filter((id) => id !== action.cardId) },
         },
       };
@@ -337,6 +342,7 @@ export function reduce(
         bet: action.bet,
         correct,
         scorer,
+        ...(game.offered ? { offered: game.offered } : {}),
       };
       // 1ターンに点が入るのは1人だけなので、目標に届いたらその人の勝ち
       const winner = scores[scorer] >= state.settings.targetScore ? scorer : null;

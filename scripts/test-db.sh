@@ -25,8 +25,10 @@ PSQL=("${RUN[@]}" psql -h "$TMP" -p "$PORT" -U postgres -v ON_ERROR_STOP=1 -q -X
 for f in "$ROOT"/supabase/migrations/*.sql; do
   "${PSQL[@]}" -d app -f "$f"
 done
+# 問題データ（集計用）
+"${PSQL[@]}" -d app -f "$ROOT/supabase/questions.sql"
 for f in "$ROOT"/supabase/tests/*.test.sql; do
   # テストごとにデータを空にする
-  "${PSQL[@]}" -d app -c "truncate public.trivia_battle_rooms, public.trivia_battle_players, public.trivia_battle_answers, public.trivia_battle_games, public.trivia_battle_feedback cascade"
+  "${PSQL[@]}" -d app -c "truncate public.trivia_battle_rooms, public.trivia_battle_players, public.trivia_battle_answers, public.trivia_battle_games, public.trivia_battle_feedback, public.trivia_battle_offers cascade"
   "${PSQL[@]}" -d app -f "$f"
 done

@@ -45,6 +45,8 @@
 **記録のつけ方**：`save_state` のたびに、保存した `state.game` から「手札に配られた問題」「出題された問題」「1問ごとの記録」「終わった対戦と持ち越しの手札」を、何度呼ばれても同じ結果になるように書き込む（`trivia_battle_record`）。記録に失敗しても対戦は止めない。
 集計（正答率など）はブラウザで行う（`src/lib/domain/stats.ts`）。ジャンルなどの問題の情報はアプリの中（`src/data/trivia.json`）にあるため。
 
+**集計**：出題するときの手札は `Turn.offered` として `state.game.history` に残し、トリガー `trivia_battle_rooms_record_offers` が `trivia_battle_offers` に書き込む。問題データは `supabase/questions.sql`（`npm run questions:sql` で `trivia.json` から生成）で `trivia_battle_questions` に入れ、ビュー `trivia_battle_*_stats` で集計する。管理者画面は `trivia_battle_admin_dashboard()`（誰でも呼べる・メールは伏せる）、結果画面の「みんなの正答率」は `trivia_battle_card_stats()`。詳しくは `docs/analytics.md`。
+
 **フィードバック**：`/api/feedback`（Route Handler）が RPC で保存し、Resend の API でメールを送る。API キー（`RESEND_API_KEY`）と届け先（`FEEDBACK_TO_EMAIL`）はサーバー側の環境変数だけに置き、ブラウザには出さない。
 
 ### ほかのアプリとの同居

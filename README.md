@@ -20,6 +20,7 @@ v2 では **Next.js + Supabase + Vercel** で作り直し、サーバーの管�
 - 雑学は **700問・8ジャンル**。一度出会った問題（手札に来た・出題された）は二度と配られません。使わなかった手札は持ち越します
 - **成績**：勝敗、正答率（ジャンル別・賭け点別）、相手をだませた率、対戦相手ごとの勝敗
 - **フィードバック**：アプリから送った内容が開発者にメールで届きます
+- **集計・管理者画面**（`/admin`）：問題ごとの正答率・選ばれやすさ、利用状況、プレイヤー、フィードバック。結果画面には「みんなの正答率」
 
 ## 旧版からの主な変更
 
@@ -56,3 +57,4 @@ npm run check      # テスト・lint・型チェック・DB テスト・ビル�
 - [docs/requirements.md](docs/requirements.md) — 要件
 - [docs/architecture.md](docs/architecture.md) — 構成と設計
 - [docs/roadmap.md](docs/roadmap.md) — 進み具合と今後の候補
+- [docs/analytics.md](docs/analytics.md) — 集計データの見方（AI・SQL 向け）

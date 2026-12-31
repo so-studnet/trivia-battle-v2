@@ -62,6 +62,12 @@ class FakeClient implements RoomClient {
     return { answers: [], games: [], seenCount: 0 };
   }
   async sendFeedback() {}
+  async getCardStats() {
+    return null;
+  }
+  async getAdminDashboard(): Promise<never> {
+    throw new Error("not used");
+  }
   async createRoom(name: string) {
     const room: Room = {
       id: "r1",
