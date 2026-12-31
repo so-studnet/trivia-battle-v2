@@ -73,7 +73,7 @@ Supabase の無料枠はプロジェクトが2つまでなので、1つのプロ
 
 ```
 src/
-  app/            layout・page・manifest・icon、api/feedback（フィードバックの受け付け）
+  app/            layout・page・manifest・icon.svg・apple-icon.png、api/feedback（フィードバックの受け付け）
   components/     TriviaApp（画面の切り替え）、LoginScreen、TitleScreen、LobbyScreen、GameScreen、StatsScreen、FeedbackDialog、ui
   data/trivia.json 雑学700問（旧版の120問 + 追加580問、8ジャンル）。`src/lib/trivia.test.ts` で重複・ジャンル・本当とウソの偏りを確かめる
   lib/
@@ -82,6 +82,8 @@ src/
     feedback.ts          フィードバックの受け付け・メールの組み立て（サーバー側）
     room/                RoomClient（Supabase 版・ブラウザ内版）、RoomSession（ログイン・部屋の状態）
     trivia.ts            雑学データの読み込み
+public/icons/    インストール用のアイコン（192・512・maskable）
+design/          アイコンのデザイン（icon.mjs）と、SVG・PNG を作り直すスクリプト（npm run icons）
 supabase/
   migrations/     DB の定義
   tests/          RLS・RPC のテスト（scripts/test-db.sh で実行）

@@ -11,7 +11,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test:db": "bash scripts/test-db.sh",
     "check": "bash scripts/check.sh",
-    "questions:sql": "node scripts/questions-sql.mjs"
+    "questions:sql": "node scripts/questions-sql.mjs",
+    "icons": "NODE_PATH=$(npm root -g) node design/render-icons.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.0",
