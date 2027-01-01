@@ -54,32 +54,74 @@ export const MIN_DIFFICULTY_OPTIONS: readonly { value: Difficulty; label: string
 export const DEFAULT_MIN_DIFFICULTY: Difficulty = 2;
 
 /**
- * 実際の回答で難しさを補正する。
- * 問題に付けた難しさを「あらかじめの正答率」（かんたん85%・ふつう65%・むずかしい45%）とみなし、
- * CROWD_WEIGHT 回ぶんの回答として実際の回答と混ぜる。回答が増えるほど実際の正答率に近づく。
+ * 難しさの数値（1〜100）と、実際の回答による補正。
+ *
+ * 1. 難しさごとの「前提の正答率」：問題に付けた難しさ（見積もり）ごとに、全問題の実際の回答を合計して求める。
+ *    回答が少ないうちは初めの前提（かんたん85%・ふつう65%・むずかしい45%）に近く、
+ *    LEVEL_WEIGHT 回を超えるあたりから実際の正答率に近づく。
+ * 2. 問題ごとの正答率：その問題の実際の回答を、前提の正答率 CROWD_WEIGHT 回ぶんと混ぜる。
+ * 3. 難易度 = 100 − 正答率(%)（1〜100）。25 未満ならかんたん、45 未満ならふつう、それ以上ならむずかしい。
  */
 export const PRIOR_RATE: Record<Difficulty, number> = { 1: 0.85, 2: 0.65, 3: 0.45 };
+export const LEVEL_WEIGHT = 50;
 export const CROWD_WEIGHT = 10;
+export const SCORE_EASY_BELOW = 25;
+export const SCORE_HARD_FROM = 45;
 
-export function crowdDifficulty(prior: Difficulty, answers: number, correct: number): Difficulty {
-  if (!(answers > 0)) return prior;
-  const rate = (correct + CROWD_WEIGHT * PRIOR_RATE[prior]) / (answers + CROWD_WEIGHT);
-  if (rate >= 0.75) return 1;
-  if (rate >= 0.55) return 2;
+export type CardStatsMap = Record<string, readonly [number, number]>;
+
+export interface DifficultyModel {
+  /** 難しさ（見積もり）ごとの実際の回答と、補正した前提の正答率 */
+  levels: Record<Difficulty, { questions: number; answers: number; correct: number; rate: number }>;
+}
+
+export function difficultyModel(cards: readonly TriviaCard[], stats: CardStatsMap | undefined): DifficultyModel {
+  const levels = {} as DifficultyModel["levels"];
+  for (const d of [1, 2, 3] as const) levels[d] = { questions: 0, answers: 0, correct: 0, rate: PRIOR_RATE[d] };
+  for (const c of cards) {
+    const l = levels[c.difficulty] ?? levels[2];
+    l.questions += 1;
+    const st = stats?.[String(c.id)];
+    if (st) {
+      l.answers += st[0];
+      l.correct += st[1];
+    }
+  }
+  for (const d of [1, 2, 3] as const) {
+    const l = levels[d];
+    l.rate = (l.correct + LEVEL_WEIGHT * PRIOR_RATE[d]) / (l.answers + LEVEL_WEIGHT);
+  }
+  return { levels };
+}
+
+/** 問題の推定正答率（0〜1） */
+export function estimatedRate(model: DifficultyModel, card: TriviaCard, stat?: readonly [number, number]): number {
+  const prior = (model.levels[card.difficulty] ?? model.levels[2]).rate;
+  const [n, ok] = stat ?? [0, 0];
+  return (ok + CROWD_WEIGHT * prior) / (n + CROWD_WEIGHT);
+}
+
+/** 難易度（1〜100。大きいほど難しい） */
+export function difficultyScore(model: DifficultyModel, card: TriviaCard, stat?: readonly [number, number]): number {
+  return Math.min(100, Math.max(1, Math.round((1 - estimatedRate(model, card, stat)) * 100)));
+}
+
+export function levelOfScore(score: number): Difficulty {
+  if (score < SCORE_EASY_BELOW) return 1;
+  if (score < SCORE_HARD_FROM) return 2;
   return 3;
 }
 
 /** 実際の回答で補正した難しさのうち、問題に付けた難しさと違うものだけを返す（対戦の状態に保存する） */
 export function difficultyOverrides(
   cards: readonly TriviaCard[],
-  stats: Record<string, readonly [number, number]> | undefined,
+  stats: CardStatsMap | undefined,
 ): Record<string, Difficulty> {
   const out: Record<string, Difficulty> = {};
   if (!stats) return out;
+  const model = difficultyModel(cards, stats);
   for (const c of cards) {
-    const s = stats[String(c.id)];
-    if (!s) continue;
-    const level = crowdDifficulty(c.difficulty, s[0], s[1]);
+    const level = levelOfScore(difficultyScore(model, c, stats[String(c.id)]));
     if (level !== c.difficulty) out[String(c.id)] = level;
   }
   return out;

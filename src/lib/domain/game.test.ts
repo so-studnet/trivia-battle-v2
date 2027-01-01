@@ -10,7 +10,9 @@ import {
   BET_TABLE,
   betPoints,
   cleanHands,
-  crowdDifficulty,
+  difficultyModel,
+  difficultyScore,
+  levelOfScore,
   difficultyOverrides,
   initialRoomState,
   normalizeRoomState,
@@ -512,17 +514,36 @@ describe("問題の難しさ", () => {
     expect(r.hands.A.filter((id) => id !== 3).map(level)).toEqual([2, 2, 2]);
   });
 
-  it("実際の回答で難しさを補正する（回答が少ないうちは問題に付けた難しさのまま）", () => {
-    expect(crowdDifficulty(1, 0, 0)).toBe(1);
-    expect(crowdDifficulty(1, 1, 0)).toBe(1); // 1回外れただけでは変わらない
-    expect(crowdDifficulty(1, 10, 2)).toBe(3); // 10回中2回しか当たらない
-    expect(crowdDifficulty(3, 15, 15)).toBe(1); // 15回全部当たる
-    expect(crowdDifficulty(2, 20, 13)).toBe(2);
+  it("難易度は 1〜100。回答がなければ見積もりどおり（かんたん15・ふつう35・むずかしい55）", () => {
+    const m = difficultyModel(mixed, {});
+    expect([1, 2, 3].map((id) => difficultyScore(m, mixed[id - 1]))).toEqual([15, 35, 55]);
+    expect([15, 24, 25, 44, 45, 100].map(levelOfScore)).toEqual([1, 1, 2, 2, 3, 3]);
+  });
+
+  it("問題ごとの回答で難易度が動く（1回外れただけでは大きく変わらない）", () => {
+    const m = difficultyModel(mixed, {});
+    const easy = mixed[0];
+    expect(levelOfScore(difficultyScore(m, easy, [1, 0]))).toBe(1);
+    expect(levelOfScore(difficultyScore(m, easy, [10, 2]))).toBe(3); // 10回中2回しか当たらない
+    expect(levelOfScore(difficultyScore(m, mixed[2], [15, 15]))).toBe(1); // むずかしいのに15回全部当たる
+    expect(difficultyScore(m, easy, [1000, 0])).toBeLessThanOrEqual(100);
+    expect(difficultyScore(m, easy, [1000, 1000])).toBeGreaterThanOrEqual(1);
+  });
+
+  it("難しさごとの前提の正答率は、全問題の実際の回答で見直される", () => {
+    // かんたんの問題 4枚に、合計 100回答・50正解（実際は半分しか当たらない）
+    const stats = { "1": [25, 12], "4": [25, 13], "7": [25, 12], "10": [25, 13] } as Record<string, [number, number]>;
+    const m = difficultyModel(mixed, stats);
+    expect(m.levels[1]).toMatchObject({ questions: 4, answers: 100, correct: 50 });
+    expect(m.levels[1].rate).toBeCloseTo((50 + 50 * 0.85) / 150);
+    expect(m.levels[2].rate).toBe(0.65); // 回答のない難しさは初めの前提のまま
   });
 
   it("補正で変わった問題だけを対戦に記録し、配るときに使う", () => {
     const stats = { "1": [10, 1] as [number, number], "2": [1, 1] as [number, number] };
-    expect(difficultyOverrides(mixed, stats)).toEqual({ "1": 3 });
+    // 1 は 10回中1回しか当たらないので むずかしい。同じ「かんたん」の前提も下がり、回答のない 4・7・10 は ふつう に
+    expect(difficultyOverrides(mixed, stats)).toEqual({ "1": 3, "4": 2, "7": 2, "10": 2 });
+    expect(difficultyOverrides(mixed, {})).toEqual({});
     const s = apply(
       initialRoomState(),
       [
@@ -533,7 +554,7 @@ describe("問題の難しさ", () => {
       ],
       { ...ctx, cards: mixed, deal: { seenAt: {}, hands: { A: [], B: [] }, cardStats: stats } },
     );
-    expect(s.game!.levels).toEqual({ "1": 3 });
+    expect(s.game!.levels).toMatchObject({ "1": 3 });
     expect(s.game!.minDifficulty).toBe(3);
     // かんたんだった 1 も、実際には難しいので「むずかしいだけ」で配られる
     expect([...s.game!.hands.A, ...s.game!.hands.B]).toContain(1);

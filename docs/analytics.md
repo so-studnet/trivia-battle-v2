@@ -41,6 +41,8 @@ Claude に「正答率の高い問題を外して」などと頼むときは、�
 
 `trivia_battle_question_stats.difficulty` は問題を作ったときの見積もり（1 = かんたん, 2 = ふつう, 3 = むずかしい）です。アプリは対戦ごとに、実際の回答で補正した難しさを使います（補正のしかたは docs/requirements.md）。
 
+管理者画面の「問題」の CSV には `difficulty_estimate`（見積もり）・`difficulty_score`（1〜100の難易度）・`difficulty_level`（難易度から決まる区分。対戦で使うもの）が入ります。問題を見直すときは、この CSV か「難しさ」タブを使うのが手早いです。
+
 ```sql
 -- 見積もりと実際の正答率がずれている問題（回答10回以上）
 select id, genre, difficulty, answers, correct_rate, text
