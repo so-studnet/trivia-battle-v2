@@ -3,10 +3,10 @@ import type { TriviaCard } from "./game";
 import { type AnswerRecord, type GameRecord, computeStats, formatRate, headToHead } from "./stats";
 
 const cards: TriviaCard[] = [
-  { id: 1, text: "", isTrue: true, explanation: "", genre: "animals" },
-  { id: 2, text: "", isTrue: false, explanation: "", genre: "animals" },
-  { id: 3, text: "", isTrue: true, explanation: "", genre: "history" },
-  { id: 4, text: "", isTrue: true, explanation: "", genre: "food" },
+  { id: 1, text: "", isTrue: true, explanation: "", genre: "animals", difficulty: 2 },
+  { id: 2, text: "", isTrue: false, explanation: "", genre: "animals", difficulty: 2 },
+  { id: 3, text: "", isTrue: true, explanation: "", genre: "history", difficulty: 2 },
+  { id: 4, text: "", isTrue: true, explanation: "", genre: "food", difficulty: 2 },
 ];
 
 const a = (cardId: number, role: AnswerRecord["role"], correct: boolean, bet = 1): AnswerRecord => ({

@@ -160,7 +160,7 @@ describe("部屋", () => {
         ? { data: { seenAt: { "1": 5 }, hands: { A: [2] } }, error: null }
         : { data: { answers: [] }, error: null },
     );
-    expect(await f.client.getDealInfo("r1")).toEqual({ seenAt: { "1": 5 }, hands: { A: [2], B: [] } });
+    expect(await f.client.getDealInfo("r1")).toEqual({ seenAt: { "1": 5 }, hands: { A: [2], B: [] }, cardStats: {} });
     expect(await f.client.getStats()).toEqual({ answers: [], games: [], seenCount: 0 });
   });
 });

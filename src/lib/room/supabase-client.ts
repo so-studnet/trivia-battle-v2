@@ -151,7 +151,11 @@ export class SupabaseRoomClient implements RoomClient {
 
   async getDealInfo(roomId: string): Promise<DealInfo> {
     const data = (await this.call("trivia_battle_deal_info", { p_room_id: roomId, p_token: this.token })) as DealInfo;
-    return { seenAt: data?.seenAt ?? {}, hands: { A: data?.hands?.A ?? [], B: data?.hands?.B ?? [] } };
+    return {
+      seenAt: data?.seenAt ?? {},
+      hands: { A: data?.hands?.A ?? [], B: data?.hands?.B ?? [] },
+      cardStats: data?.cardStats ?? {},
+    };
   }
 
   async getStats(): Promise<StatsData> {

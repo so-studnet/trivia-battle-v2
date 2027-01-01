@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import {
+  type Difficulty,
   type FirstPlayerMode,
   MAX_OPENING_SWAPS,
+  MIN_DIFFICULTY_OPTIONS,
   MAX_REDRAWS,
   MAX_TARGET,
   MIN_TARGET,
@@ -61,6 +63,8 @@ export function LobbyScreen({
   const setRedraws = (redraws: number) => session.dispatch({ type: "updateSettings", settings: { ...settings, redraws } });
   const setOpeningSwaps = (openingSwaps: number) =>
     session.dispatch({ type: "updateSettings", settings: { ...settings, openingSwaps } });
+  const setMinDifficulty = (minDifficulty: Difficulty) =>
+    session.dispatch({ type: "updateSettings", settings: { ...settings, minDifficulty } });
 
   const names: Record<Seat, string> = { A: room.hostName, B: room.guestName ?? "ゲスト" };
   const firstOptions: { value: FirstPlayerMode; label: string }[] = [
@@ -198,9 +202,35 @@ export function LobbyScreen({
           </div>
         </div>
 
+        <div className="flex flex-col gap-2">
+          <span className="text-sm font-bold text-muted">
+            出題する問題 <span className="text-xs font-normal">（足りなくなったら、ほかの難しさの問題も出ます）</span>
+          </span>
+          <div className="grid grid-cols-3 gap-1 rounded-2xl bg-surface-2 p-1" role="radiogroup" aria-label="出題する問題" data-testid="min-difficulty">
+            {MIN_DIFFICULTY_OPTIONS.map((o) => {
+              const active = settings.minDifficulty === o.value;
+              return (
+                <button
+                  key={o.value}
+                  type="button"
+                  role="radio"
+                  aria-checked={active}
+                  disabled={!isHost}
+                  onClick={() => setMinDifficulty(o.value)}
+                  className={`min-h-10 truncate rounded-xl px-1 text-sm font-bold transition ${
+                    active ? "bg-surface text-primary shadow" : "text-muted"
+                  } disabled:cursor-default`}
+                >
+                  {o.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
         <Stepper
           label="試合開始時の入れ替え"
-          note="最初の出題で入れ替えられる枚数"
+          note="最初の出題の前に、2人が入れ替えられる枚数"
           unit="枚"
           value={settings.openingSwaps}
           max={MAX_OPENING_SWAPS}

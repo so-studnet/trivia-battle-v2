@@ -37,6 +37,21 @@ Claude に「正答率の高い問題を外して」などと頼むときは、�
 
 2026-12-31 11:00（UTC、`BET_TABLE_SINCE`）より前の回答は「当たっても外れても `bet` 点」のルールでした。点数を集計するときは `answered_at` で使い分けます。
 
+## 難しさの見積もりと実際
+
+`trivia_battle_question_stats.difficulty` は問題を作ったときの見積もり（1 = かんたん, 2 = ふつう, 3 = むずかしい）です。アプリは対戦ごとに、実際の回答で補正した難しさを使います（補正のしかたは docs/requirements.md）。
+
+```sql
+-- 見積もりと実際の正答率がずれている問題（回答10回以上）
+select id, genre, difficulty, answers, correct_rate, text
+from public.trivia_battle_question_stats
+where answers >= 10
+  and ((difficulty = 1 and correct_rate < 0.6) or (difficulty = 3 and correct_rate > 0.8))
+order by answers desc;
+```
+
+見積もりを直すときは `src/data/trivia.json` の `difficulty` を変えて `npm run questions:sql` を実行します。
+
 ## 数字の読み方
 
 - **正答率が高い**（例：90%以上）＝ 簡単すぎる。ウソの問題なら「ウソだとすぐわかる」、本当の問題なら「有名すぎる」

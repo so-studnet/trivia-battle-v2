@@ -10,6 +10,8 @@ import {
   BET_TABLE,
   betPoints,
   cleanHands,
+  crowdDifficulty,
+  difficultyOverrides,
   initialRoomState,
   normalizeRoomState,
   reduce,
@@ -25,6 +27,7 @@ function makeCards(n: number, genres: Genre[] = GENRE_LIST): TriviaCard[] {
     isTrue: (i + 1) % 2 === 1, // 奇数が本当
     explanation: `解説${i + 1}`,
     genre: genres[i % genres.length],
+    difficulty: 2 as const,
   }));
 }
 
@@ -52,7 +55,8 @@ function apply(state: RoomState, steps: [Seat, Action][], c: RuleContext = ctx):
   }, state);
 }
 
-function started(firstPlayer: "A" | "B" = "A", targetScore = 3, c: RuleContext = ctx): RoomState {
+/** 対戦を始めた直後（試合開始時の入れ替えの時間）の状態 */
+function opening(firstPlayer: "A" | "B" = "A", targetScore = 3, c: RuleContext = ctx): RoomState {
   return apply(
     initialRoomState(),
     [
@@ -60,6 +64,18 @@ function started(firstPlayer: "A" | "B" = "A", targetScore = 3, c: RuleContext =
       ["A", { type: "setReady", ready: true }],
       ["B", { type: "setReady", ready: true }],
       ["A", { type: "start" }],
+    ],
+    c,
+  );
+}
+
+/** 対戦を始め、2人とも入れ替えずに最初の出題に進んだ状態 */
+function started(firstPlayer: "A" | "B" = "A", targetScore = 3, c: RuleContext = ctx): RoomState {
+  return apply(
+    opening(firstPlayer, targetScore, c),
+    [
+      ["A", { type: "openingSwap", cardIds: [] }],
+      ["B", { type: "openingSwap", cardIds: [] }],
     ],
     c,
   );
@@ -89,14 +105,26 @@ describe("ロビー", () => {
     expect(initialRoomState().settings.targetScore).toBe(8);
   });
 
-  it("両者が準備完了ならホストが開始でき、先攻に手札が配られる", () => {
-    const s = started("B");
-    expect(s.game?.phase).toBe("select");
+  it("両者が準備完了ならホストが開始でき、2人に手札が配られて入れ替えの時間になる", () => {
+    const s = opening("B");
+    expect(s.game?.phase).toBe("opening");
     expect(s.game?.questioner).toBe("B");
     expect(s.game?.id).toBe("game-1");
     expect(s.game?.hands.B).toHaveLength(HAND_SIZE);
-    expect(s.game?.hands.A).toHaveLength(0); // 後攻はまだ配られない
-    expect(new Set(s.game?.hands.B).size).toBe(HAND_SIZE);
+    expect(s.game?.hands.A).toHaveLength(HAND_SIZE);
+    expect(new Set([...s.game!.hands.A, ...s.game!.hands.B]).size).toBe(HAND_SIZE * 2);
+  });
+
+  it("入れ替えの枚数が0なら、入れ替えの時間はなく先攻だけに配られる", () => {
+    const s = apply(initialRoomState(), [
+      ["A", { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 3, openingSwaps: 0 } }],
+      ["A", { type: "setReady", ready: true }],
+      ["B", { type: "setReady", ready: true }],
+      ["A", { type: "start" }],
+    ]);
+    expect(s.game?.phase).toBe("select");
+    expect(s.game?.hands.A).toHaveLength(HAND_SIZE);
+    expect(s.game?.hands.B).toHaveLength(0);
   });
 
   it("ゲストは開始できず、準備ができていなければ開始できない", () => {
@@ -117,7 +145,7 @@ describe("ロビー", () => {
       reduce(s0, "B", { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 5 } }, ctx),
     ).toBeNull();
     const s1 = reduce(s0, "A", { type: "updateSettings", settings: { firstPlayer: "B", targetScore: 99 } }, ctx);
-    expect(s1?.settings).toEqual({ firstPlayer: "B", targetScore: 10, redraws: 2, openingSwaps: 2 });
+    expect(s1?.settings).toEqual({ firstPlayer: "B", targetScore: 10, redraws: 2, openingSwaps: 2, minDifficulty: 2 });
   });
 
   it("設定を変えるとゲストの準備完了が外れる", () => {
@@ -276,7 +304,8 @@ describe("出会った問題と手札の持ち越し", () => {
     const s = started("A", 3, { ...ctx, deal: { seenAt: { "1": 5, "2": 5, "3": 5 }, hands: { A: [1, 2, 3], B: [] } } });
     expect(s.game!.hands.A.slice(0, 3)).toEqual([1, 2, 3]);
     expect(s.game!.hands.A).toHaveLength(HAND_SIZE);
-    expect(Object.keys(s.game!.seenAt)).toHaveLength(4); // 新しく出会ったのは1枚だけ
+    expect(s.game!.hands.B).toHaveLength(HAND_SIZE);
+    expect(Object.keys(s.game!.seenAt)).toHaveLength(8); // 新しく出会ったのは A の1枚と B の4枚
   });
 
   it("回答者が出会った問題も記録される", () => {
@@ -335,9 +364,9 @@ describe("出会った問題と手札の持ち越し", () => {
 
 describe("引き直しと試合開始時の入れ替え", () => {
   it("初期値は、引き直し1試合2回・開始時の入れ替え2枚", () => {
-    const s = started("A", 10);
+    const s = opening("A", 10);
     expect(s.settings).toMatchObject({ redraws: 2, openingSwaps: 2 });
-    expect(s.game).toMatchObject({ redrawsLeft: { A: 2, B: 2 }, openingLeft: { A: 2, B: 2 } });
+    expect(s.game).toMatchObject({ redrawsLeft: { A: 2, B: 2 }, openingLeft: { A: 2, B: 2 }, openingDone: [] });
   });
 
   it("引き直すと、選んだ1枚を捨てて新しい1枚を引き、回数が減る", () => {
@@ -364,32 +393,39 @@ describe("引き直しと試合開始時の入れ替え", () => {
     expect(fresh.game!.redrawsLeft!.A).toBe(2);
   });
 
-  it("試合開始時は決められた枚数までまとめて入れ替えられ、1回だけ", () => {
-    const s = started("A", 10);
+  it("試合開始時は、2人それぞれが決められた枚数までまとめて1回だけ入れ替えられる", () => {
+    const s = opening("A", 10);
     const [a, b, c] = s.game!.hands.A;
     expect(reduce(s, "A", { type: "openingSwap", cardIds: [a, b, c] }, ctx)).toBeNull(); // 3枚は多すぎる
+    expect(reduce(s, "A", { type: "openingSwap", cardIds: [s.game!.hands.B[0]] }, ctx)).toBeNull(); // 相手の札
     const r = reduce(s, "A", { type: "openingSwap", cardIds: [a, b] }, ctx)!;
+    expect(r.game!.phase).toBe("opening"); // B がまだ
     expect(r.game!.hands.A).toHaveLength(HAND_SIZE);
     expect(r.game!.hands.A).not.toContain(a);
     expect(r.game!.hands.A).not.toContain(b);
     expect(r.game!.openingLeft).toEqual({ A: 0, B: 2 });
-    expect(reduce(r, "A", { type: "openingSwap", cardIds: [r.game!.hands.A[0]] }, ctx)).toBeNull();
+    expect(r.game!.discarded).toEqual([]); // 出題の「選ばれなかった」記録には入れない
+    expect(reduce(r, "A", { type: "openingSwap", cardIds: [] }, ctx)).toBeNull(); // 2回目はできない
+    // 入れ替えの時間のあいだは、まだ出題できない
+    expect(reduce(r, "A", { type: "selectCard", cardId: r.game!.hands.A[0] }, ctx)).toBeNull();
+    // B も入れ替えると、最初の出題に進む
+    const t = reduce(r, "B", { type: "openingSwap", cardIds: [r.game!.hands.B[0]] }, ctx)!;
+    expect(t.game!.phase).toBe("select");
+    expect(t.game!.openingDone).toEqual(["A", "B"]);
+    expect(t.game!.hands.B).toHaveLength(HAND_SIZE);
+    expect(new Set([...t.game!.hands.A, ...t.game!.hands.B]).size).toBe(HAND_SIZE * 2);
     // 入れ替えたあとでも、ターン中の引き直しは使える
-    expect(reduce(r, "A", { type: "redraw", cardId: r.game!.hands.A[0] }, ctx)).not.toBeNull();
+    expect(reduce(t, "A", { type: "redraw", cardId: t.game!.hands.A[0] }, ctx)).not.toBeNull();
   });
 
-  it("入れ替えずに最初の出題を選ぶと、開始時の入れ替えはできなくなる", () => {
-    const s = started("A", 10);
-    let r = apply(s, [
-      ["A", { type: "selectCard", cardId: s.game!.hands.A[0] }],
-      ["B", { type: "guess", answer: true, bet: 1 }],
-      ["A", { type: "next" }],
-      ["B", { type: "next" }],
+  it("入れ替えない人は「このまま」（0枚）で終えられる", () => {
+    const s = opening("A", 10);
+    const r = apply(s, [
+      ["B", { type: "openingSwap", cardIds: [] }],
+      ["A", { type: "openingSwap", cardIds: [] }],
     ]);
-    // B はまだ最初の出題前なので入れ替えられる
-    expect(r.game!.openingLeft).toEqual({ A: 0, B: 2 });
-    r = reduce(r, "B", { type: "openingSwap", cardIds: [r.game!.hands.B[0]] }, ctx)!;
-    expect(r.game!.openingLeft!.B).toBe(0);
+    expect(r.game!.phase).toBe("select");
+    expect(r.game!.hands).toEqual(s.game!.hands);
   });
 
   it("捨てたカードは、そのターンの「手札にあったが選ばれなかった」記録に入る", () => {
@@ -444,7 +480,7 @@ describe("normalizeRoomState", () => {
     expect(normalizeRoomState(null)).toEqual(initialRoomState());
     expect(normalizeRoomState({ settings: { firstPlayer: "X", targetScore: "7" } })).toEqual({
       ...initialRoomState(),
-      settings: { firstPlayer: "random", targetScore: 7, redraws: 2, openingSwaps: 2 },
+      settings: { firstPlayer: "random", targetScore: 7, redraws: 2, openingSwaps: 2, minDifficulty: 2 },
     });
     expect(normalizeRoomState({ game: { phase: "select" } }).game).toBeNull();
   });
@@ -452,5 +488,69 @@ describe("normalizeRoomState", () => {
   it("正しい対戦状態はそのまま残る", () => {
     const s = started();
     expect(normalizeRoomState(JSON.parse(JSON.stringify(s)))).toEqual(s);
+  });
+});
+
+describe("問題の難しさ", () => {
+  // 1〜12 は かんたん・ふつう・むずかしい を順番に
+  const mixed: TriviaCard[] = makeCards(12).map((c, i) => ({ ...c, difficulty: ((i % 3) + 1) as 1 | 2 | 3 }));
+  const level = (id: number) => mixed.find((c) => c.id === id)!.difficulty;
+  const base = { hands: { A: [] as number[], B: [] as number[] }, seenAt: {}, startedAt: 0 };
+
+  it("下限以上の難しさの問題から配る", () => {
+    const r = refillHand({ ...base, minDifficulty: 3 }, "A", mixed, () => 0, 1);
+    expect(r.hands.A.map(level)).toEqual([3, 3, 3, 3]);
+    const n = refillHand({ ...base, minDifficulty: 2 }, "A", mixed, () => 0, 1);
+    expect(n.hands.A.every((id) => level(id) >= 2)).toBe(true);
+  });
+
+  it("下限以上の問題が足りなければ、まだ出会っていない下の難しさの問題を配る（出会った問題より先）", () => {
+    const seenAt = Object.fromEntries(mixed.filter((c) => c.difficulty === 3 && c.id > 3).map((c) => [String(c.id), 0]));
+    const r = refillHand({ ...base, seenAt, startedAt: 10, minDifficulty: 3 }, "A", mixed, () => 0, 11);
+    // むずかしいでまだ出会っていないのは 3 だけ → 残りは ふつう（下限に近い方）から
+    expect(r.hands.A).toContain(3);
+    expect(r.hands.A.filter((id) => id !== 3).map(level)).toEqual([2, 2, 2]);
+  });
+
+  it("実際の回答で難しさを補正する（回答が少ないうちは問題に付けた難しさのまま）", () => {
+    expect(crowdDifficulty(1, 0, 0)).toBe(1);
+    expect(crowdDifficulty(1, 1, 0)).toBe(1); // 1回外れただけでは変わらない
+    expect(crowdDifficulty(1, 10, 2)).toBe(3); // 10回中2回しか当たらない
+    expect(crowdDifficulty(3, 15, 15)).toBe(1); // 15回全部当たる
+    expect(crowdDifficulty(2, 20, 13)).toBe(2);
+  });
+
+  it("補正で変わった問題だけを対戦に記録し、配るときに使う", () => {
+    const stats = { "1": [10, 1] as [number, number], "2": [1, 1] as [number, number] };
+    expect(difficultyOverrides(mixed, stats)).toEqual({ "1": 3 });
+    const s = apply(
+      initialRoomState(),
+      [
+        ["A", { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 3, minDifficulty: 3 } }],
+        ["A", { type: "setReady", ready: true }],
+        ["B", { type: "setReady", ready: true }],
+        ["A", { type: "start" }],
+      ],
+      { ...ctx, cards: mixed, deal: { seenAt: {}, hands: { A: [], B: [] }, cardStats: stats } },
+    );
+    expect(s.game!.levels).toEqual({ "1": 3 });
+    expect(s.game!.minDifficulty).toBe(3);
+    // かんたんだった 1 も、実際には難しいので「むずかしいだけ」で配られる
+    expect([...s.game!.hands.A, ...s.game!.hands.B]).toContain(1);
+  });
+
+  it("配る問題の難しさはホストが変えられ、初期値は「ふつう以上」", () => {
+    expect(initialRoomState().settings.minDifficulty).toBe(2);
+    const s = reduce(
+      initialRoomState(),
+      "A",
+      { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 8, minDifficulty: 3 } },
+      ctx,
+    );
+    expect(s?.settings.minDifficulty).toBe(3);
+    expect(
+      reduce(initialRoomState(), "A", { type: "updateSettings", settings: { firstPlayer: "A", targetScore: 8, minDifficulty: 9 as 1 } }, ctx)
+        ?.settings.minDifficulty ?? 2,
+    ).toBe(2);
   });
 });

@@ -10,6 +10,7 @@ const cards: TriviaCard[] = Array.from({ length: 8 }, (_, i) => ({
   isTrue: i % 2 === 0,
   explanation: "",
   genre: "animals",
+  difficulty: 2,
 }));
 
 /** 2人で共有するメモリ上の「サーバー」 */
@@ -160,6 +161,9 @@ describe("RoomSession", () => {
     await host.dispatch({ type: "updateSettings", settings: { firstPlayer: "A", targetScore: 5 } });
     await guest.dispatch({ type: "setReady", ready: true });
     await host.dispatch({ type: "start" });
+    expect(guest.getSnapshot().room!.state.game!.phase).toBe("opening");
+    await guest.dispatch({ type: "openingSwap", cardIds: [] });
+    await host.dispatch({ type: "openingSwap", cardIds: [] });
     const g = guest.getSnapshot().room!.state.game!;
     expect(g.phase).toBe("select");
     await host.dispatch({ type: "selectCard", cardId: g.hands.A[0] });
