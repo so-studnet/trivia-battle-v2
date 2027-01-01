@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { type AdminQuestionRaw, filterRows, genreRows, questionRows, reviewFlag, sortRows } from "./admin";
-import type { TriviaCard } from "./game";
+import { type AdminQuestionRaw, cardStatsOf, difficultyRows, filterRows, genreRows, questionRows, reviewFlag, sortRows } from "./admin";
+import { difficultyModel, levelOfScore, type TriviaCard } from "./game";
 
 const cards: TriviaCard[] = [
   { id: 1, text: "タコの心臓", isTrue: true, explanation: "", genre: "animals", difficulty: 2 },
@@ -62,5 +62,42 @@ describe("sortRows / filterRows", () => {
     expect(filterRows(rows, { ...base, onlyFlagged: true }).map((r) => r.card.id)).toEqual([1]);
     expect(filterRows(rows, { ...base, search: "イカ" }).map((r) => r.card.id)).toEqual([3]);
     expect(filterRows(rows, { ...base, search: "2" }).map((r) => r.card.id)).toEqual([2]);
+  });
+});
+
+describe("難易度", () => {
+  const rows = questionRows(raw, cards);
+
+  it("各問題に 1〜100 の難易度と、そこから決まる難しさを付ける", () => {
+    for (const r of rows) {
+      expect(r.score).toBeGreaterThanOrEqual(1);
+      expect(r.score).toBeLessThanOrEqual(100);
+      expect(r.level).toBe(levelOfScore(r.score));
+    }
+    // 回答のない問題は見積もりどおり
+    const none = rows.find((r) => r.answers === 0)!;
+    expect(none.level).toBe(none.card.difficulty);
+  });
+
+  it("並べ替えと難しさでの絞り込みができる", () => {
+    const sorted = sortRows(rows, "score", true);
+    expect(sorted.map((r) => r.score)).toEqual([...rows.map((r) => r.score)].sort((a, b) => b - a));
+    const f = { genre: "all", answer: "all", minAnswers: 0, onlyFlagged: false, search: "" } as const;
+    for (const d of [1, 2, 3] as const) {
+      expect(filterRows(rows, { ...f, level: d }).every((r) => r.level === d)).toBe(true);
+    }
+    expect(filterRows(rows, { ...f, level: "all" })).toHaveLength(rows.length);
+  });
+
+  it("見積もりごとに実際の正答率と前提をまとめる", () => {
+    const model = difficultyModel(cards, cardStatsOf(raw));
+    const list = difficultyRows(questionRows(raw, cards, model), model);
+    expect(list.map((d) => d.estimate)).toEqual([1, 2, 3]);
+    const total = list.reduce((s, d) => s + d.questions, 0);
+    expect(total).toBe(cards.length);
+    for (const d of list) {
+      expect(d.nowLevels[1] + d.nowLevels[2] + d.nowLevels[3]).toBe(d.questions);
+      if (d.answers === 0) expect(d.actualRate).toBeNull();
+    }
   });
 });

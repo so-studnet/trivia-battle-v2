@@ -10,22 +10,35 @@ import {
   REVIEW_LOW,
   REVIEW_MIN_ANSWERS,
   type SortKey,
+  cardStatsOf,
+  difficultyRows,
   filterRows,
   genreRows,
   questionRows,
   sortRows,
 } from "@/lib/domain/admin";
-import { GENRES, genreLabel } from "@/lib/domain/game";
+import {
+  DIFFICULTY_LABELS,
+  type Difficulty,
+  type DifficultyModel,
+  GENRES,
+  SCORE_EASY_BELOW,
+  SCORE_HARD_FROM,
+  difficultyModel,
+  genreLabel,
+  levelOfScore,
+} from "@/lib/domain/game";
 import { formatRate } from "@/lib/domain/stats";
 import { getRoomClient } from "@/lib/room/client";
 import { TRIVIA } from "@/lib/trivia";
 import { Button, Panel, Spinner, TruthBadge } from "./ui";
 
-type Tab = "overview" | "questions" | "genres" | "players" | "feedback";
+type Tab = "overview" | "questions" | "difficulty" | "genres" | "players" | "feedback";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "overview", label: "概要" },
   { id: "questions", label: "問題" },
+  { id: "difficulty", label: "難しさ" },
   { id: "genres", label: "ジャンル" },
   { id: "players", label: "プレイヤー" },
   { id: "feedback", label: "フィードバック" },
@@ -59,7 +72,8 @@ export function AdminDashboardView() {
     void load();
   }, [load]);
 
-  const rows = useMemo(() => (data ? questionRows(data.questions, TRIVIA) : []), [data]);
+  const model = useMemo(() => difficultyModel(TRIVIA, data ? cardStatsOf(data.questions) : {}), [data]);
+  const rows = useMemo(() => (data ? questionRows(data.questions, TRIVIA, model) : []), [data, model]);
 
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-5xl flex-col gap-4 px-4 py-6">
@@ -114,6 +128,8 @@ export function AdminDashboardView() {
         <Overview data={data} rows={rows} onShowFlagged={() => setTab("questions")} />
       ) : tab === "questions" ? (
         <Questions rows={rows} />
+      ) : tab === "difficulty" ? (
+        <DifficultyView rows={rows} model={model} />
       ) : tab === "genres" ? (
         <Genres rows={rows} />
       ) : tab === "players" ? (
@@ -222,6 +238,7 @@ function DailyChart({ daily, until }: { daily: AdminDashboard["daily"]; until: s
 }
 
 const SORTS: { key: SortKey; label: string }[] = [
+  { key: "score", label: "難易度" },
   { key: "answers", label: "回答数" },
   { key: "correctRate", label: "正答率" },
   { key: "pickRate", label: "選ばれやすさ" },
@@ -234,9 +251,9 @@ function toCsv(rows: QuestionRow[]): string {
     const s = v === null ? "" : String(v);
     return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   };
-  const head = ["id", "genre", "is_true", "text", "answers", "correct_rate", "guessed_true_rate", "avg_bet", "offered", "picked", "pick_rate", "flag"];
+  const head = ["id", "genre", "is_true", "text", "difficulty_estimate", "difficulty_score", "difficulty_level", "answers", "correct_rate", "guessed_true_rate", "avg_bet", "offered", "picked", "pick_rate", "flag"];
   const body = rows.map((r) =>
-    [r.card.id, r.card.genre, r.card.isTrue, r.card.text, r.answers, r.correctRate, r.guessedTrueRate, r.avgBet, r.offered, r.picked, r.pickRate, r.flag]
+    [r.card.id, r.card.genre, r.card.isTrue, r.card.text, r.card.difficulty, r.score, r.level, r.answers, r.correctRate, r.guessedTrueRate, r.avgBet, r.offered, r.picked, r.pickRate, r.flag]
       .map((v) => esc(typeof v === "number" ? Math.round(v * 1000) / 1000 : (v as string | null)))
       .join(","),
   );
@@ -244,7 +261,7 @@ function toCsv(rows: QuestionRow[]): string {
 }
 
 function Questions({ rows }: { rows: QuestionRow[] }) {
-  const [filter, setFilter] = useState<QuestionFilter>({ genre: "all", answer: "all", minAnswers: 0, onlyFlagged: false, search: "" });
+  const [filter, setFilter] = useState<QuestionFilter>({ genre: "all", answer: "all", level: "all", minAnswers: 0, onlyFlagged: false, search: "" });
   const [sort, setSort] = useState<{ key: SortKey; desc: boolean }>({ key: "answers", desc: true });
   const [open, setOpen] = useState<number | null>(null);
   const shown = useMemo(() => sortRows(filterRows(rows, filter), sort.key, sort.desc), [rows, filter, sort]);
@@ -281,6 +298,19 @@ function Questions({ rows }: { rows: QuestionRow[] }) {
           <option value="all">本当もウソも</option>
           <option value="true">本当だけ</option>
           <option value="false">ウソだけ</option>
+        </select>
+        <select
+          className={field}
+          value={String(filter.level ?? "all")}
+          onChange={(e) => setFilter({ ...filter, level: e.target.value === "all" ? "all" : (Number(e.target.value) as Difficulty) })}
+          aria-label="難しさ"
+        >
+          <option value="all">すべての難しさ</option>
+          {([1, 2, 3] as const).map((d) => (
+            <option key={d} value={d}>
+              {DIFFICULTY_LABELS[d]}
+            </option>
+          ))}
         </select>
         <label className="flex items-center gap-1 text-sm font-bold text-muted">
           回答
@@ -333,6 +363,7 @@ function Questions({ rows }: { rows: QuestionRow[] }) {
             <tr>
               <th className="px-3 py-2 text-left">ID</th>
               <th className="px-3 py-2 text-left">問題</th>
+              <th className="px-3 py-2 text-right" title="1〜100。大きいほど難しい。見積もりと実際の正答率から計算">難易度</th>
               <th className="px-3 py-2 text-right">回答</th>
               <th className="px-3 py-2 text-right">正答率</th>
               <th className="px-3 py-2 text-right" title="回答者が「本当」と答えた割合">「本当」と答えた</th>
@@ -361,6 +392,12 @@ function Questions({ rows }: { rows: QuestionRow[] }) {
                   <p className={open === r.card.id ? "" : "line-clamp-1"}>{r.card.text}</p>
                   {open === r.card.id && <p className="mt-1 text-xs leading-relaxed text-muted">{r.card.explanation}</p>}
                 </td>
+                <td className="px-3 py-2 text-right">
+                  <ScoreBadge score={r.score} />
+                  {r.card.difficulty !== r.level && (
+                    <div className="mt-0.5 text-[11px] whitespace-nowrap text-muted">見積もり {DIFFICULTY_LABELS[r.card.difficulty]}</div>
+                  )}
+                </td>
                 <td className="px-3 py-2 text-right tabular-nums">{r.answers}</td>
                 <td className="px-3 py-2 text-right tabular-nums font-bold">{formatRate(r.correctRate)}</td>
                 <td className="px-3 py-2 text-right tabular-nums">{formatRate(r.guessedTrueRate)}</td>
@@ -375,8 +412,134 @@ function Questions({ rows }: { rows: QuestionRow[] }) {
         </table>
       </div>
       <p className="text-xs text-muted">
-        行を押すと、問題文の全体と解説が出ます。「選ばれやすさ」は手札に来たときに出題者が選んだ割合で、記録はこの機能を入れた後の対戦からです。
+        行を押すと、問題文の全体と解説が出ます。「難易度」は 1〜100（大きいほど難しい）で、{SCORE_EASY_BELOW}未満がかんたん・{SCORE_HARD_FROM}以上がむずかしい。対戦で配るときもこの区分を使います。「選ばれやすさ」は手札に来たときに出題者が選んだ割合で、記録はこの機能を入れた後の対戦からです。
       </p>
+    </div>
+  );
+}
+
+// 本当・ウソの色（緑・赤）と混ざらないよう、難しさは同じ色の濃さで表す
+const LEVEL_COLOR: Record<Difficulty, string> = {
+  1: "bg-surface-2 text-muted",
+  2: "bg-primary/15 text-primary",
+  3: "bg-primary text-on-primary",
+};
+const LEVEL_BAR: Record<Difficulty, string> = { 1: "bg-primary/25", 2: "bg-primary/60", 3: "bg-primary" };
+
+function ScoreBadge({ score }: { score: number }) {
+  const level = levelOfScore(score);
+  return (
+    <span
+      className={`inline-flex min-w-12 justify-center rounded-full px-2 py-0.5 text-xs font-bold tabular-nums ${LEVEL_COLOR[level]}`}
+      title={DIFFICULTY_LABELS[level]}
+    >
+      {score}
+    </span>
+  );
+}
+
+/** 難しさ：見積もりの当たり具合と、難易度の分布 */
+function DifficultyView({ rows, model }: { rows: QuestionRow[]; model: DifficultyModel }) {
+  const list = difficultyRows(rows, model);
+  // 難易度の分布（10きざみ）
+  const bins = Array.from({ length: 10 }, (_, i) => rows.filter((r) => Math.min(9, Math.floor((r.score - 1) / 10)) === i).length);
+  const maxBin = Math.max(1, ...bins);
+  const byGenre = GENRES.map((g) => {
+    const gr = rows.filter((r) => r.card.genre === g.id);
+    const count = { 1: 0, 2: 0, 3: 0 } as Record<Difficulty, number>;
+    for (const r of gr) count[r.level] += 1;
+    return { ...g, count, avg: gr.length ? gr.reduce((s, r) => s + r.score, 0) / gr.length : 0 };
+  });
+  return (
+    <div className="flex flex-col gap-4" data-testid="admin-difficulty">
+      <Panel className="flex flex-col gap-3">
+        <div>
+          <h2 className="font-bold">見積もりと実際</h2>
+          <p className="text-xs text-muted">
+            問題に付けた難しさ（見積もり）ごとの実際の正答率。「前提」は難易度の計算に使う正答率で、回答が増えるほど実際の正答率に近づきます
+          </p>
+        </div>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[520px] text-sm">
+            <thead className="text-xs whitespace-nowrap text-muted">
+              <tr>
+                <th className="py-1 text-left">見積もり</th>
+                <th className="py-1 text-right">問題</th>
+                <th className="py-1 text-right">回答</th>
+                <th className="py-1 text-right">実際の正答率</th>
+                <th className="py-1 text-right">前提</th>
+                <th className="py-1 text-right">平均の難易度</th>
+                <th className="py-1 text-right">いまの区分（かんたん/ふつう/むずかしい）</th>
+              </tr>
+            </thead>
+            <tbody>
+              {list.map((d) => (
+                <tr key={d.estimate} className="border-t border-border" data-testid={`difficulty-row-${d.estimate}`}>
+                  <td className="py-2 font-bold">{DIFFICULTY_LABELS[d.estimate]}</td>
+                  <td className="py-2 text-right tabular-nums">{d.questions}</td>
+                  <td className="py-2 text-right tabular-nums">{d.answers}</td>
+                  <td className="py-2 text-right font-bold tabular-nums">{formatRate(d.actualRate)}</td>
+                  <td className="py-2 text-right tabular-nums">{formatRate(d.assumedRate)}</td>
+                  <td className="py-2 text-right tabular-nums">{Math.round(d.avgScore)}</td>
+                  <td className="py-2 text-right tabular-nums">
+                    {d.nowLevels[1]} / {d.nowLevels[2]} / {d.nowLevels[3]}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Panel>
+
+      <Panel className="flex flex-col gap-3">
+        <div>
+          <h2 className="font-bold">難易度の分布</h2>
+          <p className="text-xs text-muted">
+            全{rows.length}問。{SCORE_EASY_BELOW}未満がかんたん・{SCORE_HARD_FROM}以上がむずかしい
+          </p>
+        </div>
+        <div className="flex h-32 items-end gap-1 border-b border-border">
+          {bins.map((n, i) => {
+            const level = levelOfScore(i * 10 + 5);
+            return (
+              <div key={i} className="flex h-full flex-1 flex-col items-center justify-end gap-1" title={`${i * 10 + 1}〜${i * 10 + 10}：${n}問`}>
+                <span className="text-[10px] tabular-nums text-muted">{n || ""}</span>
+                <span
+                  className={`block w-full rounded-t ${LEVEL_BAR[level]}`}
+                  style={{ height: n ? `${(n / maxBin) * 85}%` : "0" }}
+                />
+              </div>
+            );
+          })}
+        </div>
+        <div className="flex justify-between text-[11px] text-muted tabular-nums">
+          <span>1（やさしい）</span>
+          <span>100（むずかしい）</span>
+        </div>
+      </Panel>
+
+      <Panel className="flex flex-col gap-3">
+        <h2 className="font-bold">ジャンルごとの難しさ</h2>
+        <ul className="flex flex-col gap-3">
+          {byGenre.map((g) => {
+            const total = g.count[1] + g.count[2] + g.count[3] || 1;
+            return (
+              <li key={g.id} className="grid grid-cols-[7rem_1fr_auto] items-center gap-3 text-sm">
+                <span className="font-bold">{g.label}</span>
+                <span className="flex h-2.5 overflow-hidden rounded bg-surface-2">
+                  {([1, 2, 3] as const).map((d) => (
+                    <span key={d} className={LEVEL_BAR[d]} style={{ width: `${(g.count[d] / total) * 100}%` }} />
+                  ))}
+                </span>
+                <span className="text-right text-xs text-muted tabular-nums">
+                  平均 <b className="text-sm text-text">{Math.round(g.avg)}</b>・{g.count[1]}/{g.count[2]}/{g.count[3]}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+        <p className="text-xs text-muted">棒は左から かんたん・ふつう・むずかしい の問題の割合</p>
+      </Panel>
     </div>
   );
 }
