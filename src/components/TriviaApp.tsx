@@ -25,6 +25,7 @@ export function TriviaApp() {
   const snap = useSyncExternalStore(s.subscribe, s.getSnapshot, s.getServerSnapshot);
   const [view, setView] = useState<"title" | "stats">("title");
   const [feedbackFrom, setFeedbackFrom] = useState<string | null>(null);
+  const [feedbackPreset, setFeedbackPreset] = useState("");
 
   useEffect(() => {
     void s.restore();
@@ -39,7 +40,10 @@ export function TriviaApp() {
 
   const { player, room } = snap;
   const seat = room ? seatOf(room, player?.id ?? null) : null;
-  const openFeedback = (page: string) => setFeedbackFrom(page);
+  const openFeedback = (page: string, preset = "") => {
+    setFeedbackPreset(preset);
+    setFeedbackFrom(page);
+  };
 
   let screen;
   if (snap.restoring) {
@@ -52,7 +56,7 @@ export function TriviaApp() {
     screen = <LoginScreen session={s} busy={snap.busy} error={snap.error} onFeedback={() => openFeedback("login")} />;
   } else if (room && seat) {
     screen = room.state.game ? (
-      <GameScreen session={s} room={room} seat={seat} error={snap.error} onFeedback={() => openFeedback("game")} />
+      <GameScreen session={s} room={room} seat={seat} error={snap.error} onFeedback={(preset, page) => openFeedback(page ?? "game", preset)} />
     ) : (
       <LobbyScreen session={s} room={room} seat={seat} error={snap.error} />
     );
@@ -83,7 +87,7 @@ export function TriviaApp() {
         </div>
       )}
       {screen}
-      <FeedbackDialog session={s} page={feedbackFrom} onClose={() => setFeedbackFrom(null)} />
+      <FeedbackDialog session={s} page={feedbackFrom} preset={feedbackPreset} onClose={() => setFeedbackFrom(null)} />
     </div>
   );
 }

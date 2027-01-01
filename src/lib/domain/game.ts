@@ -42,6 +42,53 @@ export const DEFAULT_REDRAWS = 2;
 export const MAX_OPENING_SWAPS = 4;
 export const DEFAULT_OPENING_SWAPS = 2;
 
+/** 問題の難しさ（1 = かんたん, 2 = ふつう, 3 = むずかしい） */
+export type Difficulty = 1 | 2 | 3;
+export const DIFFICULTY_LABELS: Record<Difficulty, string> = { 1: "かんたん", 2: "ふつう", 3: "むずかしい" };
+/** 部屋の設定「出題する問題」の選択肢（この難しさ以上の問題を配る） */
+export const MIN_DIFFICULTY_OPTIONS: readonly { value: Difficulty; label: string }[] = [
+  { value: 1, label: "すべて" },
+  { value: 2, label: "ふつう以上" },
+  { value: 3, label: "むずかしいだけ" },
+];
+export const DEFAULT_MIN_DIFFICULTY: Difficulty = 2;
+
+/**
+ * 実際の回答で難しさを補正する。
+ * 問題に付けた難しさを「あらかじめの正答率」（かんたん85%・ふつう65%・むずかしい45%）とみなし、
+ * CROWD_WEIGHT 回ぶんの回答として実際の回答と混ぜる。回答が増えるほど実際の正答率に近づく。
+ */
+export const PRIOR_RATE: Record<Difficulty, number> = { 1: 0.85, 2: 0.65, 3: 0.45 };
+export const CROWD_WEIGHT = 10;
+
+export function crowdDifficulty(prior: Difficulty, answers: number, correct: number): Difficulty {
+  if (!(answers > 0)) return prior;
+  const rate = (correct + CROWD_WEIGHT * PRIOR_RATE[prior]) / (answers + CROWD_WEIGHT);
+  if (rate >= 0.75) return 1;
+  if (rate >= 0.55) return 2;
+  return 3;
+}
+
+/** 実際の回答で補正した難しさのうち、問題に付けた難しさと違うものだけを返す（対戦の状態に保存する） */
+export function difficultyOverrides(
+  cards: readonly TriviaCard[],
+  stats: Record<string, readonly [number, number]> | undefined,
+): Record<string, Difficulty> {
+  const out: Record<string, Difficulty> = {};
+  if (!stats) return out;
+  for (const c of cards) {
+    const s = stats[String(c.id)];
+    if (!s) continue;
+    const level = crowdDifficulty(c.difficulty, s[0], s[1]);
+    if (level !== c.difficulty) out[String(c.id)] = level;
+  }
+  return out;
+}
+
+export function isDifficulty(v: unknown): v is Difficulty {
+  return v === 1 || v === 2 || v === 3;
+}
+
 export type Genre =
   | "animals"
   | "space"
@@ -73,6 +120,8 @@ export interface TriviaCard {
   isTrue: boolean;
   explanation: string;
   genre: Genre;
+  /** 問題を作ったときに見積もった難しさ。実際の回答が集まると対戦ごとに補正される */
+  difficulty: Difficulty;
 }
 
 export interface Settings {
@@ -80,8 +129,10 @@ export interface Settings {
   targetScore: number;
   /** ターン中の引き直し（1試合に1人あたりの回数） */
   redraws: number;
-  /** その試合で最初に出題者になったときに入れ替えられる枚数（1人あたり） */
+  /** 試合開始時（最初の出題の前）に入れ替えられる枚数（1人あたり）。0 なら入れ替えの時間はない */
   openingSwaps: number;
+  /** 配る問題の難しさの下限（足りなくなったら下の難しさの問題も配る） */
+  minDifficulty: Difficulty;
 }
 
 export interface Turn {
@@ -98,7 +149,8 @@ export interface Turn {
   offered?: number[];
 }
 
-export type Phase = "select" | "guess" | "result" | "over";
+/** opening = 試合開始時の入れ替え（2人同時）, select = 出題を選ぶ, guess = 回答, result = 結果, over = 試合終了 */
+export type Phase = "opening" | "select" | "guess" | "result" | "over";
 
 /**
  * 対戦開始時にサーバーから受け取る、2人の「出会った問題」の情報。
@@ -109,6 +161,8 @@ export interface DealInfo {
   seenAt: Record<string, number>;
   /** 前の対戦から持ち越した手札（新しい相手がまだ出会っていないものだけ） */
   hands: Record<Seat, number[]>;
+  /** 問題ごとの実際の回答数と正解数（難しさの補正に使う） */
+  cardStats?: Record<string, [number, number]>;
 }
 
 export interface Game {
@@ -131,8 +185,14 @@ export interface Game {
   offered?: number[];
   /** 残りの引き直しの回数 */
   redrawsLeft?: Record<Seat, number>;
-  /** 試合開始時の入れ替えで、まだ入れ替えられる枚数（最初の出題を選ぶと 0 になる） */
+  /** 試合開始時の入れ替えで、まだ入れ替えられる枚数 */
   openingLeft?: Record<Seat, number>;
+  /** 試合開始時の入れ替えを終えた人（2人そろうと最初の出題に進む） */
+  openingDone?: Seat[];
+  /** 配る問題の難しさの下限（対戦開始時の設定） */
+  minDifficulty?: Difficulty;
+  /** 実際の回答で補正した難しさ（問題に付けた難しさと違うものだけ） */
+  levels?: Record<string, Difficulty>;
   /** このターンに捨てたカード（出題を選ぶと offered に入れて空にする） */
   discarded?: number[];
   acks: Seat[]; // 結果画面で「次へ」を押した人
@@ -175,6 +235,7 @@ export function initialRoomState(): RoomState {
       targetScore: DEFAULT_TARGET,
       redraws: DEFAULT_REDRAWS,
       openingSwaps: DEFAULT_OPENING_SWAPS,
+      minDifficulty: DEFAULT_MIN_DIFFICULTY,
     },
     game: null,
   };
@@ -225,7 +286,7 @@ function shuffled<T>(items: readonly T[], random: () => number): T[] {
  * 配った問題は seenAt に記録する。元のオブジェクトは変えない。
  */
 export function refillHand(
-  game: Pick<Game, "hands" | "seenAt" | "startedAt">,
+  game: Pick<Game, "hands" | "seenAt" | "startedAt" | "minDifficulty" | "levels">,
   seat: Seat,
   cards: readonly TriviaCard[],
   random: () => number,
@@ -244,18 +305,24 @@ export function refillHand(
     seenAt[String(id)] = now;
   };
 
-  // 1. まだ2人とも出会っていない問題（ジャンルがかぶらないものを優先）
+  // 1. まだ2人とも出会っていない問題（ジャンルがかぶらないものを優先）。
+  //    難しさが下限以上のものから配り、足りなければ下限に近い難しさのものから
+  const min = game.minDifficulty ?? 1;
+  const level = (c: TriviaCard) => game.levels?.[String(c.id)] ?? c.difficulty ?? 2;
+  const rank = (c: TriviaCard) => (level(c) >= min ? 0 : min - level(c));
   const fresh = shuffled(
     cards.filter((c) => !(String(c.id) in seenAt) && !inHands.has(c.id)),
     random,
   );
+  const topRank = () => Math.min(...fresh.map(rank));
   while (hand.length < HAND_SIZE && fresh.length > 0) {
-    const i = fresh.findIndex((c) => !genres.has(c.genre));
-    const [card] = fresh.splice(Math.max(i, 0), 1);
+    const r = topRank();
+    const i = fresh.findIndex((c) => rank(c) === r && !genres.has(c.genre));
+    const [card] = fresh.splice(i >= 0 ? i : fresh.findIndex((c) => rank(c) === r), 1);
     take(card.id);
   }
 
-  // 2. 足りなければ、この対戦より前に出会った問題を古い順に
+  // 2. 足りなければ、この対戦より前に出会った問題を古い順に（難しさが下限以上のものを先に）
   if (hand.length < HAND_SIZE) {
     const old = shuffled(
       cards.filter((c) => {
@@ -263,7 +330,7 @@ export function refillHand(
         return t !== undefined && t < game.startedAt && !inHands.has(c.id);
       }),
       random,
-    ).sort((a, b) => seenAt[String(a.id)] - seenAt[String(b.id)]);
+    ).sort((a, b) => rank(a) - rank(b) || seenAt[String(a.id)] - seenAt[String(b.id)]);
     for (const card of old) {
       if (hand.length >= HAND_SIZE) break;
       take(card.id);
@@ -303,25 +370,37 @@ export function cleanHands(
 function startGame(state: RoomState, ctx: RuleContext): Game {
   const firstPlayer = resolveFirstPlayer(state.settings.firstPlayer, ctx.random);
   const startedAt = ctx.now();
+  const levels = difficultyOverrides(ctx.cards, ctx.deal?.cardStats);
+  const minDifficulty = state.settings.minDifficulty;
   const base = {
     hands: cleanHands(ctx.deal?.hands, ctx.cards),
     seenAt: { ...(ctx.deal?.seenAt ?? {}) },
     startedAt,
+    minDifficulty,
+    levels,
   };
-  const { hands, seenAt } = refillHand(base, firstPlayer, ctx.cards, ctx.random, startedAt);
+  // 試合開始時の入れ替えがあるときは、2人とも手札を見てから始めるので両方に配る
+  const opening = state.settings.openingSwaps > 0;
+  const first = refillHand(base, firstPlayer, ctx.cards, ctx.random, startedAt);
+  const { hands, seenAt } = opening
+    ? refillHand({ ...base, ...first }, other(firstPlayer), ctx.cards, ctx.random, startedAt)
+    : first;
   return {
     id: ctx.newId(),
     startedAt,
     round: 1,
     firstPlayer,
     questioner: firstPlayer,
-    phase: "select",
+    phase: opening ? "opening" : "select",
     scores: { A: 0, B: 0 },
     hands,
     seenAt,
     cardId: null,
     redrawsLeft: { A: state.settings.redraws, B: state.settings.redraws },
     openingLeft: { A: state.settings.openingSwaps, B: state.settings.openingSwaps },
+    openingDone: [],
+    minDifficulty,
+    levels,
     discarded: [],
     acks: [],
     history: [],
@@ -330,11 +409,17 @@ function startGame(state: RoomState, ctx: RuleContext): Game {
 }
 
 /** 手札から cardIds を捨てて、同じ枚数を補充する（捨てたカードは出会った問題のままなので、もう配られない） */
-function discardAndRefill(game: Game, seat: Seat, cardIds: readonly number[], ctx: RuleContext): Game {
+function discardAndRefill(
+  game: Game,
+  seat: Seat,
+  cardIds: readonly number[],
+  ctx: RuleContext,
+  keepDiscarded = true,
+): Game {
   const drop = new Set(cardIds);
   const base = { ...game, hands: { ...game.hands, [seat]: game.hands[seat].filter((id) => !drop.has(id)) } };
   const { hands, seenAt } = refillHand(base, seat, ctx.cards, ctx.random, ctx.now());
-  return { ...base, hands, seenAt, discarded: [...(game.discarded ?? []), ...cardIds] };
+  return { ...base, hands, seenAt, discarded: keepDiscarded ? [...(game.discarded ?? []), ...cardIds] : game.discarded };
 }
 
 /**
@@ -369,12 +454,16 @@ export function reduce(
           MAX_OPENING_SWAPS,
           DEFAULT_OPENING_SWAPS,
         ),
+        minDifficulty: isDifficulty(action.settings.minDifficulty)
+          ? action.settings.minDifficulty
+          : state.settings.minDifficulty,
       };
       if (
         settings.firstPlayer === state.settings.firstPlayer &&
         settings.targetScore === state.settings.targetScore &&
         settings.redraws === state.settings.redraws &&
-        settings.openingSwaps === state.settings.openingSwaps
+        settings.openingSwaps === state.settings.openingSwaps &&
+        settings.minDifficulty === state.settings.minDifficulty
       ) {
         return null;
       }
@@ -397,8 +486,6 @@ export function reduce(
           cardId: action.cardId,
           offered: [...game.hands[seat], ...(game.discarded ?? [])],
           discarded: [],
-          // 試合開始時の入れ替えは、最初の出題を選んだら終わり
-          openingLeft: { ...(game.openingLeft ?? { A: 0, B: 0 }), [seat]: 0 },
           hands: { ...game.hands, [seat]: game.hands[seat].filter((id) => id !== action.cardId) },
         },
       };
@@ -412,13 +499,25 @@ export function reduce(
       return { ...state, game: { ...next, redrawsLeft: { ...(game.redrawsLeft ?? { A: 0, B: 0 }), [seat]: left - 1 } } };
     }
     case "openingSwap": {
-      // 試合開始時の入れ替え：その試合で最初に出題者になったときに、決められた枚数まで1回だけ
-      if (!game || game.phase !== "select" || game.questioner !== seat) return null;
+      // 試合開始時の入れ替え：最初の出題の前に、2人それぞれが決められた枚数まで1回だけ（0枚なら「このまま」）
+      if (!game || game.phase !== "opening") return null;
+      const done = game.openingDone ?? [];
+      if (done.includes(seat)) return null;
       const left = game.openingLeft?.[seat] ?? 0;
       const ids = [...new Set(action.cardIds)];
-      if (ids.length === 0 || ids.length > left || !ids.every((id) => game.hands[seat].includes(id))) return null;
-      const next = discardAndRefill(game, seat, ids, ctx);
-      return { ...state, game: { ...next, openingLeft: { ...(game.openingLeft ?? { A: 0, B: 0 }), [seat]: 0 } } };
+      if (ids.length > left || !ids.every((id) => game.hands[seat].includes(id))) return null;
+      // 入れ替えで捨てたカードは、その人の手札から選ばれなかったカードとして記録しない（出題の選択ではないため）
+      const next = ids.length > 0 ? discardAndRefill(game, seat, ids, ctx, false) : game;
+      const openingDone = [...done, seat];
+      return {
+        ...state,
+        game: {
+          ...next,
+          openingLeft: { ...(game.openingLeft ?? { A: 0, B: 0 }), [seat]: 0 },
+          openingDone,
+          phase: openingDone.length >= 2 ? "select" : "opening",
+        },
+      };
     }
     case "guess": {
       if (!game || game.phase !== "guess" || guesserOf(game) !== seat) return null;
@@ -499,6 +598,7 @@ export function normalizeRoomState(raw: unknown): RoomState {
     // 以前の部屋には無い設定なので、なければ初期値
     redraws: clampCount(r.settings?.redraws, MAX_REDRAWS, DEFAULT_REDRAWS),
     openingSwaps: clampCount(r.settings?.openingSwaps, MAX_OPENING_SWAPS, DEFAULT_OPENING_SWAPS),
+    minDifficulty: isDifficulty(r.settings?.minDifficulty) ? r.settings.minDifficulty : DEFAULT_MIN_DIFFICULTY,
   };
   const g = r.game;
   const game = g && typeof g === "object" && isGame(g) ? g : null;
@@ -516,7 +616,7 @@ function isGame(g: Partial<Game>): g is Game {
     typeof g.round === "number" &&
     isSeat(g.questioner) &&
     isSeat(g.firstPlayer) &&
-    (g.phase === "select" || g.phase === "guess" || g.phase === "result" || g.phase === "over") &&
+    (g.phase === "opening" || g.phase === "select" || g.phase === "guess" || g.phase === "result" || g.phase === "over") &&
     typeof g.scores?.A === "number" &&
     typeof g.scores?.B === "number" &&
     Array.isArray(g.hands?.A) &&

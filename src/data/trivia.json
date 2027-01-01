@@ -4,4899 +4,6239 @@
     "text": "タコには心臓が3つある。",
     "isTrue": true,
     "explanation": "タコは全身に血液を送る「体心臓」1つと、エラに血液を送る「エラ心臓」2つの合計3つの心臓を持っています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 2,
     "text": "ナマケモノは、排泄のために木から降りるのは週に1回程度である。",
     "isTrue": true,
     "explanation": "ナマケモノは消化に時間がかかるため排泄の回数が少なく、およそ週に1回だけ地上に降りて用を足します。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 3,
     "text": "ウォンバットのフンは、サイコロのような四角い形をしている。",
     "isTrue": true,
     "explanation": "ウォンバットの腸の壁は場所によって硬さが異なり、水分が吸収される過程でフンが立方体に近い形に成形されます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 4,
     "text": "蚊のうち、人や動物の血を吸うのはメスだけである。",
     "isTrue": true,
     "explanation": "オスもメスも普段は花の蜜や果汁を栄養にしています。血を吸うのは、産卵に必要なタンパク質を得るためのメスだけです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 5,
     "text": "ハチドリは空中で後ろ向きに飛ぶことができる。",
     "isTrue": true,
     "explanation": "ハチドリは翼を8の字を描くように高速で動かすことで、ホバリングや後退飛行ができる珍しい鳥です。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 6,
     "text": "イルカは眠るとき、脳の半分ずつを交互に休ませている。",
     "isTrue": true,
     "explanation": "イルカは「半球睡眠」と呼ばれる眠り方をし、片方の脳を休ませている間も、もう片方で呼吸や周囲の警戒を続けています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 7,
     "text": "フラミンゴの羽がピンク色なのは、食べているエサに含まれる色素の影響である。",
     "isTrue": true,
     "explanation": "フラミンゴは藻類やエビなどに含まれるカロテノイド色素を取り込むことでピンク色になります。生まれたばかりのヒナは灰色っぽい色をしています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 8,
     "text": "牛には胃が4つある。",
     "isTrue": true,
     "explanation": "牛などの反すう動物は4つの胃を持ち、一度飲み込んだ草を口に戻して噛み直す「反すう」を繰り返して消化しています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 9,
     "text": "アフリカゾウの妊娠期間は、約22か月にも及ぶ。",
     "isTrue": true,
     "explanation": "アフリカゾウの妊娠期間はおよそ22か月で、陸上の哺乳類の中で最も長いとされています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 10,
     "text": "ハダカデバネズミは、がんになりにくい動物として研究されている。",
     "isTrue": true,
     "explanation": "ハダカデバネズミはネズミの仲間としては30年以上と非常に長生きで、がんの発生がほとんど見られないことから注目されています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 11,
     "text": "クマムシは乾燥した休眠状態になると、真空や極低温にも耐えることができる。",
     "isTrue": true,
     "explanation": "クマムシは体の水分を抜いた「乾眠」状態になると、宇宙空間の真空や絶対零度に近い低温にも耐えられることが実験で確かめられています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 12,
     "text": "ヒトデには脳がない。",
     "isTrue": true,
     "explanation": "ヒトデには中枢となる脳がなく、体中に張り巡らされた神経のネットワークで動きをコントロールしています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 13,
     "text": "シマウマの縞模様の下の皮膚は、黒っぽい色をしている。",
     "isTrue": true,
     "explanation": "シマウマの皮膚は全体的に黒っぽい色をしています。白い部分は毛の色素が作られていない部分です。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 14,
     "text": "ホタルの光は、熱をほとんど出さない「冷たい光」である。",
     "isTrue": true,
     "explanation": "ホタルの光はルシフェリンという物質の化学反応によるもので、エネルギーのほとんどが光になるため、熱はほとんど発生しません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 15,
     "text": "カラスの中には、小枝などを道具として使ってエサを取る種類がいる。",
     "isTrue": true,
     "explanation": "ニューカレドニアに住むカレドニアガラスは、小枝や葉を加工してフックのような道具を作り、木の穴の中の虫を引き出して食べます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 16,
     "text": "海水に含まれる塩分の濃度は、平均すると約3.5%である。",
     "isTrue": true,
     "explanation": "海水1リットルにはおよそ35グラムの塩類が溶けています。その大部分は塩化ナトリウムです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 17,
     "text": "太陽の光が地球に届くまでには、約8分20秒かかる。",
     "isTrue": true,
     "explanation": "太陽と地球の距離は約1億5000万キロメートルあり、光の速さでも約8分20秒かかります。つまり私たちが見ている太陽は約8分前の姿です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 18,
     "text": "太陽系の惑星で表面温度が最も高いのは、太陽に一番近い水星ではなく金星である。",
     "isTrue": true,
     "explanation": "金星は分厚い二酸化炭素の大気による温室効果で、表面温度が約460℃にも達します。水星は大気がほとんどなく、夜側は非常に冷え込みます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 19,
     "text": "月は毎年少しずつ地球から遠ざかっている。",
     "isTrue": true,
     "explanation": "潮の満ち引きによる作用で、月は1年に約3.8センチメートルずつ地球から離れていることがレーザー測定でわかっています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 20,
     "text": "土星は、とても大きな水槽があれば水に浮くほど平均密度が小さい。",
     "isTrue": true,
     "explanation": "土星の平均密度は約0.69g/cm³で、水（1g/cm³）よりも小さい値です。主に水素とヘリウムでできているためです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 21,
     "text": "天王星は、ほぼ横倒しの状態で自転している。",
     "isTrue": true,
     "explanation": "天王星の自転軸は約98度傾いていて、横に転がるような向きで太陽の周りを回っています。過去の巨大な天体衝突が原因と考えられています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 22,
     "text": "ネコは甘い味を感じることができない。",
     "isTrue": true,
     "explanation": "ネコは甘味を感じる受容体を作る遺伝子が働いていないため、甘さを感じられないと考えられています。肉食に特化した結果とされています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 23,
     "text": "地球の自転は、長い目で見ると少しずつ遅くなっている。",
     "isTrue": true,
     "explanation": "月の引力による潮汐の影響で、地球の自転は長期的にわずかずつ遅くなっています。数億年前は1日が今より短かったことがわかっています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 24,
     "text": "ダイヤモンドと鉛筆の芯に使われる黒鉛は、どちらも炭素からできている。",
     "isTrue": true,
     "explanation": "ダイヤモンドと黒鉛はどちらも炭素だけでできた物質で、原子の並び方が違うだけで硬さや色がまったく異なります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 25,
     "text": "人間の体で最も小さい骨は、耳の中にある。",
     "isTrue": true,
     "explanation": "耳の奥にある「アブミ骨」は長さ約3ミリメートルほどで、人体で最も小さい骨です。音の振動を内耳に伝える役割があります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 26,
     "text": "大人の骨の数は、生まれたばかりの赤ちゃんの骨の数より少ない。",
     "isTrue": true,
     "explanation": "赤ちゃんの骨は300個近くありますが、成長とともにいくつかの骨がくっついて一つになり、大人では約206個になります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 27,
     "text": "爪は足よりも手の方が速く伸びる。",
     "isTrue": true,
     "explanation": "手の爪は1か月に約3ミリ、足の爪はその半分ほどの速さで伸びるとされています。よく使う部位ほど血流が多いことが関係していると考えられています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 28,
     "text": "人は自分で自分をくすぐっても、くすぐったく感じにくい。",
     "isTrue": true,
     "explanation": "脳が自分の動きを予測して感覚を弱めるため、自分でくすぐってもほとんどくすぐったさを感じません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 29,
     "text": "同じ遺伝子を持つ一卵性双生児でも、指紋は異なる。",
     "isTrue": true,
     "explanation": "指紋は母親のお腹の中での成長環境（指が羊水や子宮壁に触れる状態など）にも影響されて作られるため、一卵性双生児でも一致しません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 30,
     "text": "日本で最も面積の小さい都道府県は香川県である。",
     "isTrue": true,
     "explanation": "香川県の面積は約1,877平方キロメートルで、47都道府県の中で最小です。かつては大阪府が最小でしたが、測量の見直しで順位が入れ替わりました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 31,
     "text": "日本の最南端の島は沖ノ鳥島である。",
     "isTrue": true,
     "explanation": "東京都小笠原村に属する沖ノ鳥島は北緯約20度に位置し、日本の最南端です。島が波で削られないよう護岸工事で守られています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 32,
     "text": "日本で最も面積が大きい湖は琵琶湖である。",
     "isTrue": true,
     "explanation": "滋賀県の琵琶湖は面積約670平方キロメートルで、滋賀県の面積の約6分の1を占める日本最大の湖です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 33,
     "text": "国連の推計では、2023年にインドの人口が中国を抜いて世界一になった。",
     "isTrue": true,
     "explanation": "国連の推計によると、インドは2023年に人口で中国を上回り、世界で最も人口の多い国になりました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 34,
     "text": "ペンギンにも、ひざの関節がある。",
     "isTrue": true,
     "explanation": "ペンギンの足は短く見えますが、実際は体の羽毛の中にひざがあり、常に中腰のような姿勢で立っています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 35,
     "text": "ロシアの国内には、11ものタイムゾーン（標準時）がある。",
     "isTrue": true,
     "explanation": "東西に非常に長いロシアは、国内に11の標準時を設けています。西の端と東の端では10時間の時差があります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 36,
     "text": "ニホンウナギは、日本から遠く離れたマリアナ諸島付近の海で産卵する。",
     "isTrue": true,
     "explanation": "長年謎だったニホンウナギの産卵場所は、グアム島の西にあるマリアナ諸島付近の海であることが日本の研究チームの調査で突き止められました。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 37,
     "text": "エッフェル塔は、夏になると熱膨張で十数センチメートル高くなる。",
     "isTrue": true,
     "explanation": "鉄でできたエッフェル塔は気温によって伸び縮みし、暑い日には冬に比べて最大15センチメートルほど高くなるといわれています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 38,
     "text": "アメリカの自由の女神像は、フランスから贈られたものである。",
     "isTrue": true,
     "explanation": "自由の女神像はアメリカ独立100周年を記念してフランスから贈られました。内部の骨組みはエッフェル塔を設計したエッフェルが手がけています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 39,
     "text": "鎌倉の大仏は、もともと大仏殿という建物の中に安置されていた。",
     "isTrue": true,
     "explanation": "鎌倉の大仏（高徳院）はかつて大仏殿の中にありましたが、室町時代ごろまでに台風や地震などで建物が失われ、以来露座の大仏となっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 40,
     "text": "日本で初めて郵便切手が発行されたのは、明治時代である。",
     "isTrue": true,
     "explanation": "日本最初の切手は1871年（明治4年）、郵便制度の開始とともに発行されました。竜の図柄から「竜文切手」と呼ばれています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 41,
     "text": "ハチミツは適切に保存すれば、非常に長い期間腐らない。",
     "isTrue": true,
     "explanation": "ハチミツは糖度が高く水分が少ないうえに弱酸性のため、細菌が繁殖しにくい食品です。ただし1歳未満の乳児には与えてはいけません。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 42,
     "text": "カシューナッツは、果実の外側にぶら下がるようにして実る。",
     "isTrue": true,
     "explanation": "カシューナッツは「カシューアップル」と呼ばれる果実の先端にくっつくように実ります。私たちが食べているのはその中の種の部分です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 3
   },
   {
     "id": 43,
     "text": "パイナップルは、たくさんの花が集まってできた果実である。",
     "isTrue": true,
     "explanation": "パイナップルは100個以上の小さな花が集まって咲き、それぞれの実がくっついて一つの大きな果実になった「集合果」です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 3
   },
   {
     "id": 44,
     "text": "イチゴの表面にあるつぶつぶの一つ一つが、植物学上の「果実」である。",
     "isTrue": true,
     "explanation": "イチゴの赤い部分は花托（かたく）が膨らんだもので、表面のつぶつぶ一つ一つが種を包んだ果実（痩果）です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 45,
     "text": "ピーナッツ（落花生）は、木の実ではなくマメ科植物の種子である。",
     "isTrue": true,
     "explanation": "落花生は花が咲いた後、子房の柄が地中に伸びて土の中で実をつけるマメ科の植物です。名前の由来もここから来ています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 46,
     "text": "わさびは、キャベツや大根と同じアブラナ科の植物である。",
     "isTrue": true,
     "explanation": "わさびはアブラナ科の植物で、ツンとくる辛味は大根やからしと同じ「イソチオシアネート」という成分によるものです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 47,
     "text": "鳥は、唐辛子の辛み成分であるカプサイシンの辛さをほとんど感じない。",
     "isTrue": true,
     "explanation": "鳥はカプサイシンに反応する受容体の感度が低いため、唐辛子を平気で食べます。鳥に種を遠くへ運んでもらうための性質だと考えられています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 48,
     "text": "「シャンパン」と名乗れるのは、フランスのシャンパーニュ地方で決められた製法で造られたスパークリングワインだけである。",
     "isTrue": true,
     "explanation": "シャンパンは原産地呼称制度で保護されており、シャンパーニュ地方で規定に従って造られたものだけがその名前を使えます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 49,
     "text": "世界で初めてのインスタントラーメンは、日本で発明された。",
     "isTrue": true,
     "explanation": "1958年、日清食品の創業者・安藤百福が「チキンラーメン」を開発したのが世界初のインスタントラーメンとされています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 50,
     "text": "カラオケは日本で生まれた。",
     "isTrue": true,
     "explanation": "カラオケは1970年代に日本で生まれ、世界中に広まりました。「カラ（空）」と「オーケストラ」を合わせた言葉です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 51,
     "text": "「emoji（絵文字）」は日本語がそのまま英語になった言葉である。",
     "isTrue": true,
     "explanation": "絵文字は日本の携帯電話文化から世界に広まり、「emoji」という言葉は英語の辞書にも掲載されています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 52,
     "text": "ガラパゴス諸島の「ガラパゴス」は、スペイン語のゾウガメ（リクガメ）を意味する言葉に由来する。",
     "isTrue": true,
     "explanation": "ガラパゴス諸島には巨大なゾウガメが多く住んでいたため、リクガメを意味する古いスペイン語「galápago」から名付けられました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 53,
     "text": "マラソンの距離42.195kmは、1908年のロンドンオリンピックのコースが基になっている。",
     "isTrue": true,
     "explanation": "ロンドン大会でウィンザー城から競技場のロイヤルボックス前までのコースが42.195kmだったことから、後にこの距離が正式な距離として定められました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 54,
     "text": "オリンピックの金メダルは、純金ではなく主に銀でできている。",
     "isTrue": true,
     "explanation": "現在のオリンピックの金メダルは、銀の表面に6グラム以上の金メッキを施したものと定められています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 55,
     "text": "野球のホームベースは五角形である。",
     "isTrue": true,
     "explanation": "野球のホームベースは五角形で、他の1塁・2塁・3塁のベースは正方形です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 56,
     "text": "ゴルフボールの表面のくぼみ（ディンプル）は、ボールを遠くまで飛ばすためのものである。",
     "isTrue": true,
     "explanation": "ディンプルがあることでボールの周りの空気の流れが変わり、空気抵抗が減って揚力も生まれるため、つるつるのボールより遠くまで飛びます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 57,
     "text": "QRコードは、日本の企業が開発したものである。",
     "isTrue": true,
     "explanation": "QRコードは1994年、デンソー（現在のデンソーウェーブ）によって開発されました。特許は持っていますが、誰でも自由に使えるよう公開されています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 58,
     "text": "雪の結晶は、基本的に六角形をもとにした形をしている。",
     "isTrue": true,
     "explanation": "雪の結晶は水分子の結びつき方の性質から、六角形を基本とした形に成長します。気温や湿度によって板状や樹枝状などさまざまな形になります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 59,
     "text": "日本の「円」という通貨単位は、明治時代に定められた。",
     "isTrue": true,
     "explanation": "1871年（明治4年）の「新貨条例」によって、それまでの両・分・朱に代わって「円」が正式な通貨単位になりました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 60,
     "text": "富士山の山頂では、水は100℃より低い温度で沸騰する。",
     "isTrue": true,
     "explanation": "気圧が低くなると水の沸点は下がります。富士山の山頂は気圧が地上の約3分の2しかないため、水は約87℃で沸騰します。そのためご飯を炊くと芯が残りやすくなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 61,
     "text": "イカの足も、タコと同じく8本である。",
     "isTrue": false,
     "explanation": "イカの足は10本です。8本の腕に加えて、獲物を捕まえるための長い「触腕」を2本持っています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 62,
     "text": "ヘビにはまぶたがあり、眠るときは目を閉じる。",
     "isTrue": false,
     "explanation": "ヘビにはまぶたがなく、目は透明なうろこで覆われています。そのため眠っているときも目を開けたままです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 63,
     "text": "キリンは声帯を持たず、一生まったく声を出すことができない。",
     "isTrue": false,
     "explanation": "キリンにも喉頭（声帯のある器官）があり、めったに鳴きませんが、夜間に低い「ハミング」のような音を出していることが研究で確認されています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 64,
     "text": "ゾウは、4本の足を同時に地面から離してジャンプすることができる。",
     "isTrue": false,
     "explanation": "ゾウは体重が非常に重く、走っているときでも常にどれかの足が地面についています。4本の足を同時に離すジャンプはできません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 65,
     "text": "コアラは、一日の大半を活発に動き回って過ごしている。",
     "isTrue": false,
     "explanation": "コアラは一日に18〜20時間ほど眠っています。主食のユーカリの葉は栄養が少なく消化に時間がかかるため、エネルギーを節約しているのです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 66,
     "text": "パンダの赤ちゃんは、生まれたときから白黒の模様がはっきりしている。",
     "isTrue": false,
     "explanation": "生まれたばかりのパンダの赤ちゃんは体毛が少なくピンク色をしています。白黒の模様が見えてくるのは生後1週間ほど経ってからです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 67,
     "text": "カバが流す赤い汗の正体は、本物の血液である。",
     "isTrue": false,
     "explanation": "カバの皮膚から出る赤い液体は血液でも汗でもなく、日焼け止めや抗菌の働きを持つ特殊な分泌液です。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 68,
     "text": "スズメバチもミツバチと同じように、一度人を刺すと死んでしまう。",
     "isTrue": false,
     "explanation": "ミツバチの針には返しがあり刺すと抜けて死んでしまいますが、スズメバチの針には返しがないため、何度でも刺すことができます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 69,
     "text": "シャチはクジラの仲間ではなく、サメの仲間である。",
     "isTrue": false,
     "explanation": "シャチは哺乳類であるクジラの仲間で、その中でもマイルカ科に属します。サメは魚類なのでまったく別の生き物です。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 70,
     "text": "ハトは目が悪く、色をほとんど見分けることができない。",
     "isTrue": false,
     "explanation": "ハトは人間よりも多くの種類の色の受容体を持ち、紫外線まで見ることができると考えられています。色の識別能力はむしろ人間より優れています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 71,
     "text": "ライオンの群れで、狩りの大部分を担当しているのはオスである。",
     "isTrue": false,
     "explanation": "ライオンの群れで主に狩りをするのはメスたちです。オスは主に縄張りや群れを他のオスから守る役割を担っています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 72,
     "text": "クマは冬眠中に出産することはない。",
     "isTrue": false,
     "explanation": "ツキノワグマやヒグマのメスは、冬眠中の巣穴の中で出産し、春まで授乳しながら子どもを育てます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 73,
     "text": "月の裏側は、常に太陽の光が当たらない真っ暗な面である。",
     "isTrue": false,
     "explanation": "月はいつも同じ面を地球に向けているため裏側は地球から見えませんが、太陽の光は表側と同じように当たっています。新月のときは裏側が昼になっています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 74,
     "text": "夏が暑いのは、夏に地球が太陽に最も近づくからである。",
     "isTrue": false,
     "explanation": "地球が太陽に最も近づくのは毎年1月ごろです。季節が生まれるのは、地球の自転軸が傾いていて太陽の光の当たる角度や昼の長さが変わるためです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 75,
     "text": "国際宇宙ステーションの中が無重力状態なのは、そこまで地球の重力が届いていないからである。",
     "isTrue": false,
     "explanation": "国際宇宙ステーションの高さ（約400km）でも、地上の約9割の重力が働いています。ステーションごと地球に向かって落ち続けている「自由落下」の状態だから無重力になるのです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 76,
     "text": "太陽は、酸素を使ってガスが燃えることで光り輝いている。",
     "isTrue": false,
     "explanation": "太陽が光るのは燃焼ではなく、中心部で水素の原子核同士がくっついてヘリウムになる「核融合反応」によるものです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 77,
     "text": "北極星は、夜空に見える恒星の中で最も明るい星である。",
     "isTrue": false,
     "explanation": "北極星は2等星で、特別明るい星ではありません。夜空で最も明るい恒星はおおいぬ座のシリウスです。北極星はほぼ真北から動かないことで重宝されています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 78,
     "text": "流れ星は、夜空に輝く恒星が実際に落ちてくる現象である。",
     "isTrue": false,
     "explanation": "流れ星の正体は、宇宙空間の小さなちりや岩のかけらが地球の大気に飛び込み、摩擦などで高温になって光る現象です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 79,
     "text": "冥王星は、現在も太陽系の9番目の惑星とされている。",
     "isTrue": false,
     "explanation": "冥王星は2006年の国際天文学連合の決定により、惑星から「準惑星」に分類が変更されました。現在、太陽系の惑星は8つです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 80,
     "text": "古い教会の窓ガラスの下側が厚いのは、ガラスが長い年月をかけて液体のように流れ落ちたためである。",
     "isTrue": false,
     "explanation": "常温のガラスが目に見えるほど流れるには、宇宙の年齢よりもはるかに長い時間がかかります。下が厚いのは当時の製法でガラスの厚さが不均一だったためと考えられています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 3
   },
   {
     "id": 81,
     "text": "不純物を含まない純粋な水は、電気をよく通す。",
     "isTrue": false,
     "explanation": "純水はほとんど電気を通しません。水道水などが電気を通すのは、水に溶けているミネラルなどのイオンのおかげです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 82,
     "text": "熱いお湯は、冷たい水よりも必ず早く凍る。",
     "isTrue": false,
     "explanation": "お湯の方が早く凍ることがある現象は「ムペンバ効果」と呼ばれますが、条件によって結果が変わり、必ずそうなるわけではありません。その仕組みも議論が続いています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 83,
     "text": "人間の血液は体の中では青色で、空気に触れて初めて赤くなる。",
     "isTrue": false,
     "explanation": "血液は体の中でも常に赤色です。酸素の多い動脈血は鮮やかな赤、酸素の少ない静脈血は暗い赤色をしています。静脈が青く見えるのは皮膚を通した光の見え方によるものです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 84,
     "text": "髪の毛やひげは、剃ると太く濃くなって生えてくる。",
     "isTrue": false,
     "explanation": "剃っても毛の太さや量、生える速さは変わりません。断面が平らになって短い毛が目立つため、濃くなったように感じるだけです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 85,
     "text": "指の関節をポキポキ鳴らし続けると、関節炎になる。",
     "isTrue": false,
     "explanation": "ポキポキという音は関節液の中の気泡がはじける音です。長年指を鳴らし続けた人を調べた研究でも、関節炎との関係は見つかっていません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 3
   },
   {
     "id": 86,
     "text": "暗い所で本を読むと、視力が永久に低下してしまう。",
     "isTrue": false,
     "explanation": "暗い所での読書は目を疲れさせますが、休めば回復し、それが原因で視力が永久に落ちるという科学的な根拠はありません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 87,
     "text": "人は死んだ後も、しばらく髪や爪が伸び続ける。",
     "isTrue": false,
     "explanation": "死後に髪や爪が伸びたように見えるのは、皮膚が乾燥して縮むことで根元が露出するためです。実際に伸びているわけではありません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 3
   },
   {
     "id": 88,
     "text": "あくびがうつるのは人間同士だけで、動物には起こらない。",
     "isTrue": false,
     "explanation": "チンパンジーや犬などでも、あくびがうつる現象が観察されています。犬は飼い主のあくびにつられることもあるそうです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 89,
     "text": "汗そのものには強いにおいがあり、汗をかいた瞬間からにおう。",
     "isTrue": false,
     "explanation": "汗をかいた直後の汗はほとんど無臭です。汗に含まれる成分を皮膚の細菌が分解することで、時間が経つとにおいが発生します。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 90,
     "text": "富士山の山頂は、正式に静岡県に属すると決まっている。",
     "isTrue": false,
     "explanation": "富士山の山頂付近（8合目以上）は静岡県と山梨県の県境が決まっていません。なお8合目以上の土地は富士山本宮浅間大社の所有となっています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 3
   },
   {
     "id": 91,
     "text": "日本で2番目に高い山は槍ヶ岳である。",
     "isTrue": false,
     "explanation": "日本で2番目に高い山は、山梨県の南アルプスにある北岳（標高3,193m）です。槍ヶ岳は3,180mで、5番目の高さです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 92,
     "text": "日本の国花は、法律で桜と定められている。",
     "isTrue": false,
     "explanation": "日本の国花を定めた法律はありません。桜や菊が事実上の国花として扱われていますが、正式に決められているわけではありません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 3
   },
   {
     "id": 93,
     "text": "日本で一番長い川は利根川である。",
     "isTrue": false,
     "explanation": "日本で一番長い川は長野県と新潟県を流れる信濃川（約367km）です。利根川は長さでは2番目ですが、流域面積では日本一です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 94,
     "text": "東京23区で最も面積が大きいのは世田谷区である。",
     "isTrue": false,
     "explanation": "東京23区で最も面積が大きいのは大田区です。羽田空港がある埋め立て地などを含むため広くなっています。世田谷区は2番目です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 3
   },
   {
     "id": 95,
     "text": "日本の都道府県のうち、海に面していないのは5つだけである。",
     "isTrue": false,
     "explanation": "海に面していない内陸県は、栃木・群馬・埼玉・山梨・長野・岐阜・滋賀・奈良の8県です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 96,
     "text": "日本の紙幣で最初に肖像画が使われた人物は聖徳太子である。",
     "isTrue": false,
     "explanation": "日本の紙幣で最初に肖像が使われたのは、1881年（明治14年）発行の改造紙幣に描かれた神功皇后です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 97,
     "text": "「鎖国」という言葉は、江戸幕府が当時から正式に使っていた用語である。",
     "isTrue": false,
     "explanation": "「鎖国」という言葉は、江戸時代後期の1801年に蘭学者の志筑忠雄がドイツ人医師ケンペルの著作を翻訳した際に作った言葉です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 98,
     "text": "世界で最も面積の小さい国はモナコである。",
     "isTrue": false,
     "explanation": "世界で最も面積の小さい国はバチカン市国（約0.44平方キロメートル）です。モナコは2番目に小さい国です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 99,
     "text": "世界で一番面積の大きい砂漠はサハラ砂漠である。",
     "isTrue": false,
     "explanation": "砂漠は降水量が非常に少ない地域を指すため、南極大陸が世界最大の砂漠とされています。サハラ砂漠は「暑い砂漠」としては世界最大です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 3
   },
   {
     "id": 100,
     "text": "ニュージーランドの首都はオークランドである。",
     "isTrue": false,
     "explanation": "ニュージーランドの首都は北島の南端にあるウェリントンです。オークランドは国内最大の都市ですが首都ではありません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 101,
     "text": "ヴァイキングは、戦いのときに角のついた兜をかぶっていた。",
     "isTrue": false,
     "explanation": "ヴァイキングが角つきの兜をかぶっていたという証拠は見つかっていません。このイメージは19世紀のオペラの衣装などから広まったものです。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 102,
     "text": "マリー・アントワネットが「パンがなければお菓子を食べればいい」と言ったという確かな記録が残っている。",
     "isTrue": false,
     "explanation": "この言葉はルソーの『告白』に「ある身分の高い女性」の言葉として登場しますが、その時期にマリー・アントワネットはまだフランスに嫁いでおらず、本人の発言という証拠はありません。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 103,
     "text": "ベートーヴェンは、生まれつき耳が聞こえなかった。",
     "isTrue": false,
     "explanation": "ベートーヴェンが難聴になり始めたのは20代後半からです。徐々に聴力を失いながらも、晩年まで数々の名曲を作曲しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 104,
     "text": "エジソンは、電球を世界で初めて発明した人物である。",
     "isTrue": false,
     "explanation": "エジソン以前にもイギリスのジョセフ・スワンなど多くの人が電球を開発していました。エジソンの功績は、長持ちする実用的な電球を改良し、電力供給の仕組みと合わせて普及させたことです。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 105,
     "text": "ニンジンをたくさん食べると、暗闇でも物がよく見えるほど夜目が利くようになる。",
     "isTrue": false,
     "explanation": "ビタミンAが不足すると夜盲症になりますが、十分に足りている人がニンジンを食べても夜目が良くなることはありません。この話は第二次世界大戦中のイギリスが、レーダーの存在を隠すために広めたとされています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 106,
     "text": "殻が茶色い赤玉の卵は、白い卵よりも栄養価が高い。",
     "isTrue": false,
     "explanation": "卵の殻の色は鶏の品種によって決まり、栄養価にはほとんど差がありません。栄養はエサや飼育環境によって変わります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 107,
     "text": "メロンとスイカは、どちらもバラ科の植物である。",
     "isTrue": false,
     "explanation": "メロンもスイカも、キュウリやカボチャと同じウリ科の植物です。イチゴやリンゴ、モモなどがバラ科の植物です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 108,
     "text": "ブロッコリーとカリフラワーは、まったく別の科に属する植物である。",
     "isTrue": false,
     "explanation": "ブロッコリーとカリフラワーはどちらもアブラナ科で、キャベツと同じ種（ヤセイカンラン）から改良された仲間です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 109,
     "text": "唐辛子の辛さは、甘味や塩味と同じく舌の味覚（味蕾）で感じる「味」の一種である。",
     "isTrue": false,
     "explanation": "辛さは味覚ではなく、カプサイシンが痛みや熱を感じる神経の受容体を刺激することで生まれる「痛覚」に近い感覚です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 110,
     "text": "シーザーサラダの名前は、古代ローマのユリウス・カエサルに由来する。",
     "isTrue": false,
     "explanation": "シーザーサラダは1920年代にメキシコのティフアナでレストランを営んでいたイタリア系アメリカ人、シーザー・カルディーニが考案したとされ、彼の名前に由来します。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 3
   },
   {
     "id": 111,
     "text": "日本のカレーライスは、インドの伝統料理がそのまま日本に伝わったものである。",
     "isTrue": false,
     "explanation": "カレーはインドからイギリスに伝わってカレー粉が作られ、明治時代にイギリス経由で日本に伝わりました。小麦粉でとろみをつけるスタイルもイギリス風の影響です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 112,
     "text": "「ホッチキス」という呼び名は、英語圏でもそのまま一般的に通じる。",
     "isTrue": false,
     "explanation": "英語では一般に「stapler（ステープラー）」と呼びます。「ホッチキス」は、日本に最初に輸入された製品の製造会社の名前に由来するといわれています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 113,
     "text": "母語として話す人の数が世界で最も多い言語は英語である。",
     "isTrue": false,
     "explanation": "母語話者の数が最も多いのは中国語（標準中国語）です。英語は第二言語として話す人を含めた総話者数では最も多い言語とされています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 114,
     "text": "オリンピックの五輪の5色は、それぞれどの大陸を表すかが公式に定められている。",
     "isTrue": false,
     "explanation": "5つの輪は5つの大陸が結びつくことを表していますが、どの色がどの大陸かは決められていません。白い背景を含めた6色で、当時の参加国の国旗のほとんどを描けるとされています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 3
   },
   {
     "id": 115,
     "text": "サッカーのワールドカップは、第1回大会から4年ごとに一度も中止されずに開催されている。",
     "isTrue": false,
     "explanation": "第二次世界大戦の影響で、1942年と1946年の大会は中止されました。1930年の第1回大会から数えると、1938年大会の次は1950年大会です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 116,
     "text": "世界のすべての国は、1時間単位の時差で標準時を設定している。",
     "isTrue": false,
     "explanation": "インド（日本との時差は3時間30分）やネパール（3時間15分）のように、30分や15分単位の時差を採用している国や地域もあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 117,
     "text": "うるう年は、西暦が4で割り切れる年に例外なく必ずやってくる。",
     "isTrue": false,
     "explanation": "4で割り切れても100で割り切れる年はうるう年になりません。ただし400で割り切れる年はうるう年です。そのため1900年は平年、2000年はうるう年でした。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 118,
     "text": "北半球の台風は、上から見て時計回りに渦を巻いている。",
     "isTrue": false,
     "explanation": "北半球の台風は、地球の自転による「コリオリの力」の影響で、上から見て反時計回りに渦を巻いています。南半球では逆に時計回りになります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 119,
     "text": "空が青いのは、海の青い色が空に反射しているからである。",
     "isTrue": false,
     "explanation": "太陽の光が大気中の分子にぶつかると、波長の短い青い光が多く散乱されます（レイリー散乱）。このため空は青く見えます。海の上でなくても空は青いのはこのためです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 120,
     "text": "南極は、北極よりも暖かい。",
     "isTrue": false,
     "explanation": "南極の方が北極よりずっと寒くなります。南極は標高の高い分厚い氷の大陸であるのに対し、北極は比較的暖かい海の上に氷が浮かんでいるためです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 121,
     "text": "水は、4℃付近で密度が最も大きくなる。",
     "isTrue": true,
     "explanation": "水は約4℃で最も密度が大きくなります。そのため冬の湖では、4℃の重い水が底にたまり、表面から凍っていきます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 122,
     "text": "音は、空気中よりも水中の方が速く伝わる。",
     "isTrue": true,
     "explanation": "音の速さは空気中で秒速約340m、水中では秒速約1500mと、水中の方が4倍以上速く伝わります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 123,
     "text": "光は1秒間に、地球を約7周半する距離を進む。",
     "isTrue": true,
     "explanation": "光の速さは秒速約30万km。地球一周は約4万kmなので、1秒間に約7周半する計算です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 124,
     "text": "金は、空気中でほとんどさびない金属である。",
     "isTrue": true,
     "explanation": "金は化学的に非常に安定していて、空気や水に触れてもほとんど酸化しません。古代の金製品が今も輝いているのはこのためです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 125,
     "text": "電子レンジは、マイクロ波で食品中の水分子を揺さぶって温めている。",
     "isTrue": true,
     "explanation": "電子レンジのマイクロ波が水分子を激しく動かし、その摩擦などで熱が生まれて食品が温まります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 126,
     "text": "常温（約25℃）で液体の金属元素は、水銀だけである。",
     "isTrue": true,
     "explanation": "常温で液体の金属は水銀だけです。ガリウムは約30℃で溶けるため、手のひらにのせると液体になります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 127,
     "text": "ドライアイスは、二酸化炭素を固体にしたものである。",
     "isTrue": true,
     "explanation": "ドライアイスは約-79℃の固体の二酸化炭素で、溶けると液体にならず直接気体になります（昇華）。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 128,
     "text": "虹は、外側が赤、内側が紫の順に並んで見える。",
     "isTrue": true,
     "explanation": "よく見える主虹は外側が赤、内側が紫です。その外側に出ることがある副虹は、色の順番が逆になります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 129,
     "text": "地球全体の質量で見ると、最も多い元素は鉄である。",
     "isTrue": true,
     "explanation": "地殻だけなら酸素が最も多いですが、鉄でできた中心核を含む地球全体では、鉄が質量の約3割を占めて最も多くなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 3
   },
   {
     "id": 130,
     "text": "ヘリウムガスを吸うと声が高くなるのは、声帯の振動が変わるからではない。",
     "isTrue": true,
     "explanation": "声帯の振動数はほぼ変わりません。ヘリウム中では音が速く伝わるため、のどや口の中での共鳴の仕方が変わり、高い声に聞こえます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 3
   },
   {
     "id": 131,
     "text": "雷が光ってから音が聞こえるまでの秒数に約340をかけると、雷までのおおよその距離（m）がわかる。",
     "isTrue": true,
     "explanation": "光はほぼ一瞬で届きますが、音は秒速約340mで進みます。3秒なら約1km離れている計算です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 132,
     "text": "磁石を半分に切ると、それぞれがN極とS極をもつ磁石になる。",
     "isTrue": true,
     "explanation": "磁石はどれだけ小さく切っても、N極だけやS極だけにはならず、必ず両方の極を持つ磁石になります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 133,
     "text": "ガラスの主な原料は、砂に含まれる二酸化ケイ素である。",
     "isTrue": true,
     "explanation": "一般的なガラスは、ケイ砂（二酸化ケイ素）にソーダ灰や石灰などを混ぜ、高温で溶かして作られます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 134,
     "text": "消しゴムで鉛筆の字が消えるのは、黒鉛の粉が消しゴムにくっついて紙から取れるからである。",
     "isTrue": true,
     "explanation": "鉛筆の字は紙の表面に黒鉛の粉が付いたもの。消しゴムの方が粉をくっつけやすいので、こすると紙から移って消えます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 135,
     "text": "氷が水に浮くのは、凍ると体積が増えて密度が小さくなるからである。",
     "isTrue": true,
     "explanation": "水は凍ると体積が約1割増えます。そのため氷は水より密度が小さくなり、水に浮きます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 136,
     "text": "空気抵抗がなければ、鉄球は羽よりもずっと速く落ちる。",
     "isTrue": false,
     "explanation": "空気抵抗がなければ、重さに関係なく同じ速さで落ちます。月面でハンマーと羽を同時に落とし、同時に着地する実験も行われました。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 137,
     "text": "雷は、同じ場所に二度落ちることはない。",
     "isTrue": false,
     "explanation": "雷は同じ場所に何度も落ちることがあります。高い建物には毎年何度も落雷しています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 138,
     "text": "単1電池と単3電池は、大きさが違うので電圧も違う。",
     "isTrue": false,
     "explanation": "どちらも1本あたり1.5Vで電圧は同じです。大きい電池ほど長持ちしたり、大きな電流を流したりできます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 139,
     "text": "金属のスプーンが木のスプーンより冷たく感じるのは、金属の方が実際に温度が低いからである。",
     "isTrue": false,
     "explanation": "同じ部屋に置けば温度は同じです。金属は熱を伝えやすく、手の熱をすばやく奪うので冷たく感じます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 140,
     "text": "水は100℃にならなければ蒸発しない。",
     "isTrue": false,
     "explanation": "洗濯物が乾くように、水は100℃より低い温度でも表面から蒸発します。100℃は沸騰する温度です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 141,
     "text": "冬にドアノブで起きる静電気の「バチッ」の電圧は、数ボルト程度のごく小さなものである。",
     "isTrue": false,
     "explanation": "静電気の電圧は数千〜数万ボルトにもなります。流れる電気の量がごくわずかなので、体に大きな害はありません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 142,
     "text": "炭酸飲料の泡の正体は、酸素である。",
     "isTrue": false,
     "explanation": "炭酸飲料の泡は二酸化炭素です。圧力をかけて溶かし込んだ二酸化炭素が、ふたを開けると泡になって出てきます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 143,
     "text": "空気の成分で最も多いのは、酸素である。",
     "isTrue": false,
     "explanation": "空気の約78%は窒素で、酸素は約21%です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 144,
     "text": "液体の水は、0℃より低い温度になることは決してない。",
     "isTrue": false,
     "explanation": "静かに冷やすと、0℃より低くても凍らない「過冷却」の状態になることがあります。衝撃を与えると一気に凍ります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 145,
     "text": "ダイヤモンドは非常に硬いので、燃やしても燃えることはない。",
     "isTrue": false,
     "explanation": "ダイヤモンドは炭素でできているため、酸素の中で高温にすると燃えて二酸化炭素になります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 146,
     "text": "光は、真空の中では進むことができない。",
     "isTrue": false,
     "explanation": "光は真空中でも進みます。だから宇宙空間を越えて太陽や星の光が地球に届きます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 147,
     "text": "鉄は、どの金属よりも重い（密度が大きい）。",
     "isTrue": false,
     "explanation": "鉄の密度は約7.9g/cm³。鉛（約11.3）や金（約19.3）など、鉄より密度の大きい金属はたくさんあります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 148,
     "text": "昔の体温計に使われていた銀色の液体は、溶かした銀である。",
     "isTrue": false,
     "explanation": "銀色の液体は水銀です。銀が溶けるのは約960℃なので、体温計には使えません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 149,
     "text": "電子レンジでは、金属製の食器も問題なく使える。",
     "isTrue": false,
     "explanation": "金属はマイクロ波をはね返し、火花が出ることがあるため、電子レンジでは基本的に使えません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 150,
     "text": "音は、気温に関係なくいつも同じ速さで伝わる。",
     "isTrue": false,
     "explanation": "空気中の音の速さは気温で変わり、気温が1℃上がるごとに秒速約0.6m速くなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 151,
     "text": "塩を溶かした水は、真水よりも高い温度で凍る。",
     "isTrue": false,
     "explanation": "塩水は真水より低い温度でないと凍りません。冬の道路に塩（融雪剤）をまくのはこのためです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 152,
     "text": "大人の心臓は、1日におよそ10万回拍動する。",
     "isTrue": true,
     "explanation": "1分間に約70回とすると、1日（1440分）で約10万回になります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 153,
     "text": "成人の体重のおよそ60%は水分である。",
     "isTrue": true,
     "explanation": "成人では体重の約60%が水分です。赤ちゃんはさらに多く、約70〜80%が水分です。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 154,
     "text": "歯の表面のエナメル質は、体の中で最も硬い組織である。",
     "isTrue": true,
     "explanation": "エナメル質は人体で最も硬い組織で、水晶と同じくらいの硬さがあります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 155,
     "text": "人の体で最も大きい臓器は、皮膚である。",
     "isTrue": true,
     "explanation": "皮膚は面積が大人で約1.6㎡、重さは体重の約16%にもなり、人体最大の臓器とされています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 156,
     "text": "大人の永久歯は、親知らずを含めると32本である。",
     "isTrue": true,
     "explanation": "永久歯は親知らず4本を含めて32本。親知らずが生えない人もいます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 157,
     "text": "人の小腸は、大腸よりも長い。",
     "isTrue": true,
     "explanation": "小腸は約6〜7m、大腸は約1.5mと、小腸の方がずっと長いです。「小」は太さが細いことを表しています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 158,
     "text": "人は眠っている間に、夢を見やすい「レム睡眠」を何度も繰り返している。",
     "isTrue": true,
     "explanation": "睡眠中はレム睡眠とノンレム睡眠がおよそ90分の周期で一晩に4〜5回繰り返されます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 159,
     "text": "人の成熟した赤血球には、核がない。",
     "isTrue": true,
     "explanation": "人の赤血球は成熟する途中で核を失います。その分、酸素を運ぶヘモグロビンをたくさん詰め込めます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 160,
     "text": "肝臓は、一部を切り取っても元の大きさ近くまで再生する力がある。",
     "isTrue": true,
     "explanation": "肝臓は再生力が高く、手術で一部を切除しても数か月でほぼ元の大きさに戻ります。生体肝移植はこの性質を利用しています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 161,
     "text": "人の血管をすべてつなぐと、地球を2周以上できる長さになると言われている。",
     "isTrue": true,
     "explanation": "毛細血管まで含めると全長は約10万kmとされ、地球（一周約4万km）を2周半できる長さになります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 162,
     "text": "胃の中の胃酸は、金属を溶かすほど強い酸性である。",
     "isTrue": true,
     "explanation": "胃酸は塩酸を含み、pH1〜2ほどの強い酸性です。胃の壁は粘液で守られているため溶けません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 163,
     "text": "くしゃみをするとき、人は反射的に目を閉じてしまうことが多い。",
     "isTrue": true,
     "explanation": "くしゃみと目を閉じる動きは反射的に連動していて、目を開けたままくしゃみをするのはとても難しいです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 164,
     "text": "汗が蒸発するときに熱を奪うことで、体温が下がる。",
     "isTrue": true,
     "explanation": "汗は皮膚の上で蒸発するときに周りの熱（気化熱）を奪い、体を冷やします。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 165,
     "text": "人は、脳の10%しか使っていない。",
     "isTrue": false,
     "explanation": "これは根拠のない俗説です。脳の画像検査などから、脳のほぼすべての部分が働いていることがわかっています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 166,
     "text": "舌は場所ごとに感じる味が決まっていて、甘味は先端でしか感じない。",
     "isTrue": false,
     "explanation": "いわゆる「味覚地図」は誤解です。味を感じる味蕾は舌全体にあり、どの場所でもさまざまな味を感じられます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 167,
     "text": "成長ホルモンは、起きている間にしか分泌されない。",
     "isTrue": false,
     "explanation": "成長ホルモンは、むしろ眠り始めの深い睡眠のときに多く分泌されます。「寝る子は育つ」には理由があります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 168,
     "text": "人の体で一番長い骨は、背骨である。",
     "isTrue": false,
     "explanation": "一番長い骨は太ももの大腿骨です。背骨は多くの椎骨がつながったもので、1本の骨ではありません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 169,
     "text": "血液型の分け方は、A・B・O・ABの4種類しか存在しない。",
     "isTrue": false,
     "explanation": "ABO式のほかにも、Rh式など多くの血液型の分け方があります。輸血ではRh式も重要です。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 170,
     "text": "指紋は、年をとるとまったく別の模様に変わる。",
     "isTrue": false,
     "explanation": "指紋の模様は生まれる前にでき、一生変わりません。そのため個人の識別に使われます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 171,
     "text": "心臓は体の右側にある。",
     "isTrue": false,
     "explanation": "心臓は胸のほぼ中央、やや左寄りにあります。右側にあるのはごくまれな体質の人だけです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 172,
     "text": "鳥肌が立つのは人間だけで、ほかの動物には起こらない。",
     "isTrue": false,
     "explanation": "鳥肌は毛を逆立てる筋肉の働きで、ネコが毛を逆立てるのと同じ仕組みです。多くの哺乳類に見られます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 173,
     "text": "骨の中は、すき間のない石のような組織だけでできている。",
     "isTrue": false,
     "explanation": "骨の中には血液をつくる骨髄があり、内側はスポンジ状の構造になっています。骨は生きた組織です。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 174,
     "text": "しゃっくりが100回続くと死んでしまう。",
     "isTrue": false,
     "explanation": "根拠のない迷信です。しゃっくりは横隔膜のけいれんで、たいていは自然に止まります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 175,
     "text": "冷たい物を食べて頭がキーンと痛むのは、脳が冷えて凍りかけているからである。",
     "isTrue": false,
     "explanation": "脳は凍りません。口の中の冷たさを伝える神経の信号が痛みと混同されたり、血管が急に広がったりするためと考えられています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 176,
     "text": "人の赤ちゃんは、生まれたときにすでに歯が全部生えそろっている。",
     "isTrue": false,
     "explanation": "赤ちゃんの歯（乳歯）は生後6か月ごろから生え始め、2〜3歳ごろに20本がそろいます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 177,
     "text": "健康な人の体温は、一日中まったく変わらない。",
     "isTrue": false,
     "explanation": "体温は一日の中で変動し、一般に明け方が低く、夕方が高くなります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 178,
     "text": "カタツムリには、歯がある。",
     "isTrue": true,
     "explanation": "カタツムリの口の中には、「歯舌」というやすりのような器官に小さな歯がたくさん並んでいます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 179,
     "text": "ラッコは、寝ている間に流されないよう仲間と手をつなぐことがある。",
     "isTrue": true,
     "explanation": "ラッコは海に浮かんで眠るとき、流されないように仲間と前足をつないだり、海藻を体に巻きつけたりします。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 180,
     "text": "クジラの祖先は、陸上で暮らす四本足の動物だった。",
     "isTrue": true,
     "explanation": "クジラの祖先は約5000万年前の陸上の哺乳類で、カバに近い仲間です。長い時間をかけて海の生活に適応しました。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 181,
     "text": "ダチョウは危険を感じると、砂の中に頭を隠す。",
     "isTrue": false,
     "explanation": "これは俗説です。ダチョウは地面の巣の卵を口で転がすことがあり、それが頭を隠しているように見えたと言われます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 182,
     "text": "金魚の記憶は、3秒しかもたない。",
     "isTrue": false,
     "explanation": "金魚は数か月にわたって物事を覚えられることが実験で確かめられています。エサの時間を覚えたりもします。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 183,
     "text": "カメレオンが体の色を変えるのは、周りの色に合わせて隠れるためだけである。",
     "isTrue": false,
     "explanation": "カメレオンの体色の変化は、仲間への合図や気分、体温調節などのためでもあり、背景に合わせるためだけではありません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 184,
     "text": "宇宙空間はほぼ真空なので、音が伝わらない。",
     "isTrue": true,
     "explanation": "音は空気などの物質が振動して伝わります。ほぼ真空の宇宙空間では、音を伝えるものがないため音は伝わりません。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 185,
     "text": "金星では、太陽が西から昇って東に沈む。",
     "isTrue": true,
     "explanation": "金星はほかの多くの惑星と逆向きに、とてもゆっくり自転しています。そのため太陽は西から昇ります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 186,
     "text": "木星は、太陽系で最も大きい惑星である。",
     "isTrue": true,
     "explanation": "木星の直径は地球の約11倍。太陽系のほかの惑星を全部合わせたよりも重い巨大な惑星です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 187,
     "text": "地球の中心の温度は、太陽の表面温度に匹敵するほど高い。",
     "isTrue": true,
     "explanation": "地球の中心核は約5000〜6000℃と考えられていて、太陽の表面温度（約5500℃）と同じくらいです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 188,
     "text": "火星の夕焼けは、青っぽく見える。",
     "isTrue": true,
     "explanation": "火星では空気中の細かいちりが光を散らすため、昼の空は赤っぽく、夕焼けは青っぽく見えます。地球とは逆です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 189,
     "text": "月面には、アポロ計画の宇宙飛行士の足跡が今も残っていると考えられている。",
     "isTrue": true,
     "explanation": "月には風も雨もないため、足跡を消すものがありません。足跡は非常に長い間残ると考えられています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 190,
     "text": "地球の中心から最も遠い山頂は、エベレストではない。",
     "isTrue": true,
     "explanation": "地球は赤道方向にふくらんでいるため、赤道近くにあるエクアドルのチンボラソ山の山頂が、地球の中心から最も遠い地点です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 191,
     "text": "南極の氷がすべて溶けると、海面は数十メートル上がると考えられている。",
     "isTrue": true,
     "explanation": "南極の氷床がすべて溶けると、海面は約60m上昇すると見積もられています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 192,
     "text": "太陽の質量は、太陽系全体の質量の99%以上を占めている。",
     "isTrue": true,
     "explanation": "太陽は太陽系全体の質量の約99.8%を占めています。残りのほとんどは木星と土星です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 193,
     "text": "地震のマグニチュードが1大きくなると、エネルギーは約32倍になる。",
     "isTrue": true,
     "explanation": "マグニチュードが1増えるとエネルギーは約32倍、2増えると約1000倍になります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 194,
     "text": "月は、それ自体が光を出して輝いている。",
     "isTrue": false,
     "explanation": "月は自分では光を出しません。太陽の光を反射して明るく見えています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 195,
     "text": "北極星は、これから先もずっと真北に見え続ける。",
     "isTrue": false,
     "explanation": "地球の自転軸の向きはゆっくりと首振り運動（歳差運動）をしているため、約1万2千年後にはこと座のベガが北極星の位置に近づきます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 196,
     "text": "「降水確率30%」とは、予報地域の30%の範囲で雨が降るという意味である。",
     "isTrue": false,
     "explanation": "降水確率30%は、同じような予報が出たときに、100回中30回は1mm以上の雨が降るという意味です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 197,
     "text": "宇宙ステーションの中では、宇宙飛行士は汗をかかない。",
     "isTrue": false,
     "explanation": "宇宙でも人は汗をかきます。ただし重力がないため汗が流れ落ちず、肌の表面にたまりやすくなります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 198,
     "text": "同じ星座の星は、どれも地球からほぼ同じ距離にある。",
     "isTrue": false,
     "explanation": "星座の星は地球から見て同じ方向にあるだけで、距離はばらばらです。何十倍も距離の違う星が並んでいることもあります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 199,
     "text": "宇宙から見ても、太陽ははっきりと黄色く見える。",
     "isTrue": false,
     "explanation": "太陽の光はさまざまな色が混ざっていて、大気のない宇宙から見るとほぼ白く見えます。地上で黄色っぽく見えるのは大気の影響です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 200,
     "text": "オーロラは北極の近くだけで見られ、南極の近くでは見られない。",
     "isTrue": false,
     "explanation": "オーロラは南極の近くでも見られます。北半球のものを北極光、南半球のものを南極光と呼びます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 201,
     "text": "月の重力は、地球の重力のおよそ半分である。",
     "isTrue": false,
     "explanation": "月の重力は地球の約6分の1です。体重60kgの人は、月では10kg分の重さしか感じません。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 202,
     "text": "地球の表面は、海よりも陸地の方が広い。",
     "isTrue": false,
     "explanation": "地球の表面の約7割は海で、陸地は約3割です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 203,
     "text": "火山の噴火は、海の底では起こらない。",
     "isTrue": false,
     "explanation": "海底火山もたくさんあり、噴火で新しい島ができることもあります。小笠原諸島の西之島が有名です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 204,
     "text": "地球は、完全な球の形をしている。",
     "isTrue": false,
     "explanation": "地球は自転の影響で赤道方向に少しふくらんだ形をしています。赤道の直径は、北極と南極を結ぶ直径より約43km長いです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 205,
     "text": "世界で最も面積の大きい国は、ロシアである。",
     "isTrue": true,
     "explanation": "ロシアの面積は約1710万km²で、日本の約45倍。2位のカナダより大きく、世界一です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 206,
     "text": "オーストラリアの首都は、シドニーではなくキャンベラである。",
     "isTrue": true,
     "explanation": "首都をシドニーにするかメルボルンにするかで争った結果、その間に新しい都市キャンベラが計画的に造られました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 207,
     "text": "日本の都道府県で最も面積が大きいのは、北海道である。",
     "isTrue": true,
     "explanation": "北海道の面積は約8万3千km²で、2位の岩手県の5倍以上あります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 208,
     "text": "世界で最も深い湖は、ロシアのバイカル湖である。",
     "isTrue": true,
     "explanation": "バイカル湖の最大水深は約1600mで、世界一深い湖です。透明度が高いことでも知られています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 209,
     "text": "日本の最東端の島は、南鳥島である。",
     "isTrue": true,
     "explanation": "東京都に属する南鳥島が日本の最東端です。一般の人は立ち入ることができません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 210,
     "text": "赤道は、アフリカ大陸を横切っている。",
     "isTrue": true,
     "explanation": "赤道はアフリカ大陸のケニア、ウガンダ、コンゴ民主共和国などを通っています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 211,
     "text": "南アメリカのブラジルの公用語は、ポルトガル語である。",
     "isTrue": true,
     "explanation": "ブラジルはかつてポルトガルの植民地だったため、公用語はポルトガル語です。南アメリカの多くの国はスペイン語です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 212,
     "text": "エベレストの標高は、約8,849メートルである。",
     "isTrue": true,
     "explanation": "2020年に中国とネパールが共同で測量し、8,848.86mと発表しました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 213,
     "text": "カナダは、世界で2番目に面積が大きい国である。",
     "isTrue": true,
     "explanation": "カナダの面積は約998万km²で、ロシアに次いで世界第2位です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 214,
     "text": "2023年に国土地理院が数え直した結果、日本の島の数は1万4千を超えた。",
     "isTrue": true,
     "explanation": "地図データを使って数え直した結果、島の数は14,125と発表されました。それまでは6,852とされていました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 215,
     "text": "地中海と大西洋は、ジブラルタル海峡でつながっている。",
     "isTrue": true,
     "explanation": "ジブラルタル海峡はヨーロッパのスペインとアフリカのモロッコの間にあり、最も狭い所は約14kmです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 216,
     "text": "スイスの首都は、ジュネーブである。",
     "isTrue": false,
     "explanation": "スイスの首都機能があるのはベルンです。ジュネーブは国際機関が多い都市として有名です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 217,
     "text": "アメリカ合衆国の首都は、ニューヨークである。",
     "isTrue": false,
     "explanation": "アメリカの首都はワシントンD.C.です。ニューヨークは最大の都市です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 218,
     "text": "世界の陸地で最も低い場所は、日本にある。",
     "isTrue": false,
     "explanation": "陸地で最も低い場所は、イスラエルとヨルダンの間にある死海の湖岸で、海面より400m以上低い所にあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 219,
     "text": "日本の都道府県で、最も人口が少ないのは島根県である。",
     "isTrue": false,
     "explanation": "最も人口が少ないのは鳥取県です。島根県は2番目に少ない県です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 220,
     "text": "日本の標準時の基準になる東経135度の線は、東京を通っている。",
     "isTrue": false,
     "explanation": "東経135度の線は兵庫県明石市などを通っています。東京はおよそ東経139度です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 221,
     "text": "トルコの首都は、イスタンブールである。",
     "isTrue": false,
     "explanation": "トルコの首都はアンカラです。イスタンブールは最大の都市で、かつての首都です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 222,
     "text": "世界で一番落差の大きい滝は、ナイアガラの滝である。",
     "isTrue": false,
     "explanation": "落差が世界一なのは、ベネズエラのエンジェルフォール（約979m）です。ナイアガラの滝の落差は約50mです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 223,
     "text": "アフリカ大陸で最も面積の大きい国は、エジプトである。",
     "isTrue": false,
     "explanation": "アフリカで最も面積が大きい国はアルジェリアです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 224,
     "text": "北海道には、ゴキブリがまったくいない。",
     "isTrue": false,
     "explanation": "寒い北海道は本州より少ないものの、暖房の効いた建物などではゴキブリが見られます。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 225,
     "text": "日本で一番大きい島は、北海道である。",
     "isTrue": false,
     "explanation": "日本で一番大きい島は本州です。北海道は2番目です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 3
   },
   {
     "id": 226,
     "text": "インドの首都は、ムンバイである。",
     "isTrue": false,
     "explanation": "インドの首都はニューデリーです。ムンバイは国内最大級の経済都市です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 227,
     "text": "南極大陸は、ある国の領土として世界中に認められている。",
     "isTrue": false,
     "explanation": "南極条約により、南極の領土の主張は凍結されています。どの国の領土とも認められていません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 228,
     "text": "日本で最初の鉄道は、新橋と横浜の間に開業した。",
     "isTrue": true,
     "explanation": "1872年（明治5年）、新橋〜横浜間の約29kmで日本初の鉄道が開業しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 229,
     "text": "法隆寺は、現存する世界最古級の木造建築である。",
     "isTrue": true,
     "explanation": "法隆寺の金堂や五重塔は飛鳥時代の建築とされ、世界最古級の木造建築として世界遺産に登録されています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 230,
     "text": "エジプトのギザの大ピラミッドが造られたころ、地球上にはまだマンモスが生きていた。",
     "isTrue": true,
     "explanation": "大ピラミッドは約4500年前の建造です。北極海のウランゲリ島では、約4000年前までマンモスが生き残っていました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 231,
     "text": "クレオパトラが生きていた時代は、ギザの大ピラミッドが造られた時代より、人類の月面着陸の方が近い。",
     "isTrue": true,
     "explanation": "クレオパトラは紀元前1世紀の人物。大ピラミッドの建造から約2500年後で、月面着陸（1969年）までは約2000年です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 232,
     "text": "江戸時代の江戸は、当時の世界でも有数の人口を持つ大都市だった。",
     "isTrue": true,
     "explanation": "18世紀の江戸の人口は100万人前後と推定され、ロンドンやパリと並ぶ世界有数の大都市でした。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 233,
     "text": "東京タワーは、1958年に完成した。",
     "isTrue": true,
     "explanation": "東京タワーは1958年（昭和33年）に完成。高さ333mで、当時は自立式鉄塔として世界一の高さでした。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 234,
     "text": "日本で初めて開かれたオリンピックは、1964年の東京大会である。",
     "isTrue": true,
     "explanation": "1940年にも東京大会が予定されていましたが戦争で返上され、1964年の東京大会が日本初のオリンピックになりました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 235,
     "text": "万里の長城は、一つの時代に一度に造られたものではない。",
     "isTrue": true,
     "explanation": "万里の長城は紀元前から明の時代まで、2000年近くにわたって何度も造られたり造り直されたりしてきました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 236,
     "text": "本能寺の変で織田信長を攻めたのは、家臣の明智光秀である。",
     "isTrue": true,
     "explanation": "1582年、明智光秀が京都の本能寺に滞在していた織田信長を攻め、信長は自害しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 237,
     "text": "江戸幕府の初代将軍は、徳川家康である。",
     "isTrue": true,
     "explanation": "徳川家康は1603年に征夷大将軍となり、江戸幕府を開きました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 238,
     "text": "世界で初めて宇宙へ行った人間は、ソ連のガガーリンである。",
     "isTrue": true,
     "explanation": "1961年、ユーリイ・ガガーリンがボストーク1号で地球を一周し、人類初の有人宇宙飛行に成功しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 239,
     "text": "タイタニック号は、最初の航海で沈没した。",
     "isTrue": true,
     "explanation": "1912年、イギリスからアメリカへ向かう処女航海の途中で氷山に衝突し、沈没しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 240,
     "text": "『源氏物語』の作者は、紫式部である。",
     "isTrue": true,
     "explanation": "『源氏物語』は平安時代中期に紫式部によって書かれた長編物語です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 241,
     "text": "ナポレオンの身長は、当時のフランス人男性としては特に低くなかった。",
     "isTrue": true,
     "explanation": "ナポレオンの身長は約168cmとされ、当時のフランス人男性の平均と同じか少し高いくらいでした。「背が低い」は敵国の風刺画などによるイメージです。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 242,
     "text": "日本で最初の内閣総理大臣は、大久保利通である。",
     "isTrue": false,
     "explanation": "初代内閣総理大臣は伊藤博文です（1885年）。大久保利通は内閣制度ができる前に亡くなっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 243,
     "text": "鎌倉幕府が成立した年は、1192年で確定していて、今もそう教えられている。",
     "isTrue": false,
     "explanation": "現在の教科書では、守護・地頭が置かれた1185年ごろを成立とする説が主流で、1192年に限定しない教え方になっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 244,
     "text": "コロンブスは、地球が丸いことを初めて証明した人物である。",
     "isTrue": false,
     "explanation": "地球が丸いことは古代ギリシャの時代から知られていました。地球一周を初めて達成したのはマゼランの船団です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 245,
     "text": "中世ヨーロッパの人々の多くは、地球は平らだと信じていた。",
     "isTrue": false,
     "explanation": "中世の学者の多くは地球が丸いことを知っていました。「中世の人は地球平面説を信じていた」は後の時代に広まった誤解です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 246,
     "text": "万里の長城は、宇宙から肉眼ではっきり見える。",
     "isTrue": false,
     "explanation": "長城は長いものの幅が狭く、周りの地面と色も似ているため、宇宙から肉眼で見分けるのは非常に難しいとされています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 247,
     "text": "江戸幕府の将軍は、全部で10代である。",
     "isTrue": false,
     "explanation": "江戸幕府の将軍は、初代の家康から15代の慶喜まで15人です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 248,
     "text": "明治時代に日本で最初に紙幣を発行したのは、日本銀行である。",
     "isTrue": false,
     "explanation": "明治新政府は1868年から太政官札などを発行していました。日本銀行ができたのは1882年です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 249,
     "text": "1万円札の肖像に最初に選ばれた人物は、福沢諭吉である。",
     "isTrue": false,
     "explanation": "1958年に発行された最初の1万円札の肖像は聖徳太子です。福沢諭吉は1984年からです。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 3
   },
   {
     "id": 250,
     "text": "真珠湾攻撃が起きたのは、1945年である。",
     "isTrue": false,
     "explanation": "真珠湾攻撃は1941年12月8日（日本時間）です。1945年は第二次世界大戦が終わった年です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 251,
     "text": "ピラミッドは奴隷が強制的に働かされて造ったというのが、現在の研究の定説である。",
     "isTrue": false,
     "explanation": "労働者の墓や村の跡の調査から、食事や医療を与えられた労働者が働いていたと考えられるようになっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 252,
     "text": "ガリレオ・ガリレイは、望遠鏡を世界で初めて発明した人物である。",
     "isTrue": false,
     "explanation": "望遠鏡は1608年ごろオランダで発明されました。ガリレオはその話を聞いて自作し、天体観測に使ったことで有名です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 253,
     "text": "卑弥呼が治めた邪馬台国がどこにあったかは、すでに確定している。",
     "isTrue": false,
     "explanation": "邪馬台国の場所は、畿内説と九州説などがあり、今も決着していません。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 254,
     "text": "アメリカの初代大統領は、リンカーンである。",
     "isTrue": false,
     "explanation": "初代大統領はジョージ・ワシントンです。リンカーンは第16代大統領です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 255,
     "text": "トマトは、ヨーロッパに伝わった当初、主に観賞用として育てられていた。",
     "isTrue": true,
     "explanation": "トマトは毒があると思われていたこともあり、16世紀にヨーロッパへ伝わった当初は観賞用として栽培されていました。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 256,
     "text": "バナナは、植物学的には「ベリー（液果）」の一種である。",
     "isTrue": true,
     "explanation": "植物学では、子房の壁全体が柔らかい果肉になる果実をベリー（液果）と呼びます。バナナもトマトもブドウもベリーです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 3
   },
   {
     "id": 257,
     "text": "イチゴは、植物学的にはベリーではない。",
     "isTrue": true,
     "explanation": "イチゴの赤い部分は花の土台（花托）がふくらんだもので、植物学上のベリーではありません。英語名にはベリーと付いていますが、植物学上は別物です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 258,
     "text": "ピーマンは、トウガラシの仲間である。",
     "isTrue": true,
     "explanation": "ピーマンは、辛みの少ないトウガラシの品種です。パプリカも同じ仲間です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 259,
     "text": "きな粉の原料は、大豆である。",
     "isTrue": true,
     "explanation": "きな粉は、炒った大豆をひいて粉にしたものです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 260,
     "text": "コーヒー豆は、コーヒーノキという植物の種子である。",
     "isTrue": true,
     "explanation": "コーヒー豆は、コーヒーノキの赤い実（コーヒーチェリー）の中にある種子を取り出して焙煎したものです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 261,
     "text": "寿司に添えられる「ガリ」は、ショウガを甘酢に漬けたものである。",
     "isTrue": true,
     "explanation": "ガリは薄切りのショウガの甘酢漬けです。噛んだときの「ガリガリ」という音が名前の由来と言われます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 262,
     "text": "白菜とキャベツは、どちらもアブラナ科の野菜である。",
     "isTrue": true,
     "explanation": "白菜もキャベツも、ブロッコリーや大根と同じアブラナ科の野菜です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 263,
     "text": "チョコレートの原料のカカオ豆は、カカオの実の中にある種子である。",
     "isTrue": true,
     "explanation": "カカオの実（カカオポッド）の中に、白い果肉に包まれた種子がたくさん入っていて、これを発酵・乾燥させたものがカカオ豆です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 264,
     "text": "アボカドは、果物（果実）である。",
     "isTrue": true,
     "explanation": "アボカドはクスノキ科の木になる果実です。脂肪分が多いことから「森のバター」と呼ばれます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 265,
     "text": "アーモンドは、モモやウメと同じバラ科の植物の種である。",
     "isTrue": true,
     "explanation": "アーモンドはバラ科サクラ属の木の実で、食べているのは種の中身（仁）です。モモやウメの仲間です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 266,
     "text": "ナポリタンスパゲッティは、イタリアのナポリで生まれた料理である。",
     "isTrue": false,
     "explanation": "ナポリタンは、戦後に横浜のホテルニューグランドで考案されたとされる日本生まれの料理です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 267,
     "text": "天津飯は、中国の天津で生まれた料理である。",
     "isTrue": false,
     "explanation": "天津飯は日本で生まれた中華料理で、中国の天津にはこの名前の料理は一般的ではありません。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 268,
     "text": "白い砂糖は、漂白剤を使って白くしている。",
     "isTrue": false,
     "explanation": "砂糖はもともと無色の結晶です。不純物を取り除いて精製すると白く見えるだけで、漂白はしていません。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 269,
     "text": "ピーマンは、熟しても赤くなることはない。",
     "isTrue": false,
     "explanation": "緑のピーマンは未熟な状態で収穫したものです。熟すと赤や黄色になり、甘みが増します。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 270,
     "text": "キノコは、植物の一種である。",
     "isTrue": false,
     "explanation": "キノコは菌類で、植物ではありません。光合成をせず、ほかの生物や枯れた木などから栄養をとっています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 271,
     "text": "カニカマは、カニの身を固めて作られている。",
     "isTrue": false,
     "explanation": "カニカマの主な原料はスケトウダラなどの魚のすり身です。カニの風味は香りや色付けで出しています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 272,
     "text": "食パンの耳は、中身とは別の生地で作られている。",
     "isTrue": false,
     "explanation": "食パンの耳も中身と同じ生地です。焼くときに型に触れる外側が、高温で焼き固められて茶色くなっています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 273,
     "text": "ドリアは、イタリアの伝統的な家庭料理である。",
     "isTrue": false,
     "explanation": "ドリアは、横浜のホテルニューグランドの料理長が考案したとされる日本生まれの料理です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 274,
     "text": "枝豆と大豆は、まったく別の植物である。",
     "isTrue": false,
     "explanation": "枝豆は、大豆が未熟で緑色のうちに収穫したものです。同じ植物です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 275,
     "text": "ワカメは、海の中で生きているときから鮮やかな緑色である。",
     "isTrue": false,
     "explanation": "生きているワカメは茶色っぽい色です。湯通しすると色素が変化して鮮やかな緑色になります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 276,
     "text": "エビチリは、中国の料理が日本にそのままの味で伝わったものである。",
     "isTrue": false,
     "explanation": "エビチリは、料理人の陳建民がトウバンジャンを使う中国の料理を、日本人の好みに合わせて工夫して広めたものです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 277,
     "text": "取った相手の駒を自分の駒として使えるのは、チェスにはない将棋の特徴である。",
     "isTrue": true,
     "explanation": "将棋では取った駒を「持ち駒」として自分の駒として打てます。チェスでは取った駒はゲームから取り除かれます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 278,
     "text": "サッカーの試合時間は、前半・後半それぞれ45分である。",
     "isTrue": true,
     "explanation": "延長戦などを除くと、前後半45分ずつの90分で行われます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 279,
     "text": "バスケットボールは、桃を入れるかごをゴールにして始まった。",
     "isTrue": true,
     "explanation": "1891年、アメリカのジェームズ・ネイスミスが考案し、最初は桃のかごをゴールにしていました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 280,
     "text": "柔道は、1964年の東京オリンピックで正式競技になった。",
     "isTrue": true,
     "explanation": "柔道は1964年の東京大会でオリンピックの正式競技に初めて採用されました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 281,
     "text": "オリンピックのシンボルの5つの輪の色は、青・黄・黒・緑・赤である。",
     "isTrue": true,
     "explanation": "白地に青・黄・黒・緑・赤の5色の輪で、白を含めた6色で当時の参加国の国旗を描けるように選ばれたとされます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 282,
     "text": "テニスの得点は、「0・15・30・40」と数える。",
     "isTrue": true,
     "explanation": "0（ラブ）、15、30、40と数え、40の次にポイントを取るとそのゲームを取ります。由来には諸説あります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 283,
     "text": "「パン」という言葉は、ポルトガル語から日本語に入った。",
     "isTrue": true,
     "explanation": "戦国時代にポルトガル人が伝えた言葉で、ポルトガル語の「pão（パン）」が由来です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 284,
     "text": "「アルバイト」は、ドイツ語で「仕事」を意味する言葉に由来する。",
     "isTrue": true,
     "explanation": "ドイツ語の「Arbeit（アルバイト）」は仕事・労働という意味です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 285,
     "text": "「イクラ」は、ロシア語に由来する言葉である。",
     "isTrue": true,
     "explanation": "ロシア語の「икра（イクラー）」は魚の卵を意味します。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 286,
     "text": "ボードゲームの「オセロ」は、日本で考案・商品化されたゲームである。",
     "isTrue": true,
     "explanation": "オセロは日本の長谷川五郎さんが考案し、1973年に発売されました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 287,
     "text": "招き猫は、右手（右前足）を挙げているとお金を招くとされる。",
     "isTrue": true,
     "explanation": "一般に右手を挙げた招き猫は金運を、左手を挙げた招き猫は人（お客）を招くとされます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 288,
     "text": "5月5日の「こどもの日」は、法律で定められた国民の祝日である。",
     "isTrue": true,
     "explanation": "こどもの日は、1948年に施行された「国民の祝日に関する法律」で定められています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 289,
     "text": "「カステラ」という言葉は、フランス語に由来する。",
     "isTrue": false,
     "explanation": "カステラはポルトガルから伝わったお菓子で、名前もポルトガル語に由来するとされています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 290,
     "text": "将棋の駒は、すべて同じ大きさである。",
     "isTrue": false,
     "explanation": "将棋の駒は、王将が一番大きく、歩兵が一番小さいなど、種類によって大きさが少しずつ違います。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 291,
     "text": "プロ野球の試合は、必ず9回で終わる。",
     "isTrue": false,
     "explanation": "同点なら延長戦があり、雨などでコールドゲームになることもあります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 292,
     "text": "ゴルフのホールインワンは、パー3のホールでしか記録されない。",
     "isTrue": false,
     "explanation": "パー4のホールでのホールインワンもまれに記録されます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 293,
     "text": "「アラビア数字（0〜9）」は、アラビアで生まれた。",
     "isTrue": false,
     "explanation": "アラビア数字のもとになった数字と「0」の考え方はインドで生まれ、アラビアを経てヨーロッパに広まりました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 294,
     "text": "卓球の公式試合で使えるボールの色は、白だけである。",
     "isTrue": false,
     "explanation": "公式のボールの色は白かオレンジで、台やユニフォームの色に合わせて選ばれます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 295,
     "text": "オリンピックは、古代から一度も途切れずに続いている。",
     "isTrue": false,
     "explanation": "古代オリンピックは4世紀末に終わり、1896年にクーベルタンの呼びかけで近代オリンピックとして復活しました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 296,
     "text": "チェスは、日本で生まれたゲームである。",
     "isTrue": false,
     "explanation": "チェスの起源は古代インドのゲーム「チャトランガ」とされ、ヨーロッパで今の形になりました。将棋も同じ起源と言われます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 297,
     "text": "サッカーのゴールキーパーは、ペナルティエリアの外でも手を使ってよい。",
     "isTrue": false,
     "explanation": "ゴールキーパーが手を使えるのは、自分のチームのペナルティエリアの中だけです。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 298,
     "text": "「ランドセル」は、英語に由来する言葉である。",
     "isTrue": false,
     "explanation": "ランドセルは、オランダ語で背負いかばんを意味する「ransel（ランセル）」に由来します。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 299,
     "text": "日本の国歌「君が代」は、法律では定められていない。",
     "isTrue": false,
     "explanation": "1999年に施行された「国旗及び国歌に関する法律」で、君が代が国歌と定められています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 3
   },
   {
     "id": 300,
     "text": "相撲の横綱は、成績が悪いと大関に下がる。",
     "isTrue": false,
     "explanation": "横綱は一度昇進すると大関に下がることはありません。成績が振るわない場合は引退することになります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 301,
     "text": "コウモリは、羽ばたいて空を飛ぶことができる唯一の哺乳類の仲間である。",
     "isTrue": true,
     "explanation": "ムササビやモモンガは滑空するだけで、羽ばたいて自由に飛べる哺乳類はコウモリの仲間だけです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 302,
     "text": "カバは泳ぎが得意ではなく、水中では川底を歩いたり跳ねたりして移動している。",
     "isTrue": true,
     "explanation": "カバは体が重く水に浮きにくいため、泳ぐというより川底を蹴って進んでいます。それでも水中を速く移動できます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 303,
     "text": "ラクダのこぶの中身は、主に脂肪である。",
     "isTrue": true,
     "explanation": "こぶには水ではなく脂肪がたくわえられていて、エサが少ないときのエネルギー源になります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 304,
     "text": "鳥の祖先は、恐竜であると考えられている。",
     "isTrue": true,
     "explanation": "羽毛の生えた恐竜の化石などから、鳥は獣脚類という恐竜のグループから進化したと考えられています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 305,
     "text": "アリの中には、自分の体重の何十倍もの重さの物を運べるものがいる。",
     "isTrue": true,
     "explanation": "アリは体が小さい分、体重に比べて筋肉の力がとても強く、自分の何十倍もの重さを持ち上げられる種類がいます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 306,
     "text": "フクロウは、首を左右におよそ270度回すことができる。",
     "isTrue": true,
     "explanation": "フクロウは目をほとんど動かせない代わりに、首の骨が多く、首を大きく回して周りを見ます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 307,
     "text": "ミツバチは、ダンスで仲間に花のある方向と距離を伝える。",
     "isTrue": true,
     "explanation": "8の字を描く「尻振りダンス」の向きで方向を、振る時間で距離を伝えます。この発見はノーベル賞を受けました。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 308,
     "text": "タツノオトシゴは、オスがおなかの袋で卵を育てて出産する。",
     "isTrue": true,
     "explanation": "メスがオスのおなかの袋（育児嚢）に卵を産みつけ、オスが子どもが生まれるまで守り育てます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 309,
     "text": "ウミガメの赤ちゃんの性別は、卵が置かれた砂の温度で決まる。",
     "isTrue": true,
     "explanation": "ウミガメは卵のときの温度で性別が決まり、温度が高いとメスが多く、低いとオスが多くなります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 310,
     "text": "牛の鼻の表面の模様（鼻紋）は一頭一頭違い、個体の見分けに使われることがある。",
     "isTrue": true,
     "explanation": "牛の鼻紋は人の指紋のように一頭ごとに違うため、登録や見分けに使われることがあります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 311,
     "text": "キツツキの舌は、頭の骨の後ろ側を回り込むほど長い。",
     "isTrue": true,
     "explanation": "キツツキの舌の根もとは頭の骨のまわりを包むように伸びていて、木をつつくときの衝撃をやわらげる役目もあると考えられています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 312,
     "text": "ナマケモノの毛には藻が生えて、体が緑っぽく見えることがある。",
     "isTrue": true,
     "explanation": "動きがゆっくりで湿った森にすむナマケモノの毛には藻が育ち、木の葉にまぎれる保護色の役目をしているとも言われます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 313,
     "text": "カメレオンの中には、体の長さと同じくらいまで舌を伸ばせるものがいる。",
     "isTrue": true,
     "explanation": "カメレオンは筋肉の力をためて一気に舌を発射し、離れた所の虫をとらえます。体長以上に伸びる種類もいます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 314,
     "text": "ペンギンは、北極にも南極にもすんでいる。",
     "isTrue": false,
     "explanation": "野生のペンギンは南半球にだけすんでいます。北極にはいません（赤道近くのガラパゴス諸島にすむ種類はいます）。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 315,
     "text": "クジラは海で暮らしているので、魚と同じようにえらで呼吸している。",
     "isTrue": false,
     "explanation": "クジラは哺乳類で、肺で呼吸します。頭の上の鼻の穴（噴気孔）から息を吐いたり吸ったりします。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 316,
     "text": "闘牛の牛は、赤い色を見ると興奮して突進してくる。",
     "isTrue": false,
     "explanation": "牛は赤い色をよく見分けられないと考えられています。突進するのは、布がひらひら動くことに反応しているためです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 317,
     "text": "ハリネズミは、背中の針を飛ばして敵を攻撃する。",
     "isTrue": false,
     "explanation": "ハリネズミは針を飛ばしません。危険を感じると体を丸めて、針で身を守ります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 318,
     "text": "コウモリは、目がまったく見えない。",
     "isTrue": false,
     "explanation": "コウモリは目が見えます。超音波の反響で周りを知る「エコーロケーション」も使いますが、目も使っています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 319,
     "text": "ミミズは体を2つに切ると、どちらも元どおりの2匹になる。",
     "isTrue": false,
     "explanation": "切り方によっては頭側が再生して生き延びることもありますが、両方が完全な2匹になるわけではありません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 320,
     "text": "ゴリラは、こぶしを握って胸をたたく（ドラミング）。",
     "isTrue": false,
     "explanation": "ゴリラのドラミングは、手のひらを少しくぼませて胸をたたいています。こぶしではありません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 321,
     "text": "キリンの首の骨の数は、人間の首の骨の数よりずっと多い。",
     "isTrue": false,
     "explanation": "キリンも人間も、首の骨（頸椎）は7個です。キリンは1個1個の骨がとても長いのです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 322,
     "text": "ニワトリは、まったく空を飛ぶことができない。",
     "isTrue": false,
     "explanation": "ニワトリも短い距離なら羽ばたいて飛ぶことができ、高い所に飛び上がることもあります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 323,
     "text": "タコの血液は、人間と同じように赤い。",
     "isTrue": false,
     "explanation": "タコの血液は青色です。酸素を運ぶのに、鉄ではなく銅を含むヘモシアニンという物質を使っているためです。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 324,
     "text": "ネズミはチーズが大好物で、ほかの食べ物よりもチーズを好む。",
     "isTrue": false,
     "explanation": "これはアニメなどのイメージです。ネズミは穀物や果物など甘いものを好むことが多いと言われます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 325,
     "text": "サメは、どの種類も泳ぎ続けないと死んでしまう。",
     "isTrue": false,
     "explanation": "泳ぎ続けないと呼吸できない種類もいますが、ネコザメやコモリザメのように海底でじっと休める種類もいます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 326,
     "text": "金星は、1日の長さが1年の長さよりも長い。",
     "isTrue": true,
     "explanation": "金星の自転は約243日、太陽のまわりを回る公転は約225日。1回転する間に1年が終わってしまいます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 327,
     "text": "海王星は、望遠鏡で見つかる前に、計算によって存在が予言されていた。",
     "isTrue": true,
     "explanation": "天王星の動きのずれから、未知の惑星があると計算で予言され、1846年にその位置の近くで発見されました。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 328,
     "text": "地球に大気がなければ、昼間でも空は黒く見える。",
     "isTrue": true,
     "explanation": "空が青いのは大気が太陽の光を散らしているからです。大気のない月面では、昼でも空は真っ黒です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 329,
     "text": "月は、いつも同じ面を地球に向けている。",
     "isTrue": true,
     "explanation": "月の自転と公転の周期が同じため、地球からはいつも同じ面しか見えません。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 330,
     "text": "「光年」は時間の長さではなく、距離の単位である。",
     "isTrue": true,
     "explanation": "1光年は、光が1年かかって進む距離で、約9兆4600億kmです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 331,
     "text": "夜空の星の光の中には、何千年も前に星を出発した光もある。",
     "isTrue": true,
     "explanation": "遠い星の光は届くまでに長い時間がかかります。私たちは星の「昔の姿」を見ていることになります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 332,
     "text": "エベレストの山頂付近の地層からは、海の生き物の化石が見つかる。",
     "isTrue": true,
     "explanation": "エベレストの山頂付近の岩は、大昔に海の底でできた石灰岩です。プレートどうしがぶつかって押し上げられました。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 333,
     "text": "夕焼けが赤いのは、太陽の光が大気の中を長く通る間に、青い光が散らばってしまうからである。",
     "isTrue": true,
     "explanation": "夕方は光が大気を通る距離が長くなり、散らばりやすい青い光が途中で減って、赤い光が多く届きます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 334,
     "text": "国際宇宙ステーション（ISS）は、約90分で地球を1周している。",
     "isTrue": true,
     "explanation": "ISSは秒速約7.7kmで飛んでいて、1日に地球を約16周します。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 335,
     "text": "日食は、新月のときにしか起こらない。",
     "isTrue": true,
     "explanation": "日食は月が太陽の前を横切る現象です。月が太陽と同じ方向にある新月のときにだけ起こります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 336,
     "text": "富士山は、今も活火山に分類されている。",
     "isTrue": true,
     "explanation": "富士山の最後の噴火は1707年の宝永噴火です。気象庁は富士山を活火山として観測を続けています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 337,
     "text": "地震の多くは、地球の表面をおおうプレートの境目付近で起きている。",
     "isTrue": true,
     "explanation": "地球の表面は十数枚のプレートに分かれていて、境目でひずみがたまって地震が起きます。日本は4枚のプレートが集まる場所にあります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 338,
     "text": "雷は、雲の中の氷の粒どうしがぶつかってできる静電気が原因と考えられている。",
     "isTrue": true,
     "explanation": "積乱雲の中で氷の粒がぶつかり合うことで電気がたまり、それが一気に流れるのが雷です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 339,
     "text": "地球から見える星座の形は、何万年たっても変わらない。",
     "isTrue": false,
     "explanation": "星はそれぞれ違う速さで動いているため、何万年もたつと星座の形は変わります。北斗七星の形も変わっていきます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 340,
     "text": "満月の夜には、月食は起こらない。",
     "isTrue": false,
     "explanation": "月食は、地球の影に月が入る現象で、太陽・地球・月が一直線に並ぶ満月のときにだけ起こります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 341,
     "text": "太陽系で一番大きな火山は、地球のハワイにある。",
     "isTrue": false,
     "explanation": "太陽系最大の火山は、火星のオリンポス山です。高さは約2万5千mで、エベレストの約3倍あります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 342,
     "text": "雲は、気体の水蒸気が集まって白く見えているものである。",
     "isTrue": false,
     "explanation": "水蒸気は目に見えません。雲は、水蒸気が冷えてできた小さな水の粒や氷の粒の集まりです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 343,
     "text": "日本では、竜巻は一度も観測されたことがない。",
     "isTrue": false,
     "explanation": "日本でも竜巻は毎年のように発生しています。家が壊れるほどの被害が出たこともあります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 344,
     "text": "日本では、夏至の日が一年で一番日の出が早い日でもある。",
     "isTrue": false,
     "explanation": "東京では、日の出が一番早いのは夏至より1週間ほど前の6月中旬です。日の入りが一番遅いのは夏至の少し後になります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 345,
     "text": "虹は、太陽と同じ方向の空に出る。",
     "isTrue": false,
     "explanation": "虹は太陽を背にしたときに、太陽と反対側の空に見えます。夕方の虹は東の空に出ます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 346,
     "text": "寒い日に吐く息が白くなるのは、息に含まれる二酸化炭素が冷えて白く見えるからである。",
     "isTrue": false,
     "explanation": "息に含まれる水蒸気が冷やされて、小さな水の粒になるため白く見えます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 347,
     "text": "金星は、夕方の空で最初に輝く「一番星」になることはない。",
     "isTrue": false,
     "explanation": "金星は「宵の明星」と呼ばれ、夕方の西の空でとても明るく輝くため、一番星になることがよくあります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 348,
     "text": "南極は、北極よりも氷の量がずっと少ない。",
     "isTrue": false,
     "explanation": "南極は大陸の上に厚い氷が乗っていて、地球の氷の約9割があります。北極は海に浮かぶ氷が中心で、量はずっと少ないです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 349,
     "text": "日本で見える月の模様は、南半球の国でもまったく同じ向きで見える。",
     "isTrue": false,
     "explanation": "南半球から見ると、月の模様は日本から見たときと上下左右が逆さまに見えます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 350,
     "text": "地球の自転のせいで、トイレや洗面台の水が渦を巻く向きは北半球と南半球で必ず逆になる。",
     "isTrue": false,
     "explanation": "地球の自転の影響（コリオリの力）は小さすぎて、洗面台くらいの大きさでは容器の形や水の流れ方の方が渦の向きを決めます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 351,
     "text": "鉄は、さびると重くなる。",
     "isTrue": true,
     "explanation": "さびは鉄が空気中の酸素と結びついたものです。酸素がくっついた分だけ重くなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 352,
     "text": "空気にも重さがある。",
     "isTrue": true,
     "explanation": "空気1リットルの重さは約1.2gです。空気を入れたボールは、空気を抜いたボールより少しだけ重くなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 353,
     "text": "氷に塩をかけると、温度がさらに下がる。",
     "isTrue": true,
     "explanation": "塩が氷を溶かすとき、周りから熱を奪います。昔ながらのアイスクリーム作りでは、この性質を使って0℃より低い温度をつくります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 354,
     "text": "花火のいろいろな色は、燃える金属の種類の違いで出している。",
     "isTrue": true,
     "explanation": "物質を炎に入れると特有の色が出る「炎色反応」を利用しています。例えばナトリウムは黄色、銅は青緑色です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 355,
     "text": "圧力鍋で料理が早くできるのは、鍋の中の水が100℃より高い温度で沸騰するからである。",
     "isTrue": true,
     "explanation": "圧力が高くなると沸騰する温度が上がり、鍋の中は約120℃にもなるため、短い時間で火が通ります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 356,
     "text": "汚れていない雨も、もともと少し酸性である。",
     "isTrue": true,
     "explanation": "雨は空気中の二酸化炭素が溶け込むため、何も汚れていなくてもpH5.6くらいの弱い酸性です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 357,
     "text": "金属の中で最も電気を通しやすいのは、銀である。",
     "isTrue": true,
     "explanation": "電気を一番通しやすいのは銀、次が銅です。値段が安い銅が電線に使われています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 358,
     "text": "地球の地殻に最も多く含まれる金属元素は、アルミニウムである。",
     "isTrue": true,
     "explanation": "地殻に含まれる元素は酸素、ケイ素の次にアルミニウムが多く、金属の中では一番多いです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 3
   },
   {
     "id": 359,
     "text": "音の高さは、1秒間に何回振動するか（振動数）で決まる。",
     "isTrue": true,
     "explanation": "振動数が多いほど高い音、少ないほど低い音になります。ピアノのラの音は1秒間に約440回振動します。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 360,
     "text": "温度には下限があり、マイナス約273℃より低くなることはない。",
     "isTrue": true,
     "explanation": "マイナス273.15℃は「絶対零度」と呼ばれ、理論上これより低い温度はありません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 361,
     "text": "10円玉は、主に銅でできている。",
     "isTrue": true,
     "explanation": "10円玉は銅が95%で、亜鉛とスズが少し混ぜられた「青銅」でできています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 362,
     "text": "生卵を水に入れたとき、古い卵ほど浮きやすい。",
     "isTrue": true,
     "explanation": "卵は日がたつと中の水分が殻から少しずつ抜け、その分空気の部屋が大きくなるため浮きやすくなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 363,
     "text": "暑い日に道路の上の景色がゆらゆら揺れて見えるのは、温度の違う空気の間で光が曲がるからである。",
     "isTrue": true,
     "explanation": "温められた空気と周りの空気では光の進み方が違い、光が曲がって景色が揺れたり、水たまりがあるように見えたりします（逃げ水）。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 364,
     "text": "1円玉は、鉄でできている。",
     "isTrue": false,
     "explanation": "1円玉はアルミニウムでできています。重さはちょうど1gです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 365,
     "text": "冷蔵庫の扉を開けっぱなしにすると、部屋全体を冷やすことができる。",
     "isTrue": false,
     "explanation": "冷蔵庫は中の熱を外に出して冷やしているため、開けっぱなしにすると、出す熱の分だけ部屋はかえって暖かくなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 366,
     "text": "磁石は、すべての金属をくっつける。",
     "isTrue": false,
     "explanation": "磁石につくのは鉄・ニッケル・コバルトなど一部の金属です。アルミニウムや銅、金はつきません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 367,
     "text": "雪が白いのは、雪の結晶そのものが白い色をしているからである。",
     "isTrue": false,
     "explanation": "雪の結晶1つ1つは透明です。たくさん集まると光がいろいろな方向に散らばるため、白く見えます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 368,
     "text": "熱いお茶は、ふたをした方が早く冷める。",
     "isTrue": false,
     "explanation": "ふたをすると湯気（蒸発）で熱が逃げるのをさまたげるため、ふたをしない方が早く冷めます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 369,
     "text": "鉛筆の芯には、鉛が使われている。",
     "isTrue": false,
     "explanation": "鉛筆の芯は黒鉛（炭素）と粘土を混ぜて焼いたもので、鉛は入っていません。黒鉛が鉛と間違われたことから名前がつきました。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 370,
     "text": "綿あめのふわふわは、溶かした砂糖に空気を吹き込んでふくらませた泡である。",
     "isTrue": false,
     "explanation": "綿あめは、溶かした砂糖を小さな穴から勢いよく飛ばし、細い糸状に固めたものが集まってできています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 371,
     "text": "日なたが暖かいのは、太陽の熱が空気を伝わって届くからである。",
     "isTrue": false,
     "explanation": "宇宙には空気がないので、太陽の熱は光（放射）として届き、当たった物を温めています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 3
   },
   {
     "id": 372,
     "text": "金属の棒は、温めると縮む。",
     "isTrue": false,
     "explanation": "金属は温めると膨らみ、冷やすと縮みます。線路のつなぎ目にすき間があるのは、夏に膨らむ分を考えているためです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 373,
     "text": "水は、どんな物でも溶かすことができる。",
     "isTrue": false,
     "explanation": "水は多くの物を溶かしますが、油やプラスチックなど、ほとんど溶けない物もたくさんあります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 374,
     "text": "シャボン玉が虹色に見えるのは、石けんに色の粉が混ざっているからである。",
     "isTrue": false,
     "explanation": "シャボン玉の膜はとても薄く、膜の表と裏で反射した光が重なり合って（干渉して）色がついて見えます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 375,
     "text": "電球の光も太陽の光も、色はまったく同じである。",
     "isTrue": false,
     "explanation": "光の色の成分は光源によって違います。白熱電球の光は太陽光より赤っぽく、写真を撮ると違いがよくわかります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 376,
     "text": "大人の体には、約200個の骨がある。",
     "isTrue": true,
     "explanation": "大人の骨は約206個です。赤ちゃんのときはもっと多く、成長とともにくっついて数が減ります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 377,
     "text": "人の髪の毛は、1日におよそ0.3〜0.4ミリメートル伸びる。",
     "isTrue": true,
     "explanation": "1か月で約1cm伸びる計算です。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 378,
     "text": "目のひとみ（瞳孔）は、暗い所では大きく、明るい所では小さくなる。",
     "isTrue": true,
     "explanation": "瞳孔は目に入る光の量を調節するカメラの絞りのような役目をしています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 379,
     "text": "鼻をつまむと、食べ物の味がわかりにくくなる。",
     "isTrue": true,
     "explanation": "私たちが「味」と感じているものの多くは、鼻で感じるにおい（風味）によるものです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 380,
     "text": "人の耳の奥には、体のバランスを感じる器官もある。",
     "isTrue": true,
     "explanation": "耳の奥の三半規管などが体の傾きや回転を感じています。ぐるぐる回った後に目が回るのはこのためです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 381,
     "text": "腸には神経細胞がとても多く、「第二の脳」と呼ばれることがある。",
     "isTrue": true,
     "explanation": "腸には1億個以上の神経細胞があり、脳からの指令がなくても自分で動きを調整できます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 382,
     "text": "人の体で最も大きい筋肉は、お尻の大臀筋である。",
     "isTrue": true,
     "explanation": "1つの筋肉としては大臀筋が最も大きく、立ったり歩いたりするときに体を支えています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 383,
     "text": "涙には、細菌を壊す成分が含まれている。",
     "isTrue": true,
     "explanation": "涙にはリゾチームという、細菌の壁を壊す酵素が含まれていて、目を守っています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 384,
     "text": "人は朝起きたときの方が、夜よりも身長が少し高い。",
     "isTrue": true,
     "explanation": "起きている間は重力で背骨の間の軟骨が縮み、寝ている間に戻るため、朝の方が1cmほど高いことがあります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 385,
     "text": "人の脳の重さは、体重のおよそ2%である。",
     "isTrue": true,
     "explanation": "大人の脳は約1.2〜1.5kg。体重の2%ほどですが、体全体のエネルギーの約20%を使っています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 386,
     "text": "年をとると、高い音から聞こえにくくなる傾向がある。",
     "isTrue": true,
     "explanation": "年齢とともに耳の奥の細胞が減り、まず高い音が聞こえにくくなります。若い人にしか聞こえない「モスキート音」があるのはこのためです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 387,
     "text": "人の左右の肺は、大きさが同じではない。",
     "isTrue": true,
     "explanation": "心臓が少し左に寄っているため、左の肺の方が小さくなっています。右の肺は3つ、左の肺は2つに分かれています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 388,
     "text": "声変わりは、のどの声帯が長く厚くなるために起こる。",
     "isTrue": true,
     "explanation": "思春期にのどぼとけ（喉頭）が大きくなり、声帯が長く厚くなるため、低い声になります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 389,
     "text": "目を開けたままくしゃみをすると、目が飛び出してしまう。",
     "isTrue": false,
     "explanation": "これは迷信です。くしゃみのときに目が閉じるのは反射によるもので、開けていても目が飛び出ることはありません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 390,
     "text": "人の体の細胞は、一度できたらずっと入れ替わらずに使われ続ける。",
     "isTrue": false,
     "explanation": "皮膚や腸の内側、血液の細胞などは常に新しく作り替えられています。腸の内側の細胞は数日で入れ替わります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 391,
     "text": "指紋のない人は、世界に一人もいない。",
     "isTrue": false,
     "explanation": "生まれつき指紋がない、とてもまれな体質の人がいることが知られています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 3
   },
   {
     "id": 392,
     "text": "人の血液の量は、体重のおよそ半分である。",
     "isTrue": false,
     "explanation": "血液の量は体重の約8%（13分の1ほど）です。体重60kgの人で約5kgになります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 393,
     "text": "運動の後の筋肉痛は、筋肉にたまった乳酸が原因であることがはっきりしている。",
     "isTrue": false,
     "explanation": "乳酸は運動後まもなく減ることがわかり、今は乳酸が原因という説は否定的に見られています。筋肉の細かい傷による炎症などが考えられています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 3
   },
   {
     "id": 394,
     "text": "暗い所に入っても、人の目は1秒ほどで完全に慣れる。",
     "isTrue": false,
     "explanation": "暗さに目が完全に慣れる（暗順応）には、20〜30分ほどかかります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 395,
     "text": "飲み込んだガムは、7年間おなかの中に残り続ける。",
     "isTrue": false,
     "explanation": "ガムは消化されませんが、ほかの食べ物と同じように数日で体の外に出ていきます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 396,
     "text": "わきの下で測った体温は、口の中で測った体温よりも高い。",
     "isTrue": false,
     "explanation": "一般に、口の中の方がわきの下より少し高く測れます。体の奥ほど温度が高いためです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 397,
     "text": "骨は、大人になると新しく作り替えられることはない。",
     "isTrue": false,
     "explanation": "骨は大人になっても、古い骨を壊して新しい骨を作る「骨の作り替え」を続けています。大人では約10年で全身の骨が入れ替わると言われます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 398,
     "text": "脳には痛みを感じる神経がたくさんあり、脳そのものに触れると強く痛む。",
     "isTrue": false,
     "explanation": "脳そのものには痛みを感じる仕組みがありません。そのため、意識がある状態で行う脳の手術もあります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 399,
     "text": "男性と女性では、肋骨の数が違う。",
     "isTrue": false,
     "explanation": "肋骨は男女とも左右12本ずつ、合わせて24本です。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 400,
     "text": "爪の根もとの白い部分（半月）が大きいほど健康である、と医学的に確かめられている。",
     "isTrue": false,
     "explanation": "半月の大きさは人によって違い、健康状態の目安になるという医学的な根拠はありません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 401,
     "text": "東京都には、都心から南へ1000km以上離れた島々も含まれている。",
     "isTrue": true,
     "explanation": "小笠原諸島は都心から約1000km、沖ノ鳥島や南鳥島はさらに遠くにありますが、どれも東京都に属しています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 402,
     "text": "日本で最も深い湖は、秋田県の田沢湖である。",
     "isTrue": true,
     "explanation": "田沢湖の最大水深は約423mで日本一です。面積が日本一の琵琶湖の最大水深は約104mです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 403,
     "text": "世界で最も面積の大きい島は、グリーンランドである。",
     "isTrue": true,
     "explanation": "オーストラリアは大陸として扱われるため、島としてはグリーンランド（約217万km²）が最大です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 404,
     "text": "ロシアとアメリカの領土が最も近い所は、5kmも離れていない。",
     "isTrue": true,
     "explanation": "ベーリング海峡にあるロシアのビッグダイオミード島とアメリカのリトルダイオミード島は、約4kmしか離れていません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 405,
     "text": "流域面積が世界一の川は、アマゾン川である。",
     "isTrue": true,
     "explanation": "アマゾン川の流域面積は約700万km²で、日本の面積の約18倍もあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 406,
     "text": "スエズ運河は、地中海と紅海を結んでいる。",
     "isTrue": true,
     "explanation": "エジプトのスエズ運河は1869年に開通し、アフリカ大陸を回らずにヨーロッパとアジアを船で行き来できるようになりました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 407,
     "text": "南アメリカ大陸で、海に面していない国はボリビアとパラグアイの2つである。",
     "isTrue": true,
     "explanation": "南アメリカの12か国のうち、内陸国はボリビアとパラグアイだけです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 408,
     "text": "日本の都道府県庁所在地の中で、最も北にあるのは札幌市である。",
     "isTrue": true,
     "explanation": "北海道の道庁所在地の札幌市が最も北にあります。最も南は沖縄県の那覇市です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 409,
     "text": "イギリスの正式な国名には、「北アイルランド」という言葉が含まれている。",
     "isTrue": true,
     "explanation": "正式名は「グレートブリテン及び北アイルランド連合王国」です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 410,
     "text": "国の中に、別の国がまるごと入っている例がある。",
     "isTrue": true,
     "explanation": "イタリアの中にはバチカン市国とサンマリノ共和国が、南アフリカ共和国の中にはレソト王国があります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 411,
     "text": "赤道に近いアフリカのキリマンジャロ山には、山頂付近に氷河がある。",
     "isTrue": true,
     "explanation": "キリマンジャロは赤道のすぐ南にありますが、標高が約5900mと高いため山頂付近は寒く、氷河があります（近年は小さくなっています）。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 412,
     "text": "日本の47都道府県のうち、「県」がつかないのは4つである。",
     "isTrue": true,
     "explanation": "東京都・北海道・大阪府・京都府の4つです。残りの43が県です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 413,
     "text": "地球で最も深い海の場所は、太平洋のマリアナ海溝にある。",
     "isTrue": true,
     "explanation": "マリアナ海溝のチャレンジャー海淵は水深約1万900mで、エベレストを沈めても山頂が水面に出ません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 414,
     "text": "日本の都道府県で、面積が2番目に大きいのは長野県である。",
     "isTrue": false,
     "explanation": "2番目は岩手県です。北海道、岩手県、福島県、長野県の順になります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 415,
     "text": "世界で最も面積の小さい大陸は、ヨーロッパである。",
     "isTrue": false,
     "explanation": "最も小さい大陸はオーストラリア大陸です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 416,
     "text": "ニュージーランドは、オーストラリアの州の一つである。",
     "isTrue": false,
     "explanation": "ニュージーランドはオーストラリアとは別の独立した国です。首都はウェリントンです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 417,
     "text": "ナイアガラの滝は、アメリカとメキシコの国境にある。",
     "isTrue": false,
     "explanation": "ナイアガラの滝は、アメリカとカナダの国境にあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 418,
     "text": "琵琶湖の水は、川を通って日本海に流れ出ている。",
     "isTrue": false,
     "explanation": "琵琶湖から流れ出る川は瀬田川で、宇治川・淀川と名前を変えて大阪湾（太平洋側）に注ぎます。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 419,
     "text": "日本の都道府県のうち、新幹線の駅がない県は一つもない。",
     "isTrue": false,
     "explanation": "四国の4県や沖縄県、奈良県、三重県などには新幹線の駅がありません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 420,
     "text": "世界で最も面積の大きい大陸は、アフリカ大陸である。",
     "isTrue": false,
     "explanation": "最も大きいのはユーラシア大陸です。アフリカ大陸は2番目です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 421,
     "text": "カナダの首都は、トロントである。",
     "isTrue": false,
     "explanation": "カナダの首都はオタワです。トロントは最大の都市です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 422,
     "text": "北極点も南極点も、陸地の上にある。",
     "isTrue": false,
     "explanation": "南極点は南極大陸の上にありますが、北極点の下に陸地はなく、海に浮かぶ氷の上にあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 423,
     "text": "日本の最西端の島は、沖縄本島である。",
     "isTrue": false,
     "explanation": "日本の最西端は沖縄県の与那国島です。晴れた日には台湾が見えることがあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 424,
     "text": "ブラジルの首都は、リオデジャネイロである。",
     "isTrue": false,
     "explanation": "ブラジルの首都はブラジリアです。1960年にリオデジャネイロから移されました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 425,
     "text": "赤道は、オーストラリア大陸を通っている。",
     "isTrue": false,
     "explanation": "赤道はオーストラリアのずっと北、インドネシアなどを通っています。オーストラリアはすべて南半球にあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 426,
     "text": "鎖国をしていた江戸時代にも、日本はオランダや中国と貿易をしていた。",
     "isTrue": true,
     "explanation": "長崎の出島でオランダと、長崎の唐人屋敷などで中国と貿易を続けていました。朝鮮や琉球とも交流がありました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 427,
     "text": "聖徳太子の十七条の憲法は、今の憲法のような国の決まりではなく、役人の心構えを示したものである。",
     "isTrue": true,
     "explanation": "十七条の憲法は「和を以て貴しとなす」などの役人の心得を説いたもので、現在の憲法とは性格が違います。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 428,
     "text": "古代エジプトでは、ネコがミイラにされることもあった。",
     "isTrue": true,
     "explanation": "ネコはバステト女神と結びつけられて大切にされ、大量のネコのミイラが見つかっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 429,
     "text": "日本で最初の女性の天皇は、推古天皇である。",
     "isTrue": true,
     "explanation": "推古天皇は6世紀末に即位し、聖徳太子（厩戸王）とともに政治を行ったとされます。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 430,
     "text": "江戸時代の参勤交代では、大名は江戸と自分の領地を一定の期間ごとに行き来しなければならなかった。",
     "isTrue": true,
     "explanation": "大名は多くの場合1年ごとに江戸と領地を行き来し、妻や子は江戸に住まわせることになっていました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 431,
     "text": "アメリカの独立宣言が出されたのは、1776年である。",
     "isTrue": true,
     "explanation": "1776年7月4日に独立宣言が採択され、この日はアメリカの独立記念日になっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 432,
     "text": "第1回の近代オリンピックは、1896年にギリシャのアテネで開かれた。",
     "isTrue": true,
     "explanation": "古代オリンピックの発祥の地であるギリシャで、14か国ほどが参加して開かれました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 433,
     "text": "ライト兄弟が初めて動力飛行に成功したとき、飛んだ時間は1分にも満たなかった。",
     "isTrue": true,
     "explanation": "1903年の最初の飛行は約12秒、距離は約36mでした。その日のうちに約59秒の飛行にも成功しています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 434,
     "text": "今の金閣寺は、昭和時代に放火で焼けた後に再建されたものである。",
     "isTrue": true,
     "explanation": "金閣（舎利殿）は1950年に放火で焼失し、1955年に再建されました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 435,
     "text": "関ヶ原の戦いは、1日で決着がついた。",
     "isTrue": true,
     "explanation": "1600年9月15日、関ヶ原の戦いは朝に始まり、その日のうちに徳川家康の東軍が勝ちました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 436,
     "text": "縄文時代の人々は、すでに土器を使っていた。",
     "isTrue": true,
     "explanation": "縄目の模様をつけた「縄文土器」から縄文時代と呼ばれます。世界でも特に古い時代の土器の一つです。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 437,
     "text": "首里城は、琉球王国の国王が住み、政治を行った城である。",
     "isTrue": true,
     "explanation": "首里城は約450年続いた琉球王国の中心でした。2019年の火災で正殿などが焼け、再建が進められています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 438,
     "text": "黒船で浦賀に来航したペリーは、アメリカ海軍の軍人である。",
     "isTrue": true,
     "explanation": "1853年、ペリーは軍艦4隻を率いて浦賀に来航し、日本に開国を求めました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 439,
     "text": "鎌倉幕府を開いた源頼朝は、征夷大将軍に任命されたことはない。",
     "isTrue": false,
     "explanation": "源頼朝は1192年に征夷大将軍に任命されています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 440,
     "text": "日本に初めて鉄砲が伝わったのは、江戸時代である。",
     "isTrue": false,
     "explanation": "鉄砲は1543年、戦国時代に種子島に伝わったとされます。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 441,
     "text": "大化の改新は、聖徳太子が中心となって行った改革である。",
     "isTrue": false,
     "explanation": "大化の改新（645年〜）の中心は中大兄皇子と中臣鎌足です。聖徳太子は622年に亡くなっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 442,
     "text": "平安京がつくられたのは、今の奈良市である。",
     "isTrue": false,
     "explanation": "平安京は今の京都市につくられました。奈良市につくられたのは平城京です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 443,
     "text": "アメリカ大陸に初めてたどり着いたヨーロッパ人はコロンブスである、ということが確かめられている。",
     "isTrue": false,
     "explanation": "コロンブスより約500年前の西暦1000年ごろ、北欧のヴァイキングが北アメリカに来ていたことが遺跡から確かめられています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 444,
     "text": "日本で最初の近代的な憲法は、日本国憲法である。",
     "isTrue": false,
     "explanation": "最初の近代的な憲法は、1889年に発布された大日本帝国憲法です。日本国憲法は1946年に公布されました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 445,
     "text": "織田信長は天下統一を果たし、江戸幕府を開いた。",
     "isTrue": false,
     "explanation": "信長は天下統一の途中で本能寺の変で亡くなりました。江戸幕府を開いたのは徳川家康です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 446,
     "text": "古代ローマのコロッセオは、今も建てられた当時のままの姿で残っている。",
     "isTrue": false,
     "explanation": "コロッセオは地震や石材の持ち出しなどで、外壁の多くの部分が失われています。今残っているのは一部です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 447,
     "text": "日本で女性が初めて選挙で投票したのは、明治時代である。",
     "isTrue": false,
     "explanation": "日本で女性が初めて投票したのは、第二次世界大戦後の1946年の衆議院議員選挙です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 448,
     "text": "エジプトで最も大きいピラミッドは、ツタンカーメン王の墓である。",
     "isTrue": false,
     "explanation": "最も大きいのはギザのクフ王のピラミッドです。ツタンカーメン王の墓はピラミッドではなく、「王家の谷」の岩をくりぬいた墓です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 449,
     "text": "10円玉にえがかれている平等院鳳凰堂は、奈良県にある。",
     "isTrue": false,
     "explanation": "平等院鳳凰堂は京都府宇治市にあります。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 450,
     "text": "明治時代になるまで、日本では苗字を持つことは誰にも許されていなかった。",
     "isTrue": false,
     "explanation": "江戸時代も武士や公家などは苗字を名乗っていました。庶民が公に苗字を名乗れるようになったのが明治時代です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 451,
     "text": "かいわれ大根は、大根の芽である。",
     "isTrue": true,
     "explanation": "大根の種を発芽させ、双葉が開いたころに収穫したものです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 452,
     "text": "もやしは、豆などの種を暗い所で発芽させたものである。",
     "isTrue": true,
     "explanation": "緑豆や大豆などの種を、光を当てずに発芽させて育てます。光に当てないため白く細長くなります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 453,
     "text": "ジャガイモの芽や緑色になった皮には、食中毒の原因になる成分が含まれている。",
     "isTrue": true,
     "explanation": "ソラニンやチャコニンという天然の毒が含まれるため、芽や緑色の部分は厚めに取り除きます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 454,
     "text": "唐辛子は、もともと南北アメリカ大陸の植物である。",
     "isTrue": true,
     "explanation": "唐辛子は中南米が原産で、コロンブスの航海の後に世界に広まりました。キムチに使われるようになったのも、それ以降です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 455,
     "text": "納豆は、納豆菌という細菌の力で大豆を発酵させて作る。",
     "isTrue": true,
     "explanation": "煮た大豆に納豆菌をつけて発酵させると、あの独特のねばりとにおいが生まれます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 456,
     "text": "マグロのトロは、主におなか側の脂ののった身である。",
     "isTrue": true,
     "explanation": "マグロのおなか側の身は脂が多く、トロと呼ばれます。特に脂の多いものが大トロです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 457,
     "text": "そばの原料のソバは、米や麦と同じイネ科の植物ではない。",
     "isTrue": true,
     "explanation": "ソバはタデ科の植物です。米や小麦はイネ科です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 458,
     "text": "寒天の原料は、テングサなどの海藻である。",
     "isTrue": true,
     "explanation": "テングサなどの海藻を煮てとかし、固めて凍らせて乾かしたものが寒天です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 459,
     "text": "生のパイナップルをゼラチンのゼリーに入れると、固まりにくくなる。",
     "isTrue": true,
     "explanation": "生のパイナップルにはたんぱく質を分解する酵素が含まれ、ゼラチンを分解してしまいます。缶詰は加熱済みなので固まります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 3
   },
   {
     "id": 460,
     "text": "かつお節の中には、カビをつけて作るものがある。",
     "isTrue": true,
     "explanation": "本枯節（ほんかれぶし）は、カビをつけては干すことをくり返し、水分を抜いてうま味を引き出しています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 461,
     "text": "牛乳を温めたときにできる膜は、主にたんぱく質と脂肪が固まったものである。",
     "isTrue": true,
     "explanation": "表面の水分が蒸発して、たんぱく質と脂肪が集まって固まった膜です。「ラムスデン現象」と呼ばれます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 462,
     "text": "ジャガイモとトマトとナスは、同じナス科の植物である。",
     "isTrue": true,
     "explanation": "どれもナス科の植物です。ジャガイモの花はナスの花によく似ています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 463,
     "text": "日本で一般的なメロンパンには、メロンの果汁が使われていないことが多い。",
     "isTrue": true,
     "explanation": "メロンパンの名前は、表面のクッキー生地の網目がマスクメロンに似ていることからきています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 464,
     "text": "キュウリには、栄養がまったく含まれていない。",
     "isTrue": false,
     "explanation": "キュウリは約95%が水分ですが、カリウムやビタミンKなども含まれています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 465,
     "text": "カレー粉は、「カレー」という名前の一種類のスパイスである。",
     "isTrue": false,
     "explanation": "カレー粉は、ターメリック・クミン・コリアンダーなど、何十種類ものスパイスを混ぜたものです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 466,
     "text": "緑茶と紅茶とウーロン茶は、まったく別の植物の葉から作られる。",
     "isTrue": false,
     "explanation": "どれも同じチャノキの葉から作られます。発酵の度合いの違いで、緑茶・ウーロン茶・紅茶に分かれます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 467,
     "text": "はちみつは体に良いので、1歳未満の赤ちゃんに食べさせても問題ない。",
     "isTrue": false,
     "explanation": "はちみつには乳児ボツリヌス症の原因菌が含まれていることがあるため、1歳未満の赤ちゃんには与えてはいけません。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 468,
     "text": "たらこはタラの卵だが、明太子はまったく別の魚の卵である。",
     "isTrue": false,
     "explanation": "たらこも明太子も、主にスケトウダラの卵です。唐辛子などで味付けしたものが明太子です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 469,
     "text": "ワサビのツンとする辛さは、唐辛子と同じカプサイシンという成分によるものである。",
     "isTrue": false,
     "explanation": "ワサビの辛さはアリルイソチオシアネートという成分によるものです。鼻にツンとくるのは、この成分が揮発しやすいからです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 470,
     "text": "豆腐は、豆乳に酢を加えて固めて作る。",
     "isTrue": false,
     "explanation": "豆腐は、豆乳に「にがり」（塩化マグネシウムなど）や硫酸カルシウムなどの凝固剤を加えて固めます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 471,
     "text": "白米と玄米は、別の種類の稲からとれる米である。",
     "isTrue": false,
     "explanation": "玄米は、もみ殻を取っただけの米です。玄米から外側のぬかと胚芽を削ったものが白米です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 472,
     "text": "コーラは、日本で生まれた飲み物である。",
     "isTrue": false,
     "explanation": "コーラは19世紀の終わりにアメリカで生まれた飲み物です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 473,
     "text": "牛肉の「サーロイン」は、牛の首の部分の肉である。",
     "isTrue": false,
     "explanation": "サーロインは背中の腰に近い部分の肉です。首の部分の肉は「ネック」と呼ばれます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 474,
     "text": "ゆで卵の黄身のまわりが緑っぽくなるのは、卵が腐っているからである。",
     "isTrue": false,
     "explanation": "長くゆでると、白身から出る硫黄と黄身の鉄が反応して緑っぽくなります。食べても問題ありません。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 475,
     "text": "トマトは、冷蔵庫で冷やすと甘みが増す。",
     "isTrue": false,
     "explanation": "トマトは低温に弱く、冷やしすぎると香りや甘みを感じにくくなります。冷やしても甘さそのものは増えません。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 476,
     "text": "大相撲の土俵の円の直径は、4メートル55センチである。",
     "isTrue": true,
     "explanation": "土俵の円は直径15尺（約4.55m）と決められています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 3
   },
   {
     "id": 477,
     "text": "将棋の「歩」は、相手の陣地に入ると「と金」になることができる。",
     "isTrue": true,
     "explanation": "歩が相手の陣地（奥の3段）に入ると「成る」ことができ、金将と同じ動きができる「と金」になります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 478,
     "text": "バレーボールは、バスケットボールより体への負担が少ない運動として考え出された。",
     "isTrue": true,
     "explanation": "1895年、アメリカのウィリアム・G・モーガンが、年配の人でも楽しめる運動として考案しました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 3
   },
   {
     "id": 479,
     "text": "陸上競技のトラックでは、選手は左回り（反時計回り）に走る。",
     "isTrue": true,
     "explanation": "国際的なルールで、トラックは左回りに走ることになっています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 480,
     "text": "ラグビーは、イギリスのラグビー校が発祥の地と言われている。",
     "isTrue": true,
     "explanation": "ラグビー校での試合中に、生徒がボールを持って走り出したのが始まりという言い伝えがあります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 481,
     "text": "日本の音名「ハニホヘトイロ」の「ハ」は、ドレミの「ド」にあたる。",
     "isTrue": true,
     "explanation": "ハ・ニ・ホ・ヘ・ト・イ・ロが、ド・レ・ミ・ファ・ソ・ラ・シにあたります。「ハ長調」はドから始まる長調です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 482,
     "text": "囲碁の碁盤は、縦と横に19本ずつの線が引かれている。",
     "isTrue": true,
     "explanation": "正式な碁盤は19路盤で、361か所の交点に石を置きます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 483,
     "text": "俳句は、五・七・五の17音でつくる。",
     "isTrue": true,
     "explanation": "俳句は五・七・五の17音でつくり、季節を表す「季語」を入れるのが基本です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 484,
     "text": "ボウリングでストライクを12回続けると、300点（パーフェクト）になる。",
     "isTrue": true,
     "explanation": "1ゲームの最高点は300点で、10フレームでストライクを12回続けると達成できます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 485,
     "text": "大相撲の東京・両国国技館での本場所は、1月・5月・9月に開かれる。",
     "isTrue": true,
     "explanation": "本場所は年6回で、両国国技館では1月・5月・9月、ほかに大阪・名古屋・福岡で開かれます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 486,
     "text": "歌舞伎は、出雲の阿国が始めたとされる「かぶき踊り」が始まりと言われる。",
     "isTrue": true,
     "explanation": "江戸時代の初めごろ、出雲の阿国が京都で演じた「かぶき踊り」が歌舞伎の始まりとされています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 487,
     "text": "サッカーのワールドカップに日本代表が初めて出場したのは、1998年のフランス大会である。",
     "isTrue": true,
     "explanation": "日本は1998年のフランス大会で初出場し、それ以降は毎回出場しています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 488,
     "text": "「チャンバラ」という言葉は、刀がぶつかる音を表した言葉が由来とされる。",
     "isTrue": true,
     "explanation": "刀を打ち合う音を表す「ちゃんちゃんばらばら」が縮まった言葉と言われています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 489,
     "text": "柔道の帯は、白と黒以外の色になることはない。",
     "isTrue": false,
     "explanation": "初心者や子どもには色帯を使うことがあり、六段〜八段の高段者は紅白、九段・十段は紅の帯を締めることができます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 490,
     "text": "食事の前の「いただきます」には、英語にもまったく同じ意味の決まった一言がある。",
     "isTrue": false,
     "explanation": "英語には「いただきます」にぴったり当たる決まった言葉はありません。食事の前にお祈りをする家庭などはあります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 491,
     "text": "オリンピックでは、4位の選手にも公式のメダルが授与される。",
     "isTrue": false,
     "explanation": "オリンピックのメダルは金・銀・銅の3位までです。8位までには賞状（入賞の証）が贈られます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 492,
     "text": "卓球のサーブは、自分のコートにバウンドさせずに、直接相手のコートに入れる。",
     "isTrue": false,
     "explanation": "卓球のサーブは、まず自分のコートに1回バウンドさせてから、相手のコートに入れなければなりません。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 493,
     "text": "野球で守備につく選手は、1チーム11人である。",
     "isTrue": false,
     "explanation": "野球の守備は9人です。11人なのはサッカーです。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 494,
     "text": "ひな祭りは、男の子の成長を祝う行事である。",
     "isTrue": false,
     "explanation": "3月3日のひな祭りは女の子の成長を願う行事です。男の子の成長を願うのは5月5日の端午の節句です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 495,
     "text": "剣道の試合では、竹刀が相手の体のどこに当たっても一本になる。",
     "isTrue": false,
     "explanation": "一本になるのは面・小手・胴・突きの決められた部位を、正しい姿勢と気合いで打ったときだけです。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 496,
     "text": "七五三は、男の子も女の子も3歳・5歳・7歳のすべてでお祝いすると決まっている。",
     "isTrue": false,
     "explanation": "一般的には、男の子は3歳と5歳、女の子は3歳と7歳でお祝いします（地域や家庭によって違いがあります）。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 497,
     "text": "チェスの駒で、最も広い範囲を動けるのはキングである。",
     "isTrue": false,
     "explanation": "最も広く動けるのはクイーンです。キングは1マスずつしか動けませんが、取られたら負けになる大事な駒です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 498,
     "text": "バスケットボールのゴールの高さは、ちょうど2メートルである。",
     "isTrue": false,
     "explanation": "ゴールのリングの高さは床から3.05m（10フィート）です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 499,
     "text": "サンドイッチは、サンドイッチ島という島で生まれた料理である。",
     "isTrue": false,
     "explanation": "イギリスのサンドイッチ伯爵の名前に由来するという説が有名です。ハワイ諸島がかつて「サンドイッチ諸島」と呼ばれたのも、この伯爵にちなんでいます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 500,
     "text": "将棋とチェスの盤は、マス目の数が同じである。",
     "isTrue": false,
     "explanation": "将棋の盤は9×9の81マス、チェスの盤は8×8の64マスです。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 501,
     "text": "ゾウは鼻で水を飲むのではなく、鼻に吸い込んだ水を口に入れて飲んでいる。",
     "isTrue": true,
     "explanation": "ゾウの鼻は吸い込んだ水をためておくホースのようなもので、水は口に運んでから飲みます。一度に数リットルを吸い込めます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 502,
     "text": "カモノハシは、哺乳類なのに卵を産む。",
     "isTrue": true,
     "explanation": "カモノハシは卵を産む珍しい哺乳類（単孔類）です。卵からかえった子どもは母乳で育ちます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 503,
     "text": "キリンの舌は、黒っぽい紫色をしている。",
     "isTrue": true,
     "explanation": "キリンの舌は長さが約45cmもあり、黒っぽい紫色をしています。強い日差しから舌を守るためと考えられています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 504,
     "text": "ヒトデは、腕がちぎれても再生させることができる。",
     "isTrue": true,
     "explanation": "ヒトデは再生力が強く、失った腕を生やすことができます。種類によっては、ちぎれた腕から体全体が再生することもあります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 505,
     "text": "グンカンドリは、飛びながら眠ることができる。",
     "isTrue": true,
     "explanation": "脳波を調べた研究で、グンカンドリは何日も海の上を飛び続ける間、脳の半分ずつを短く眠らせていることがわかりました。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 506,
     "text": "コウテイペンギンは、エサをとるために水深500m以上まで潜ることがある。",
     "isTrue": true,
     "explanation": "コウテイペンギンは鳥の中でも特に深く潜り、500mを超える深さまで潜った記録があります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 507,
     "text": "ネコのひげは、狭い所を通れるかどうかを確かめるセンサーの役目をしている。",
     "isTrue": true,
     "explanation": "ネコのひげの根もとには神経がたくさん集まっていて、空気の流れや物との距離を感じ取れます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 508,
     "text": "ヤドカリは成長すると、体に合った大きな貝殻に引っ越す。",
     "isTrue": true,
     "explanation": "ヤドカリは巻貝の空の殻を借りて暮らしていて、体が大きくなると新しい殻を探して引っ越します。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 509,
     "text": "クモの糸は、同じ太さの鋼鉄に負けないほど強いと言われる。",
     "isTrue": true,
     "explanation": "クモの糸は細くても非常に丈夫で、重さあたりの強さは鋼鉄を上回ると言われています。人工的に作る研究も進んでいます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 510,
     "text": "チーターは、ライオンのように「ガオー」とほえることができない。",
     "isTrue": true,
     "explanation": "チーターはライオンやトラのようにほえる体のつくりになっておらず、ネコのようにのどを鳴らしたり、鳥のような声で鳴いたりします。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 511,
     "text": "ウナギの血液には毒があり、加熱すると毒は消える。",
     "isTrue": true,
     "explanation": "ウナギの血液にはイクチオトキシンという毒があります。熱に弱いため、かば焼きなど加熱して食べれば問題ありません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 512,
     "text": "イルカは一頭ごとに、自分の「名前」のような決まった鳴き声を持っている。",
     "isTrue": true,
     "explanation": "イルカは「シグネチャーホイッスル」と呼ばれる自分だけの鳴き声を持ち、仲間どうしで呼び合っていると考えられています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 513,
     "text": "カメは、甲羅を脱いで外に出ることができる。",
     "isTrue": false,
     "explanation": "カメの甲羅は背骨や肋骨とくっついた体の一部なので、脱ぐことはできません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 514,
     "text": "カブトムシの角は、オスにもメスにも同じように生えている。",
     "isTrue": false,
     "explanation": "立派な角があるのはオスだけです。メスには角がなく、土にもぐって卵を産むのに向いた体をしています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 515,
     "text": "ホッキョクグマの毛は、白い色素によって白くなっている。",
     "isTrue": false,
     "explanation": "ホッキョクグマの毛は透明で中が空洞になっていて、光が散らばるため白く見えます。毛の下の皮膚は黒い色をしています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 516,
     "text": "カエルは、皮膚ではまったく呼吸をしない。",
     "isTrue": false,
     "explanation": "カエルは肺だけでなく、湿った皮膚からも酸素を取り入れています。冬眠中は皮膚呼吸が中心になります。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 517,
     "text": "カンガルーの赤ちゃんは、親と同じ形で生まれ、すぐに跳ね回れる。",
     "isTrue": false,
     "explanation": "生まれたばかりのカンガルーは体長2cmほどで、自分で母親のおなかの袋まではい上がり、袋の中で数か月かけて育ちます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 1
   },
   {
     "id": 518,
     "text": "アリクイの口の中には、小さな歯がたくさん並んでいる。",
     "isTrue": false,
     "explanation": "アリクイには歯がありません。長くねばねばした舌でアリやシロアリをなめ取り、胃ですりつぶして消化します。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 519,
     "text": "モグラは、日光に当たるとすぐに死んでしまう。",
     "isTrue": false,
     "explanation": "これは俗説です。モグラは地中の暮らしに合った体をしていますが、日光に当たっただけで死ぬことはありません。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 520,
     "text": "ヘビには耳の穴がないので、音をまったく感じられない。",
     "isTrue": false,
     "explanation": "ヘビには外から見える耳はありませんが、体の中に耳の器官があり、あごの骨を通して地面の振動や低い音を感じ取っています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 3
   },
   {
     "id": 521,
     "text": "コアラが主食にしているユーカリの葉には、毒がまったくない。",
     "isTrue": false,
     "explanation": "ユーカリの葉には毒になる成分が含まれています。コアラは腸内の細菌などの力で、それを分解して食べています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 522,
     "text": "ハムスターは、もともと日本にすんでいた動物である。",
     "isTrue": false,
     "explanation": "ペットとしておなじみのゴールデンハムスターは、シリアなど中東の乾いた地域が原産です。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 523,
     "text": "ジャイアントパンダは、竹以外のものは一切食べない。",
     "isTrue": false,
     "explanation": "パンダの食べ物のほとんどは竹ですが、野生では小動物や果物などを食べることもあります。もともとはクマの仲間の肉食動物です。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 524,
     "text": "クラゲには、心臓と脳がある。",
     "isTrue": false,
     "explanation": "クラゲには心臓も脳もありません。体中に張りめぐらされた神経の網で刺激を感じて動いています。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 525,
     "text": "ゴキブリは、頭を切り落とされるとすぐに死んでしまう。",
     "isTrue": false,
     "explanation": "ゴキブリは体の節ごとに神経の集まりがあり、体の表面の穴で呼吸するため、頭がなくてもしばらく生きていられると言われます。",
-    "genre": "animals"
+    "genre": "animals",
+    "difficulty": 2
   },
   {
     "id": 526,
     "text": "太陽の表面には、まわりより温度が低いため黒く見える「黒点」がある。",
     "isTrue": true,
     "explanation": "黒点の温度は約4000℃で、まわり（約6000℃）より低いため黒っぽく見えます。黒点の数は約11年の周期で増えたり減ったりします。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 527,
     "text": "雲ができたり雨が降ったりするのは、主に地上から十数kmまでの範囲である。",
     "isTrue": true,
     "explanation": "天気の変化が起こるのは「対流圏」と呼ばれる、地上から約10〜16kmまでの空気の層です。旅客機はその上の方を飛んでいます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 528,
     "text": "恐竜が絶滅した大きな原因の一つは、巨大な小惑星の衝突だと考えられている。",
     "isTrue": true,
     "explanation": "約6600万年前、直径10kmほどの小惑星が今のメキシコのユカタン半島付近に衝突し、地球の環境が大きく変わったと考えられています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 529,
     "text": "月の表面のクレーターの多くは、隕石がぶつかってできたものである。",
     "isTrue": true,
     "explanation": "月には空気も雨もないため、隕石がぶつかった跡が消えずに残っています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 530,
     "text": "太陽系の8つの惑星は、すべて同じ向きに太陽のまわりを回っている。",
     "isTrue": true,
     "explanation": "惑星はすべて、北極側から見て反時計回りに公転しています。太陽系がひとつの回転するガスの円盤からできたためと考えられています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 531,
     "text": "雪は、地上の気温が0℃より少し高くても降ることがある。",
     "isTrue": true,
     "explanation": "空気が乾いていると、雪が溶けながら熱を奪うので溶けにくくなり、気温が数℃あっても雪のまま降ってくることがあります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 532,
     "text": "地球の自転の速さは、赤道付近では時速約1700kmにもなる。",
     "isTrue": true,
     "explanation": "地球の一周約4万kmを24時間で回るため、赤道付近の地面は時速約1700kmで動いています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 533,
     "text": "オーロラは、太陽から飛んでくる電気を帯びた粒子が大気とぶつかって光る現象である。",
     "isTrue": true,
     "explanation": "太陽風の粒子が地球の磁力に導かれて北極や南極の近くの上空に入り込み、大気の酸素や窒素とぶつかって光ります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 534,
     "text": "月でも、地震（月震）が起きている。",
     "isTrue": true,
     "explanation": "アポロ計画で月に置かれた地震計で、月でも小さな揺れが起きていることがわかりました。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 535,
     "text": "ハレー彗星は、約76年ごとに地球に近づく。",
     "isTrue": true,
     "explanation": "ハレー彗星は約76年の周期で太陽のまわりを回っています。前回は1986年に近づき、次は2061年ごろと予想されています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 536,
     "text": "宇宙飛行士は、宇宙にいる間に身長が少し伸びる。",
     "isTrue": true,
     "explanation": "重力がないと背骨の間の軟骨が押しつぶされないため、身長が数cm伸びます。地球に戻ると元に戻ります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 537,
     "text": "霧と雲は、どちらも小さな水の粒の集まりで、地面に接しているかどうかの違いである。",
     "isTrue": true,
     "explanation": "空に浮かんでいるものが雲、地面に接しているものが霧です。山の上から見ると雲でも、山にいる人にとっては霧になります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 538,
     "text": "太陽は、宇宙の中で動かずにじっと止まっている。",
     "isTrue": false,
     "explanation": "太陽は太陽系の惑星を連れて、天の川銀河の中心のまわりを秒速約220kmで回っています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 539,
     "text": "天の川は、地球の大気の中にある雲の一種である。",
     "isTrue": false,
     "explanation": "天の川は雲ではなく、私たちのいる銀河（天の川銀河）の無数の星が、帯のように集まって見えているものです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 540,
     "text": "日本から見える星座は、一年中同じである。",
     "isTrue": false,
     "explanation": "地球が太陽のまわりを回っているため、季節によって夜に見える星座が変わります。夏はさそり座、冬はオリオン座が代表的です。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 541,
     "text": "太陽系の惑星で、衛星（月）を持っているのは地球だけである。",
     "isTrue": false,
     "explanation": "火星・木星・土星・天王星・海王星にも衛星があります。木星や土星には何十もの衛星が見つかっています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 542,
     "text": "土星の輪は、一枚の固い板のようなものでできている。",
     "isTrue": false,
     "explanation": "土星の輪は、小さな氷のつぶや岩のかけらが無数に集まってできています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 543,
     "text": "火星の表面には、液体の水の海が広がっている。",
     "isTrue": false,
     "explanation": "今の火星の表面には液体の水の海はありません。昔は水が流れていた跡があり、地下や極地には氷があると考えられています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 544,
     "text": "雷が鳴っているときは、高い木の下に避難するのが安全である。",
     "isTrue": false,
     "explanation": "雷は高い木に落ちやすく、木から人に飛び移ることもあり危険です。建物や車の中に避難しましょう。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 545,
     "text": "台風の目の中では、いつも強い雨と風が吹き荒れている。",
     "isTrue": false,
     "explanation": "台風の目の中は風が弱く、晴れ間が見えることもあります。目が通り過ぎると、また強い風雨になります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 546,
     "text": "月の表面には大気があり、風が吹いている。",
     "isTrue": false,
     "explanation": "月にはほとんど大気がないため、風は吹きません。そのため、宇宙飛行士の足跡も消えずに残っていると考えられています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 547,
     "text": "冥王星より遠くには、太陽系の天体は一つもない。",
     "isTrue": false,
     "explanation": "冥王星の外側にも、エリスなどの準惑星や、たくさんの小さな天体が回っています。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 548,
     "text": "地震の「震度」と「マグニチュード」は、同じものを表す言葉である。",
     "isTrue": false,
     "explanation": "マグニチュードは地震そのものの大きさ（エネルギー）、震度はそれぞれの場所での揺れの強さです。同じ地震でも場所によって震度は変わります。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 1
   },
   {
     "id": 549,
     "text": "水星は太陽に一番近いので、昼も夜もとても熱い。",
     "isTrue": false,
     "explanation": "水星には熱をためる大気がほとんどないため、昼は約430℃になる一方、夜はマイナス約180℃まで冷えます。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 3
   },
   {
     "id": 550,
     "text": "ブラックホールは、遠く離れた惑星まで何でも吸い込んでしまう。",
     "isTrue": false,
     "explanation": "ブラックホールの重力も、遠く離れればふつうの星と同じように弱くなります。吸い込まれるのは、とても近づいたものだけです。",
-    "genre": "space"
+    "genre": "space",
+    "difficulty": 2
   },
   {
     "id": 551,
     "text": "水に塩を溶かすと、真水よりも沸騰する温度が少し高くなる。",
     "isTrue": true,
     "explanation": "物が溶けた水は沸騰する温度が上がります（沸点上昇）。ただし料理で入れる程度の塩では、ほんのわずかしか変わりません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 552,
     "text": "青いリトマス紙は、酸性の液体につけると赤くなる。",
     "isTrue": true,
     "explanation": "リトマス紙は、酸性で青→赤、アルカリ性で赤→青に色が変わります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 553,
     "text": "光は、空気中から水中に入るときに曲がって進む。",
     "isTrue": true,
     "explanation": "光は物質によって進む速さが違うため、境目で曲がります（屈折）。コップの水に入れたストローが折れて見えるのはこのためです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 554,
     "text": "ストローで飲み物を吸えるのは、まわりの空気が飲み物の表面を押しているからである。",
     "isTrue": true,
     "explanation": "ストローの中の空気を吸うと中の圧力が下がり、外の空気の圧力（大気圧）が飲み物をストローの中へ押し上げます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 555,
     "text": "ろうそくが燃えているとき、燃えているのは気体になったろうである。",
     "isTrue": true,
     "explanation": "芯の近くで溶けたろうが芯を上り、熱で気体になって燃えています。固体や液体のままのろうが燃えているわけではありません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 556,
     "text": "アルミニウムは、鉄よりも軽い（密度が小さい）。",
     "isTrue": true,
     "explanation": "アルミニウムの密度は約2.7g/cm³で、鉄（約7.9g/cm³）の約3分の1です。そのため飛行機や缶などに使われます。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 557,
     "text": "ダイヤモンドは、電気をほとんど通さない。",
     "isTrue": true,
     "explanation": "同じ炭素でできていても、黒鉛（鉛筆の芯）は電気を通しますが、ダイヤモンドはほとんど通しません。原子のつながり方が違うためです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 558,
     "text": "糸電話で声が伝わるのは、ぴんと張った糸が音の振動を伝えているからである。",
     "isTrue": true,
     "explanation": "声で紙コップの底が振動し、その振動が糸を伝わって相手の紙コップを振動させます。糸がたるむと振動が伝わらず、聞こえなくなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 559,
     "text": "植物は、光合成をしない夜だけでなく、昼も呼吸をしている。",
     "isTrue": true,
     "explanation": "植物は一日中呼吸をして二酸化炭素を出しています。昼は光合成で取り入れる二酸化炭素の方が多いため、全体では酸素を出しています。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 560,
     "text": "地球上にある水のうち、97%以上は海水である。",
     "isTrue": true,
     "explanation": "地球の水の約97.5%は海水です。淡水は約2.5%で、その多くは南極などの氷や地下水です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 561,
     "text": "静電気は、空気が乾燥している冬に起きやすい。",
     "isTrue": true,
     "explanation": "湿気が多いと、たまった電気が空気中の水分を通って少しずつ逃げます。乾燥していると逃げにくく、体にたまりやすくなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 562,
     "text": "太陽電池は、光のエネルギーを直接電気に変えている。",
     "isTrue": true,
     "explanation": "太陽電池は、光が当たると電気が生まれる半導体の性質を利用しています。お湯をわかしたりタービンを回したりはしていません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 563,
     "text": "重い物ほど、必ず水に沈む。",
     "isTrue": false,
     "explanation": "浮くか沈むかは重さではなく密度で決まります。何万トンもある鉄の船が浮くのは、中に空間が多く、全体の密度が水より小さいからです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 564,
     "text": "磁石のN極どうしは、引きつけ合う。",
     "isTrue": false,
     "explanation": "同じ極どうし（NとN、SとS）は反発し、違う極どうし（NとS）が引きつけ合います。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 565,
     "text": "鉄が磁石にくっつくのは、鉄の中を電気が流れているからである。",
     "isTrue": false,
     "explanation": "鉄は、中にある小さな磁石のようなもの（磁区）の向きが、磁石に近づくとそろうため、引きつけられます。電気が流れているわけではありません。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 566,
     "text": "空気は、温めると重くなって下に下がる。",
     "isTrue": false,
     "explanation": "温められた空気は膨らんで軽くなり、上に上がります。熱気球が浮かぶのはこのためです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 567,
     "text": "冷たい水の方が、温かい水よりも砂糖をたくさん溶かせる。",
     "isTrue": false,
     "explanation": "砂糖は温度が高いほど多く溶けます。冷たい飲み物に砂糖が溶けにくいのはこのためです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 568,
     "text": "虫めがね（凸レンズ）は、物を小さく見せる道具である。",
     "isTrue": false,
     "explanation": "凸レンズを通すと、近くの物は大きく見えます。物を小さく見せるのは凹レンズです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 569,
     "text": "黒い服は、白い服よりも日光の熱を吸収しにくい。",
     "isTrue": false,
     "explanation": "黒い色は光をよく吸収して熱に変えるため、白い服より暑くなりやすいです。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 570,
     "text": "豆電球を2つ直列につなぐと、1つのときよりも明るくなる。",
     "isTrue": false,
     "explanation": "電池1つに豆電球2つを直列につなぐと、1つあたりに流れる電流が小さくなり、暗くなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 571,
     "text": "ドライアイスを、ふたをしっかり閉めたビンに入れても何も起こらない。",
     "isTrue": false,
     "explanation": "ドライアイスは気体になると体積が何百倍にもなるため、密閉した容器に入れると破裂するおそれがあり、とても危険です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 572,
     "text": "ガラスは、熱をよく伝える物質である。",
     "isTrue": false,
     "explanation": "ガラスは熱を伝えにくい物質です。窓を二重ガラスにすると、部屋の熱がさらに逃げにくくなります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 573,
     "text": "振り子が1往復する時間は、おもりが重いほど短くなる。",
     "isTrue": false,
     "explanation": "振り子が1往復する時間は、おもりの重さではなく、ひもの長さで決まります。長いほどゆっくりになります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 574,
     "text": "木は、どんな種類でも必ず水に浮く。",
     "isTrue": false,
     "explanation": "ほとんどの木は水に浮きますが、黒檀（こくたん）やリグナムバイタのように、密度が大きく水に沈む木もあります。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 2
   },
   {
     "id": 575,
     "text": "食塩水を蒸発させても、あとに塩は残らない。",
     "isTrue": false,
     "explanation": "水だけが蒸発して、溶けていた塩はあとに残ります。海水から塩を作るのはこの方法です。",
-    "genre": "science"
+    "genre": "science",
+    "difficulty": 1
   },
   {
     "id": 576,
     "text": "人の血液は、約1分で全身をひと回りする。",
     "isTrue": true,
     "explanation": "心臓から送り出された血液は、安静にしているときでおよそ1分で全身を回って心臓に戻ってきます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 577,
     "text": "人の目には、光を感じない「盲点」がある。",
     "isTrue": true,
     "explanation": "目の奥で視神経が集まって出ていく所には光を感じる細胞がないため、見えない部分があります。ふだんは脳が補っているので気づきません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 578,
     "text": "生まれたばかりの赤ちゃんは、まだ色をはっきり見分けられない。",
     "isTrue": true,
     "explanation": "新生児の視力は0.01〜0.02ほどで、色の区別も十分ではありません。成長とともに見えるようになっていきます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 579,
     "text": "人の手のひらや足の裏には、毛が生えていない。",
     "isTrue": true,
     "explanation": "手のひらや足の裏、くちびるなどには毛が生えていません。手のひらや足の裏には、すべり止めになる指紋や足紋があります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 580,
     "text": "鼻毛には、ほこりなどが体の中に入るのを防ぐ役目がある。",
     "isTrue": true,
     "explanation": "鼻毛は空気といっしょに入ってくるほこりや細菌の一部をからめ取る、フィルターのような働きをしています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 581,
     "text": "声は、肺から出る空気で声帯を振動させて出している。",
     "isTrue": true,
     "explanation": "のどにある2枚のひだ（声帯）の間を息が通るときに振動して音になり、口や鼻の中で響かせて声になります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 582,
     "text": "人の舌は、ほとんどが筋肉でできている。",
     "isTrue": true,
     "explanation": "舌は筋肉のかたまりで、いろいろな向きの筋肉が組み合わさっているため、自由に形を変えられます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 583,
     "text": "しゃっくりは、横隔膜のけいれんで起こる。",
     "isTrue": true,
     "explanation": "胸とおなかの間にある横隔膜が急に縮み、声帯が閉じることで「ヒック」という音が出ます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 584,
     "text": "赤ちゃんの頭の骨にはすき間があり、成長とともに閉じていく。",
     "isTrue": true,
     "explanation": "生まれたときの頭の骨はいくつかに分かれていて、すき間（大泉門など）があります。生まれるときに頭が狭い産道を通りやすくなっています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 585,
     "text": "人は一晩の睡眠の間に、何度も寝返りを打っている。",
     "isTrue": true,
     "explanation": "寝返りには、体の同じ所に重さがかかり続けるのを防いだり、布団の中の温度や湿度を調節したりする働きがあります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 586,
     "text": "皮膚の表面（表皮）は、1〜2か月ほどで新しく生まれ変わる。",
     "isTrue": true,
     "explanation": "表皮の細胞は奥で生まれて表面に押し上げられ、最後はあかになってはがれ落ちます。この入れ替わりを「ターンオーバー」と呼びます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 587,
     "text": "まばたきには、目の表面を涙でうるおす役目がある。",
     "isTrue": true,
     "explanation": "まばたきのたびに涙が目の表面に広げられ、乾燥やほこりから目を守っています。画面を見つめているとまばたきが減り、目が乾きやすくなります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 588,
     "text": "人の視力は、生まれたときがいちばん良い。",
     "isTrue": false,
     "explanation": "生まれたばかりの赤ちゃんの視力はとても低く、6歳ごろまでにだんだん大人と同じくらいの視力になります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 589,
     "text": "鼻血が出たら、頭を後ろにそらせて上を向くのがよい。",
     "isTrue": false,
     "explanation": "上を向くと血がのどに流れ込んでしまいます。少し下を向いて、小鼻をつまんでしばらく押さえるのが正しい手当てです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 590,
     "text": "体温が37℃を超えたら、必ず病気である。",
     "isTrue": false,
     "explanation": "平熱は人によって違い、37℃前後の人もいます。運動や食事の後、夕方などにも体温は上がります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 591,
     "text": "人の体を作っている元素で、重さが一番多いのは炭素である。",
     "isTrue": false,
     "explanation": "体重の約6割を占める水に含まれる酸素が、重さでは一番多く、体の約65%を占めます。炭素は2番目です。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 592,
     "text": "寒いときに体がふるえるのは、冷えて筋肉がうまく動かなくなったからである。",
     "isTrue": false,
     "explanation": "ふるえは、筋肉を細かく動かして熱を作り、体温を上げようとする体の働きです。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 593,
     "text": "人は「右脳タイプ」と「左脳タイプ」のどちらかにはっきり分かれる。",
     "isTrue": false,
     "explanation": "左右の脳には得意な働きの違いがありますが、ふだんは両方がいっしょに働いています。どちらかだけを使う人がいる、という考えには根拠がありません。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 594,
     "text": "穴があいた虫歯は、そのままにしておいても自然に治って元どおりになる。",
     "isTrue": false,
     "explanation": "歯のエナメル質は、一度穴があくと自然には元に戻りません。ごく初期なら進行を止められることもありますが、穴は治療が必要です。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 595,
     "text": "人の汗は、全身どこでも同じ種類の汗腺から出ている。",
     "isTrue": false,
     "explanation": "汗腺には、全身にあって体温調節をするエクリン腺と、わきの下などにあってにおいのもとになりやすいアポクリン腺の2種類があります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 596,
     "text": "静脈には、血液の逆流を防ぐ弁がない。",
     "isTrue": false,
     "explanation": "特に手足の静脈には、血液が心臓に向かって一方向に流れるように、逆流を防ぐ弁がついています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 597,
     "text": "食べた物の栄養は、ほとんど胃で吸収されている。",
     "isTrue": false,
     "explanation": "胃は食べ物を消化してどろどろにするのが主な仕事で、栄養のほとんどは小腸で吸収されます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 598,
     "text": "心臓は、眠っている間は止まって休んでいる。",
     "isTrue": false,
     "explanation": "心臓は眠っている間も一生止まることなく動き続けています。眠っているときは、拍動がゆっくりになります。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 1
   },
   {
     "id": 599,
     "text": "爪は、骨の一部である。",
     "isTrue": false,
     "explanation": "爪は骨ではなく、皮膚の一部が変化したもので、髪の毛と同じケラチンというたんぱく質でできています。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 600,
     "text": "白髪を1本抜くと、そこから2本の白髪が生えてくる。",
     "isTrue": false,
     "explanation": "1つの毛穴から生える髪の本数は抜いても増えません。ただ、無理に抜くと毛穴を傷めるので、抜かない方がよいとされます。",
-    "genre": "body"
+    "genre": "body",
+    "difficulty": 2
   },
   {
     "id": 601,
     "text": "南アメリカのボリビアで政府が置かれているラパスは、標高3600mを超える高い所にある。",
     "isTrue": true,
     "explanation": "ラパスは標高約3600mにあり、政府が置かれる都市としては世界で最も高い所にあります（憲法上の首都はスクレです）。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 602,
     "text": "富士山は、静岡県と山梨県にまたがっている。",
     "isTrue": true,
     "explanation": "富士山は静岡県と山梨県の境にあります。山頂付近の県境は決まっておらず、8合目より上は富士山本宮浅間大社の境内とされています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 603,
     "text": "オランダは、国土の約4分の1が海面より低い。",
     "isTrue": true,
     "explanation": "オランダは堤防を築き、風車などで水をくみ出して干拓を進めてきました。国名も「低い土地」という意味です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 604,
     "text": "世界で最も面積の大きい湖は、カスピ海である。",
     "isTrue": true,
     "explanation": "カスピ海は「海」と呼ばれますが、陸地に囲まれた世界最大の湖で、面積は日本の国土とほぼ同じです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 605,
     "text": "アイスランドには、火山と氷河の両方がある。",
     "isTrue": true,
     "explanation": "アイスランドは「火と氷の国」と呼ばれ、活発な火山と大きな氷河があります。氷河の下で火山が噴火することもあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 606,
     "text": "ヒマラヤ山脈は、インドをのせたプレートがユーラシア大陸にぶつかって押し上げられてできた。",
     "isTrue": true,
     "explanation": "インド亜大陸をのせたプレートが北へ動いてユーラシア大陸に衝突し、その力で地面が押し上げられて、今も少しずつ高くなっています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 607,
     "text": "日本で最も面積の大きい市は、岐阜県の高山市である。",
     "isTrue": true,
     "explanation": "高山市の面積は約2178km²で、東京都とほぼ同じ広さがあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 608,
     "text": "オーストラリアには、人口よりもはるかに多くの羊がいる。",
     "isTrue": true,
     "explanation": "オーストラリアの羊の数は人口の2倍以上で、羊毛の生産量は世界有数です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 609,
     "text": "経度0度の線（本初子午線）は、イギリスのロンドンにあるグリニッジ天文台を通っている。",
     "isTrue": true,
     "explanation": "1884年の国際会議で、グリニッジ天文台を通る線が経度0度と決められました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 610,
     "text": "日付変更線は、主に太平洋の上を通っている。",
     "isTrue": true,
     "explanation": "日付変更線は経度180度の線を基準に、陸地や島の国をなるべく分けないよう曲げて、太平洋の上に引かれています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 611,
     "text": "南アメリカの国エクアドルの国名は、スペイン語で「赤道」という意味である。",
     "isTrue": true,
     "explanation": "国の北部を赤道が通っていることから名づけられました。首都キトの近くには赤道記念碑があります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 612,
     "text": "ナイル川は、南から北に向かって流れている。",
     "isTrue": true,
     "explanation": "ナイル川はアフリカ東部から北へ流れ、エジプトで地中海に注ぎます。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 613,
     "text": "オーストラリアの国旗には、星が一つも描かれていない。",
     "isTrue": false,
     "explanation": "オーストラリアの国旗には、南十字星を表す5つの星と、大きな七稜星が描かれています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 614,
     "text": "南極大陸では、一年中たくさんの雨や雪が降る。",
     "isTrue": false,
     "explanation": "南極の内陸は降水量がとても少なく、「寒い砂漠」と呼ばれます。降った雪が溶けずに長い年月をかけて積もり、厚い氷になりました。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 615,
     "text": "スペインとポルトガルは、国境を接していない。",
     "isTrue": false,
     "explanation": "ポルトガルはイベリア半島の西側にあり、陸の国境を接しているのはスペインだけです。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 616,
     "text": "エベレストは、ネパールとインドの国境にある。",
     "isTrue": false,
     "explanation": "エベレストは、ネパールと中国（チベット自治区）の国境にあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 617,
     "text": "ハワイは、アメリカ本土と陸続きになっている。",
     "isTrue": false,
     "explanation": "ハワイは太平洋のまん中にある島々で、アメリカ本土から約3800km離れています。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 618,
     "text": "南アメリカ大陸は、すべて南半球にある。",
     "isTrue": false,
     "explanation": "コロンビアやベネズエラなど、南アメリカの北部は赤道より北の北半球にあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 619,
     "text": "日本の都道府県庁所在地のうち、最も南にあるのは鹿児島市である。",
     "isTrue": false,
     "explanation": "最も南にあるのは沖縄県の那覇市です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 620,
     "text": "グリーンランドは、どの国にも属していない独立国である。",
     "isTrue": false,
     "explanation": "グリーンランドはデンマーク王国の一部で、広い自治権を持つ地域です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 621,
     "text": "死海は塩分が少ないため、魚がたくさんすんでいる。",
     "isTrue": false,
     "explanation": "死海の塩分は海水の約8倍もあり、魚はすめません。体が浮きやすいことで有名です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 622,
     "text": "中国の首都は、上海である。",
     "isTrue": false,
     "explanation": "中国の首都は北京です。上海は中国最大級の経済都市です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 623,
     "text": "イタリアのヴェネツィアは、湖に浮かぶ島々にできた街である。",
     "isTrue": false,
     "explanation": "ヴェネツィアは、アドリア海の潟（ラグーン）にある島々の上にできた街で、湖ではありません。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 624,
     "text": "北半球と南半球では、同じ時期に同じ季節がやってくる。",
     "isTrue": false,
     "explanation": "北半球と南半球では季節が逆になります。日本が夏のとき、オーストラリアは冬です。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 1
   },
   {
     "id": 625,
     "text": "東京の羽田空港と成田空港は、どちらも東京都にある。",
     "isTrue": false,
     "explanation": "羽田空港は東京都大田区にありますが、成田空港は千葉県成田市にあります。",
-    "genre": "geography"
+    "genre": "geography",
+    "difficulty": 2
   },
   {
     "id": 626,
     "text": "大阪府にある大仙陵古墳（仁徳天皇陵とされる）は、面積では世界最大級の墓である。",
     "isTrue": true,
     "explanation": "大仙陵古墳は全長約486mの前方後円墳で、クフ王のピラミッドや秦の始皇帝陵と並ぶ世界最大級の墓です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 627,
     "text": "東大寺の大仏は、奈良時代につくられた。",
     "isTrue": true,
     "explanation": "東大寺の大仏は、聖武天皇の命令で752年に開眼供養が行われました。その後の戦火で何度か焼け、修理されています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 628,
     "text": "日本で古い時代の貨幣には、富本銭や和同開珎がある。",
     "isTrue": true,
     "explanation": "和同開珎は708年につくられた貨幣です。それより古い富本銭も見つかっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 629,
     "text": "江戸時代の伊能忠敬は、日本全国を測量して、正確な日本地図をつくった。",
     "isTrue": true,
     "explanation": "伊能忠敬は50歳を過ぎてから測量を学び、17年かけて全国を歩いて測量しました。その地図は驚くほど正確でした。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 630,
     "text": "アメリカで南北戦争が起きていたころ、日本は江戸時代だった。",
     "isTrue": true,
     "explanation": "南北戦争は1861〜1865年で、日本では幕末にあたります。江戸幕府が終わったのは1867年です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 631,
     "text": "マルコ・ポーロは、日本を「黄金の国ジパング」としてヨーロッパに紹介した。",
     "isTrue": true,
     "explanation": "マルコ・ポーロ自身は日本に来ていませんが、中国で聞いた話を『東方見聞録』で伝えました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 632,
     "text": "古代ギリシャの学者は、地球の大きさをかなり正確に計算していた。",
     "isTrue": true,
     "explanation": "紀元前3世紀、エラトステネスは2つの町での太陽の影の角度の違いから、地球の一周の長さを計算し、実際に近い値を出しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 633,
     "text": "ドイツのベルリンの壁が崩れたのは、1989年である。",
     "isTrue": true,
     "explanation": "1989年11月に東西ベルリンを分けていた壁が開放され、翌1990年に東西ドイツは統一されました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 634,
     "text": "参勤交代が制度として定められたのは、徳川家康の孫の家光の時代である。",
     "isTrue": true,
     "explanation": "1635年、3代将軍徳川家光が武家諸法度を改め、参勤交代を大名の義務としました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 635,
     "text": "古代エジプトの文字ヒエログリフは、ロゼッタストーンの発見をきっかけに読めるようになった。",
     "isTrue": true,
     "explanation": "ロゼッタストーンには同じ内容が3種類の文字で刻まれていて、フランスのシャンポリオンがそれを手がかりに解読しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 636,
     "text": "明治時代のはじめに、日本は太陰暦から今と同じ太陽暦に切り替えた。",
     "isTrue": true,
     "explanation": "1872年（明治5年）12月3日を、太陽暦の1873年1月1日とすることになり、その年の12月はほとんどなくなりました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 637,
     "text": "戦国時代の武田信玄と上杉謙信は、川中島で何度も戦った。",
     "isTrue": true,
     "explanation": "川中島の戦いは1553〜1564年に5回行われたとされ、決着はつきませんでした。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 638,
     "text": "縄文時代の人々は、すでに全国で米づくりを盛んに行っていた。",
     "isTrue": false,
     "explanation": "日本で水田による米づくりが広まったのは、縄文時代の終わりから弥生時代にかけてです。縄文時代は狩りや漁、木の実の採集が中心でした。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 639,
     "text": "卑弥呼は、平安時代の女王である。",
     "isTrue": false,
     "explanation": "卑弥呼は3世紀ごろ、弥生時代の女王です。平安時代は8世紀の終わりからです。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 640,
     "text": "日本に初めてキリスト教を伝えたのは、ペリーである。",
     "isTrue": false,
     "explanation": "日本にキリスト教を伝えたのは、1549年に来日したフランシスコ・ザビエルです。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 641,
     "text": "「ちょんまげ」は、明治時代になってから広まった髪型である。",
     "isTrue": false,
     "explanation": "ちょんまげは江戸時代の髪型で、明治時代には「散髪脱刀令」などをきっかけに少なくなっていきました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 2
   },
   {
     "id": 642,
     "text": "法隆寺は、豊臣秀吉が建てた寺である。",
     "isTrue": false,
     "explanation": "法隆寺は7世紀のはじめ、聖徳太子（厩戸王）が建てたとされる寺です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 643,
     "text": "ナポレオンは、イギリスの皇帝だった。",
     "isTrue": false,
     "explanation": "ナポレオンはフランスの皇帝です。イギリスとは何度も戦いました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 644,
     "text": "江戸時代の江戸の町では、物はすぐに捨てられ、リサイクルはほとんど行われていなかった。",
     "isTrue": false,
     "explanation": "江戸の町では、古着や紙くず、かまどの灰まで買い取って再利用する仕組みがあり、リサイクルが盛んでした。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 645,
     "text": "第二次世界大戦で日本が降伏したのは、1950年である。",
     "isTrue": false,
     "explanation": "日本は1945年8月にポツダム宣言を受け入れ、降伏しました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 646,
     "text": "『枕草子』を書いたのは、紫式部である。",
     "isTrue": false,
     "explanation": "『枕草子』の作者は清少納言です。紫式部は『源氏物語』を書きました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 647,
     "text": "京都の金閣寺を建てたのは、徳川家康である。",
     "isTrue": false,
     "explanation": "金閣寺（鹿苑寺）は、室町幕府3代将軍の足利義満が建てた別荘がもとになっています。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 648,
     "text": "エジプトのピラミッドは、古代ローマの皇帝たちの墓である。",
     "isTrue": false,
     "explanation": "ピラミッドは古代エジプトの王（ファラオ）の墓と考えられています。古代ローマよりずっと昔に造られました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 649,
     "text": "鎌倉時代の「元寇」で日本に攻めてきたのは、ロシアである。",
     "isTrue": false,
     "explanation": "元寇で攻めてきたのは、モンゴル帝国が中国につくった元の軍です。1274年と1281年の2回攻めてきました。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 650,
     "text": "日本でテレビ放送が始まったのは、明治時代である。",
     "isTrue": false,
     "explanation": "日本でテレビの本放送が始まったのは1953年（昭和28年）です。",
-    "genre": "history"
+    "genre": "history",
+    "difficulty": 1
   },
   {
     "id": 651,
     "text": "ゴボウを野菜としてよく食べる国は、世界ではあまり多くない。",
     "isTrue": true,
     "explanation": "ゴボウを日常的に食べるのは、日本や朝鮮半島、台湾などに限られます。ヨーロッパでは薬草として使われてきました。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 652,
     "text": "しいたけは、日光に当てるとビタミンDが増える。",
     "isTrue": true,
     "explanation": "しいたけに含まれる成分は、紫外線に当たるとビタミンDに変わります。干ししいたけは天日に干すとよいと言われるのはこのためです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 653,
     "text": "レンコンは、ハスの地下茎である。",
     "isTrue": true,
     "explanation": "レンコンはハスの地下にのびた茎がふくらんだものです。穴は、水の中の茎に空気を送るための通り道です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 654,
     "text": "ブロッコリーの食べている部分は、主につぼみの集まりである。",
     "isTrue": true,
     "explanation": "ブロッコリーは花が咲く前のつぼみと茎を食べています。収穫しないでおくと黄色い花が咲きます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 655,
     "text": "サツマイモとジャガイモは、別の科の植物である。",
     "isTrue": true,
     "explanation": "サツマイモはヒルガオ科、ジャガイモはナス科の植物です。食べている部分も、サツマイモは根、ジャガイモは地下の茎です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 656,
     "text": "キウイフルーツは、中国原産の植物をニュージーランドで改良して広まった果物である。",
     "isTrue": true,
     "explanation": "中国の長江流域が原産の植物を、ニュージーランドで品種改良しました。名前はニュージーランドの鳥「キーウィ」にちなんでいます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 657,
     "text": "こんにゃくは、こんにゃく芋から作られる。",
     "isTrue": true,
     "explanation": "こんにゃく芋をすりつぶして、石灰などのアルカリを加えて固めたものがこんにゃくです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 658,
     "text": "玉ねぎを切ると涙が出るのは、切ったときに出る成分が目を刺激するからである。",
     "isTrue": true,
     "explanation": "玉ねぎの細胞が壊れると、目を刺激する成分（催涙因子）ができて空気中に広がり、涙が出ます。冷やしてから切ると出にくくなります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 659,
     "text": "イチゴは、バラ科の植物である。",
     "isTrue": true,
     "explanation": "イチゴはバラ科の植物で、リンゴやモモ、サクランボと同じ仲間です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 660,
     "text": "ナスの原産地は、インドとされている。",
     "isTrue": true,
     "explanation": "ナスはインド東部が原産と考えられていて、日本には奈良時代までに伝わりました。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 3
   },
   {
     "id": 661,
     "text": "牛乳を飲むとおなかがゴロゴロする人がいるのは、牛乳の糖（乳糖）をうまく分解できないためである。",
     "isTrue": true,
     "explanation": "乳糖を分解する酵素が少ない「乳糖不耐」の体質の人がいて、アジアの大人に多いと言われます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 662,
     "text": "日本では、「アイスクリーム」「アイスミルク」「ラクトアイス」は、乳成分の量によって呼び分けることが決められている。",
     "isTrue": true,
     "explanation": "乳成分が多い順に、アイスクリーム、アイスミルク、ラクトアイスと、食品の決まりで分けられています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 663,
     "text": "バナナは、木になる果物である。",
     "isTrue": false,
     "explanation": "バナナの「幹」に見える部分は葉が重なり合ったもの（偽茎）で、植物学的には木ではなく、とても大きな草です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 3
   },
   {
     "id": 664,
     "text": "ホワイトチョコレートには、カカオから取った成分がまったく入っていない。",
     "isTrue": false,
     "explanation": "ホワイトチョコレートには、カカオ豆からとれる油脂（ココアバター）が使われています。茶色いカカオの成分を使っていないので白いのです。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 665,
     "text": "マグロの赤身が赤いのは、血がたくさん残っているからである。",
     "isTrue": false,
     "explanation": "マグロの身の赤い色は、筋肉の中で酸素をたくわえるミオグロビンというたんぱく質の色です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 666,
     "text": "炊いたごはんを冷蔵庫で冷やすと、炊きたてよりやわらかくなる。",
     "isTrue": false,
     "explanation": "ごはんを冷やすと、でんぷんが固くなる（老化する）ため、ぼそぼそと固くなります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 667,
     "text": "玉ねぎは、ネギとまったく関係のない植物である。",
     "isTrue": false,
     "explanation": "玉ねぎもネギも、ニンニクやニラと同じヒガンバナ科ネギ属の植物です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 668,
     "text": "スイカは、木になる実である。",
     "isTrue": false,
     "explanation": "スイカはつる植物で、地面をはうつるに実がなります。畑で育てるため、農業では野菜として扱われます。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 669,
     "text": "卵の白身の中にある白いひも（カラザ）は、ひなになる部分である。",
     "isTrue": false,
     "explanation": "カラザは黄身を卵の真ん中に支えておくためのものです。ひなになるのは、黄身の表面にある小さな白い点（胚）です。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 670,
     "text": "天ぷらは、江戸時代の人々にはまだ食べられていなかった。",
     "isTrue": false,
     "explanation": "天ぷらは江戸時代に屋台の料理として江戸の町で広まり、手軽な食べ物として人気でした。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 671,
     "text": "ゆでたエビが赤いのは、生きているときからその色だからである。",
     "isTrue": false,
     "explanation": "多くのエビは生きているときは灰色や青っぽい色をしていて、加熱すると赤い色素（アスタキサンチン）が現れて赤くなります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 672,
     "text": "コシヒカリなどのふつうのお米ともち米は、炊くと同じようにねばる。",
     "isTrue": false,
     "explanation": "もち米はでんぷんのほとんどがねばりの強いアミロペクチンなので、ふつうのお米（うるち米）よりずっと強くねばります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 673,
     "text": "ごまは、クルミやアーモンドと同じ木の実の仲間である。",
     "isTrue": false,
     "explanation": "ごまはゴマ科の草で、実のさやの中にたくさんの種ができます。食べているのはその種です。クルミやアーモンドのように木になる実ではありません。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 2
   },
   {
     "id": 674,
     "text": "マヨネーズの主な材料は、牛乳と油である。",
     "isTrue": false,
     "explanation": "マヨネーズの主な材料は、卵と油と酢です。卵の成分が、油と酢を混ざった状態に保っています。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 675,
     "text": "ニンジンのオレンジ色は、売る前に着色料で色を付けたものである。",
     "isTrue": false,
     "explanation": "ニンジンのオレンジ色は、もともと含まれているカロテンという色素の色です。カロテンは体の中でビタミンAになります。",
-    "genre": "food"
+    "genre": "food",
+    "difficulty": 1
   },
   {
     "id": 676,
     "text": "将棋の「玉将」と「王将」は、同じ動きをする駒である。",
     "isTrue": true,
     "explanation": "どちらも周り8マスに1マスずつ動ける同じ駒で、ふつうは上手（強い方・目上の方）が王将を使います。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 677,
     "text": "野球のストライクゾーンは、打者の体の大きさや構え方によって変わる。",
     "isTrue": true,
     "explanation": "ストライクゾーンはホームベースの上で、打者の肩と腰の中間からひざの下までと決められているため、打者によって高さが変わります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 678,
     "text": "オリンピックの聖火は、ギリシャのオリンピアで太陽の光を集めて火をつけている。",
     "isTrue": true,
     "explanation": "古代オリンピックが行われたオリンピアで、凹面鏡に太陽の光を集めて火をつける儀式が行われ、開催地へ運ばれます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 679,
     "text": "「ありがとう」の元になった「ありがたし」は、もともと「めったにない」という意味である。",
     "isTrue": true,
     "explanation": "「有り難し」は「有ることが難しい」、つまりめったにないという意味で、そこから感謝の気持ちを表すようになりました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 680,
     "text": "剣道の竹刀は、4本の竹を組み合わせて作られている。",
     "isTrue": true,
     "explanation": "竹刀は4枚の竹を合わせ、つかや弦などで留めて作られています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 681,
     "text": "昔からおなじみの白黒のサッカーボールの模様は、正五角形と正六角形を組み合わせたものである。",
     "isTrue": true,
     "explanation": "正五角形12枚と正六角形20枚を組み合わせて、球に近い形にしています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 682,
     "text": "昔話の『桃太郎』で、桃太郎のお供をするのはイヌ・サル・キジである。",
     "isTrue": true,
     "explanation": "桃太郎はきびだんごを分け与えて、イヌ・サル・キジを家来にし、鬼ヶ島へ向かいます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 683,
     "text": "スキージャンプでは、飛んだ距離だけでなく、飛び方の美しさも点数になる。",
     "isTrue": true,
     "explanation": "スキージャンプの得点は、飛距離に加えて、空中や着地の姿勢を審判がつける「飛型点」などで決まります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 684,
     "text": "柔道の試合では、「一本」を取るとその時点で試合が終わる。",
     "isTrue": true,
     "explanation": "一本は技が完全に決まったことを表し、残り時間があってもその時点で勝ちになります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 685,
     "text": "「猫に小判」と似た意味の「豚に真珠」は、聖書の言葉が元になっている。",
     "isTrue": true,
     "explanation": "「豚に真珠」は、新約聖書の「豚に真珠を投げてはならない」という言葉に由来します。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 3
   },
   {
     "id": 686,
     "text": "ボクシングの階級は、体重によって分けられている。",
     "isTrue": true,
     "explanation": "ボクシングはフライ級やヘビー級など、体重ごとの階級で同じくらいの体重の選手どうしが戦います。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 687,
     "text": "十二支の動物に、ネコは入っていない。",
     "isTrue": true,
     "explanation": "十二支は子（ネズミ）・丑・寅・卯・辰・巳・午・未・申・酉・戌・亥です。ネズミにだまされてネコが入れなかった、という昔話もあります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 688,
     "text": "将棋は、相手の王将を盤から取るまで終わらない。",
     "isTrue": false,
     "explanation": "将棋は、王将が逃げられなくなった（詰み）時点、またはどちらかが「負けました」と投了した時点で終わり、王将を実際に取ることはありません。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 689,
     "text": "夏のオリンピックと冬のオリンピックは、同じ年に開かれる。",
     "isTrue": false,
     "explanation": "1994年のリレハンメル大会から、冬の大会は夏の大会の2年後に開かれるようになりました。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 690,
     "text": "野球のホームランは、打球がフェンスを越えなければ記録されない。",
     "isTrue": false,
     "explanation": "打球がフェンスを越えなくても、打者が止まらずに本塁まで帰ってくれば「ランニングホームラン」になります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 691,
     "text": "ひらがなとカタカナは、どちらも明治時代に作られた文字である。",
     "isTrue": false,
     "explanation": "ひらがなとカタカナは、どちらも漢字をもとに平安時代ごろまでに生まれた文字です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 692,
     "text": "大相撲の勝ち負けは、行司が一人で決め、ほかの人が変えることはできない。",
     "isTrue": false,
     "explanation": "行司の判定に疑問があれば、土俵のまわりの審判（勝負審判）が「物言い」をつけて協議し、判定が変わることもあります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 693,
     "text": "将棋の駒の数は、先手と後手で違う。",
     "isTrue": false,
     "explanation": "将棋の駒は、先手も後手もそれぞれ20枚ずつ、同じ種類と数を使います。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
   },
   {
     "id": 694,
     "text": "競泳の「自由形」は、クロールで泳がなければならないと決まっている。",
     "isTrue": false,
     "explanation": "自由形はどんな泳ぎ方でもかまいません。いちばん速く泳げるので、ほとんどの選手がクロールを選んでいます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 3
   },
   {
     "id": 695,
     "text": "イギリスで「フットボール」と言うと、サッカーのことではない。",
     "isTrue": false,
     "explanation": "イギリスで「フットボール」と言えば、ふつうはサッカーのことです。「サッカー」はアメリカなどでの呼び方です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 696,
     "text": "バドミントンの公式試合で使うシャトルは、すべてプラスチックでできている。",
     "isTrue": false,
     "explanation": "公式試合では、ガチョウやアヒルの羽根を16枚使った「水鳥シャトル」が使われます。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 697,
     "text": "日本の国旗の赤い丸は、旗の真ん中よりも少し上にある。",
     "isTrue": false,
     "explanation": "法律では、日の丸の赤い丸は旗の真ん中（中心）に置くと決められています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 698,
     "text": "囲碁の石は、黒も白も同じ数だけ用意されている。",
     "isTrue": false,
     "explanation": "一般的な碁石は黒が181個、白が180個です。先に打つ黒の方が1個多くなっています。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 2
   },
   {
     "id": 699,
     "text": "「峠」「畑」「凧」は、どれも中国から伝わった漢字である。",
     "isTrue": false,
     "explanation": "この3つは日本で作られた漢字（国字）です。ほかに「働」「込」なども国字です。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 3
   },
   {
     "id": 700,
     "text": "オリンピックのマラソンは、陸上競技場の中だけを何周も走る。",
     "isTrue": false,
     "explanation": "マラソンは主に一般の道路にコースを作って走ります。競技場をスタートやゴールにすることはあります。",
-    "genre": "culture"
+    "genre": "culture",
+    "difficulty": 1
+  },
+  {
+    "id": 701,
+    "text": "ホッキョクグマの毛の下の皮膚は、黒い色をしている。",
+    "isTrue": true,
+    "explanation": "ホッキョクグマの毛は白く見えますが、皮膚は黒っぽい色をしています。黒い皮膚は日光の熱を吸収しやすいと考えられています。",
+    "genre": "animals",
+    "difficulty": 3
+  },
+  {
+    "id": 702,
+    "text": "タコの神経細胞の多くは脳ではなく腕にあり、腕が自分で動きを判断することができる。",
+    "isTrue": true,
+    "explanation": "タコの神経細胞のおよそ3分の2は腕にあり、腕は脳からの細かい指示がなくても、ものをつかむなどの動きをある程度自分で制御できます。",
+    "genre": "animals",
+    "difficulty": 3
+  },
+  {
+    "id": 703,
+    "text": "カモノハシのオスの後ろ足には、毒を出すけづめがある。",
+    "isTrue": true,
+    "explanation": "カモノハシのオスは後ろ足のかかとに毒のけづめを持っています。毒を持つ哺乳類はとても珍しい存在です。",
+    "genre": "animals",
+    "difficulty": 3
+  },
+  {
+    "id": 704,
+    "text": "ナマコの中には、危険を感じると内臓を体の外に吐き出すものがいる。",
+    "isTrue": true,
+    "explanation": "ナマコの仲間には、敵に襲われると内臓を吐き出して気をそらし、その間に逃げるものがいます。吐き出した内臓はのちに再生します。",
+    "genre": "animals",
+    "difficulty": 2
+  },
+  {
+    "id": 705,
+    "text": "ペンギンは海水を飲んでも、余分な塩分を目の上にある腺から外に出すことができる。",
+    "isTrue": true,
+    "explanation": "ペンギンなどの海鳥は、目の上にある「塩類腺」で血液中の余分な塩分を濃い塩水にして、くちばしの先から出しています。",
+    "genre": "animals",
+    "difficulty": 3
+  },
+  {
+    "id": 706,
+    "text": "アヒルの「ガーガー」という鳴き声は、こだま（反響）しない。",
+    "isTrue": false,
+    "explanation": "有名な俗説ですが、実験でアヒルの鳴き声もほかの音と同じように反響することが確かめられています。小さく聞き取りにくいだけです。",
+    "genre": "animals",
+    "difficulty": 3
+  },
+  {
+    "id": 707,
+    "text": "サメの体は、人間と同じように硬い骨でできた骨格で支えられている。",
+    "isTrue": false,
+    "explanation": "サメやエイは「軟骨魚類」で、骨格は硬い骨ではなく、しなやかな軟骨でできています。",
+    "genre": "animals",
+    "difficulty": 2
+  },
+  {
+    "id": 708,
+    "text": "イヌは、主に全身の皮膚から汗をかいて体温を下げている。",
+    "isTrue": false,
+    "explanation": "イヌの汗腺は主に肉球にあり、全身からはほとんど汗をかきません。体温は主に、舌を出してハアハアと息をすることで下げています。",
+    "genre": "animals",
+    "difficulty": 2
+  },
+  {
+    "id": 709,
+    "text": "アリの巣の働きアリは、全員が休まずに働き続けている。",
+    "isTrue": false,
+    "explanation": "研究では、働きアリの中にはほとんど働かないアリもいることがわかっています。よく働くアリが疲れたときに代わりに働く「控え」の役目があると考えられています。",
+    "genre": "animals",
+    "difficulty": 2
+  },
+  {
+    "id": 710,
+    "text": "ヘビは、どの種類もすべて卵を産んで増える。",
+    "isTrue": false,
+    "explanation": "ヘビの中には、おなかの中で卵をかえして子ヘビを産む種類もいます。日本のマムシもその一つです。",
+    "genre": "animals",
+    "difficulty": 3
+  },
+  {
+    "id": 711,
+    "text": "月の直径は、地球の直径のおよそ4分の1である。",
+    "isTrue": true,
+    "explanation": "月の直径は約3,474km、地球は約12,742kmで、月は地球のおよそ4分の1の大きさです。",
+    "genre": "space",
+    "difficulty": 2
+  },
+  {
+    "id": 712,
+    "text": "中性子星の物質は、ティースプーン1杯ほどの量で数億トン以上の重さになる。",
+    "isTrue": true,
+    "explanation": "中性子星は、太陽ほどの質量が直径20km程度に押し縮められた星です。そのためティースプーン1杯分でも数十億トンほどになると計算されています。",
+    "genre": "space",
+    "difficulty": 3
+  },
+  {
+    "id": 713,
+    "text": "木星の表面に見える大きな渦（大赤斑）は、地球がまるごと入るほどの大きさがある。",
+    "isTrue": true,
+    "explanation": "大赤斑は木星の大気の巨大な嵐で、少しずつ小さくなっているものの、今でも地球の直径より大きな幅があります。",
+    "genre": "space",
+    "difficulty": 2
+  },
+  {
+    "id": 714,
+    "text": "宇宙服を着ずに宇宙空間に出ても、体が一瞬で爆発することはない。",
+    "isTrue": true,
+    "explanation": "映画のように体が破裂することはありません。ただし十数秒ほどで意識を失い、長くいれば命にかかわるので非常に危険です。",
+    "genre": "space",
+    "difficulty": 3
+  },
+  {
+    "id": 715,
+    "text": "水星には、地球のような大気がほとんどない。",
+    "isTrue": true,
+    "explanation": "水星は小さくて重力が弱く、太陽にも近いため、大気をほとんど保つことができません。そのため昼と夜の温度差がとても大きくなります。",
+    "genre": "space",
+    "difficulty": 2
+  },
+  {
+    "id": 716,
+    "text": "月は、地球のまわりをちょうど30日で1周している。",
+    "isTrue": false,
+    "explanation": "月が地球のまわりを1周するのは約27.3日です。満月から次の満月までは約29.5日で、どちらもちょうど30日ではありません。",
+    "genre": "space",
+    "difficulty": 2
+  },
+  {
+    "id": 717,
+    "text": "北斗七星は、一晩中まったく同じ向き・同じ位置に見えている。",
+    "isTrue": false,
+    "explanation": "北斗七星は北極星のまわりを、1時間に約15度ずつ反時計回りに回るように見えます。季節によっても見える位置や向きが変わります。",
+    "genre": "space",
+    "difficulty": 2
+  },
+  {
+    "id": 718,
+    "text": "太陽系で輪を持っている惑星は、土星だけである。",
+    "isTrue": false,
+    "explanation": "木星・天王星・海王星にも輪があります。土星の輪は大きく明るいので目立ちますが、ほかの惑星の輪は細く暗いため見えにくいだけです。",
+    "genre": "space",
+    "difficulty": 3
+  },
+  {
+    "id": 719,
+    "text": "国際宇宙ステーション（ISS）は、地球からおよそ4万kmの高さを回っている。",
+    "isTrue": false,
+    "explanation": "ISSが回っているのは地上からおよそ400kmの高さです。東京から大阪くらいの距離を真上に上がった所にあたります。",
+    "genre": "space",
+    "difficulty": 2
+  },
+  {
+    "id": 720,
+    "text": "太陽系で最も多くの衛星（月）が見つかっている惑星は、木星である。",
+    "isTrue": false,
+    "explanation": "一時は木星が最多でしたが、その後の観測で土星の衛星がたくさん見つかり、現在は土星の方が多くなっています。",
+    "genre": "space",
+    "difficulty": 3
+  },
+  {
+    "id": 721,
+    "text": "鉛筆で紙に書いた濃い線は、電気を通す。",
+    "isTrue": true,
+    "explanation": "鉛筆の芯の主な成分である黒鉛は電気を通します。濃く太く書いた線に豆電球と電池をつなぐと、明かりがつくことがあります。",
+    "genre": "science",
+    "difficulty": 2
+  },
+  {
+    "id": 722,
+    "text": "ガリウムという金属は、手のひらにのせておくと体温で溶ける。",
+    "isTrue": true,
+    "explanation": "ガリウムの融点は約30℃なので、手のひらの温度で溶けて液体になります。",
+    "genre": "science",
+    "difficulty": 3
+  },
+  {
+    "id": 723,
+    "text": "家庭の電線の中を電子そのものが進む速さは、カタツムリが歩くより遅いことがある。",
+    "isTrue": true,
+    "explanation": "電気の信号はほぼ光の速さで伝わりますが、電子一つ一つは電線の中で1秒に0.1mm程度しか進まないことがあります。",
+    "genre": "science",
+    "difficulty": 3
+  },
+  {
+    "id": 724,
+    "text": "人の体の中にも、ごくわずかに放射線を出す物質が含まれている。",
+    "isTrue": true,
+    "explanation": "食べ物から取り入れたカリウムのうち、ごく一部は放射線を出すカリウム40です。そのため人の体からもわずかに放射線が出ています。",
+    "genre": "science",
+    "difficulty": 3
+  },
+  {
+    "id": 725,
+    "text": "炭酸飲料のふたを開けると泡が出てくるのは、圧力が下がって溶けていた二酸化炭素が出てくるからである。",
+    "isTrue": true,
+    "explanation": "炭酸飲料は圧力をかけて二酸化炭素を溶かしています。ふたを開けて圧力が下がると、溶けきれなくなった二酸化炭素が泡になって出てきます。",
+    "genre": "science",
+    "difficulty": 2
+  },
+  {
+    "id": 726,
+    "text": "電池は、使わずにしまっておけば、いつまでたっても減らない。",
+    "isTrue": false,
+    "explanation": "電池は使わなくても、中で少しずつ化学反応が進んで電気が減っていきます（自己放電）。そのため電池には使用推奨期限があります。",
+    "genre": "science",
+    "difficulty": 2
+  },
+  {
+    "id": 727,
+    "text": "雷の通り道の温度は、太陽の表面温度よりもずっと低い。",
+    "isTrue": false,
+    "explanation": "雷が通る部分の空気は約3万℃にもなり、太陽の表面温度（約6,000℃）よりずっと高温です。",
+    "genre": "science",
+    "difficulty": 3
+  },
+  {
+    "id": 728,
+    "text": "鉄1kgと綿1kgでは、綿1kgの方が軽い。",
+    "isTrue": false,
+    "explanation": "どちらも1kgなので重さは同じです。綿の方が体積が大きいので、軽く感じるだけです。",
+    "genre": "science",
+    "difficulty": 2
+  },
+  {
+    "id": 729,
+    "text": "電子レンジで温めた食べ物には電磁波が残り、食べると体に害がある。",
+    "isTrue": false,
+    "explanation": "電子レンジのマイクロ波は食べ物の水分子を揺らして熱を生むだけで、食べ物の中に残ることはありません。",
+    "genre": "science",
+    "difficulty": 2
+  },
+  {
+    "id": 730,
+    "text": "食塩（塩化ナトリウム）は、どんなに熱しても溶けて液体になることはない。",
+    "isTrue": false,
+    "explanation": "食塩は約800℃で溶けて液体になります。家庭のガスコンロではそこまで熱くならないだけです。",
+    "genre": "science",
+    "difficulty": 2
+  },
+  {
+    "id": 731,
+    "text": "胃の内側の表面の細胞は、数日ごとに新しく生まれ変わっている。",
+    "isTrue": true,
+    "explanation": "胃の内側の粘膜は強い胃酸にさらされるため、表面の細胞は数日で入れ替わり、常に新しく作られています。",
+    "genre": "body",
+    "difficulty": 2
+  },
+  {
+    "id": 732,
+    "text": "人の体にすむ細菌の数は、人の体をつくる細胞の数と同じくらいか、それより多い。",
+    "isTrue": true,
+    "explanation": "最近の推計では、体内の細菌は約38兆個、人の細胞は約30兆個で、ほぼ同じくらいの数だと考えられています。",
+    "genre": "body",
+    "difficulty": 3
+  },
+  {
+    "id": 733,
+    "text": "大人の頭の重さは、およそ4〜6kgある。",
+    "isTrue": true,
+    "explanation": "大人の頭はおよそ体重の1割ほどで、4〜6kg程度あります。首はボウリングの球ほどの重さをいつも支えています。",
+    "genre": "body",
+    "difficulty": 2
+  },
+  {
+    "id": 734,
+    "text": "目の表面の透明な角膜には、血管がない。",
+    "isTrue": true,
+    "explanation": "角膜は光を通すために透明である必要があり、血管がありません。酸素は主に涙や空気から取り入れています。",
+    "genre": "body",
+    "difficulty": 3
+  },
+  {
+    "id": 735,
+    "text": "手の指の中には、指を曲げ伸ばしする筋肉がなく、腕や手のひらの筋肉が腱を引っ張って動かしている。",
+    "isTrue": true,
+    "explanation": "指には筋肉がほとんどなく、前腕や手のひらにある筋肉が、腱というひもを通して指を動かしています。",
+    "genre": "body",
+    "difficulty": 3
+  },
+  {
+    "id": 736,
+    "text": "人の体で一番力の強い筋肉は、舌である。",
+    "isTrue": false,
+    "explanation": "舌はよく動く筋肉ですが、一番強いわけではありません。何を「強い」とするかにもよりますが、かむときに使う咬筋（こうきん）などの方が大きな力を出します。",
+    "genre": "body",
+    "difficulty": 3
+  },
+  {
+    "id": 737,
+    "text": "盲腸の先にある虫垂は、体の中でまったく何の役にも立っていない。",
+    "isTrue": false,
+    "explanation": "虫垂は以前は不要だと考えられていましたが、免疫に関わったり、腸内細菌をたくわえたりする役目があると考えられるようになっています。",
+    "genre": "body",
+    "difficulty": 3
+  },
+  {
+    "id": 738,
+    "text": "砂糖を食べると子どもが興奮して落ち着きがなくなることは、研究ではっきり確かめられている。",
+    "isTrue": false,
+    "explanation": "多くの研究で、砂糖が子どもの行動を興奮させるという証拠は見つかっていません。周りの大人の思い込みが影響しているとも言われます。",
+    "genre": "body",
+    "difficulty": 3
+  },
+  {
+    "id": 739,
+    "text": "健康な人でも、水をコップ8杯飲まないと必ず脱水になる、と医学的に決まっている。",
+    "isTrue": false,
+    "explanation": "必要な水の量は体の大きさや気温、運動量で変わり、食事からもとっています。「1日8杯」は医学的に決まった量ではありません。",
+    "genre": "body",
+    "difficulty": 2
+  },
+  {
+    "id": 740,
+    "text": "人には「利き手」はあっても、「利き目」はない。",
+    "isTrue": false,
+    "explanation": "多くの人には、ものを見るときに主に使う「利き目」があります。指で輪を作って遠くのものをのぞくと確かめられます。",
+    "genre": "body",
+    "difficulty": 2
+  },
+  {
+    "id": 741,
+    "text": "世界で一番長い川はナイル川とされることが多いが、アマゾン川の方が長いという説もある。",
+    "isTrue": true,
+    "explanation": "川の長さは源流や河口をどこにするかで変わります。一般にはナイル川が最長とされますが、アマゾン川の方が長いとする調査もあります。",
+    "genre": "geography",
+    "difficulty": 2
+  },
+  {
+    "id": 742,
+    "text": "アメリカのアラスカ州は、ロシアから買い取った土地である。",
+    "isTrue": true,
+    "explanation": "アラスカは1867年にアメリカがロシア帝国から720万ドルで買い取りました。",
+    "genre": "geography",
+    "difficulty": 2
+  },
+  {
+    "id": 743,
+    "text": "世界には、海に面していない「内陸国」が40か国以上ある。",
+    "isTrue": true,
+    "explanation": "内陸国はスイス・モンゴル・ボリビアなど40か国以上あります。",
+    "genre": "geography",
+    "difficulty": 3
+  },
+  {
+    "id": 744,
+    "text": "カスピ海の水は、ふつうの海水よりも塩分がうすい。",
+    "isTrue": true,
+    "explanation": "カスピ海は塩水の湖ですが、塩分は約1.2%で、海水（約3.5%）の3分の1ほどです。",
+    "genre": "geography",
+    "difficulty": 3
+  },
+  {
+    "id": 745,
+    "text": "イギリスのロンドンは、北海道の稚内よりも北にある。",
+    "isTrue": true,
+    "explanation": "ロンドンは北緯約51度、稚内は北緯約45度で、ロンドンの方が北にあります。暖流の影響でロンドンは緯度のわりに温暖です。",
+    "genre": "geography",
+    "difficulty": 3
+  },
+  {
+    "id": 746,
+    "text": "イタリアのローマは、日本の鹿児島よりも南にある。",
+    "isTrue": false,
+    "explanation": "ローマは北緯約42度で、北海道の函館とほぼ同じ緯度です。鹿児島（北緯約32度）よりずっと北にあります。",
+    "genre": "geography",
+    "difficulty": 3
+  },
+  {
+    "id": 747,
+    "text": "日本の国土のうち、半分以上は平野である。",
+    "isTrue": false,
+    "explanation": "日本の国土のおよそ4分の3は山地や丘陵地で、平野は4分の1ほどしかありません。",
+    "genre": "geography",
+    "difficulty": 2
+  },
+  {
+    "id": 748,
+    "text": "世界で最も高い所にある首都は、ネパールのカトマンズである。",
+    "isTrue": false,
+    "explanation": "カトマンズの標高は約1,400mです。政府が置かれているボリビアのラパス（約3,600m）やエクアドルのキトの方がずっと高い所にあります。",
+    "genre": "geography",
+    "difficulty": 3
+  },
+  {
+    "id": 749,
+    "text": "南アメリカ大陸で最も面積の大きい国は、アルゼンチンである。",
+    "isTrue": false,
+    "explanation": "南アメリカで最も面積が大きいのはブラジルで、大陸のおよそ半分を占めています。アルゼンチンは2番目です。",
+    "genre": "geography",
+    "difficulty": 2
+  },
+  {
+    "id": 750,
+    "text": "日本の国土の面積は、世界の国の中で上位10位以内に入る。",
+    "isTrue": false,
+    "explanation": "日本の面積は約38万km²で、世界の国の中では60位前後です。",
+    "genre": "geography",
+    "difficulty": 2
+  },
+  {
+    "id": 751,
+    "text": "古代エジプトの女王クレオパトラ7世は、ギリシャ系（マケドニア系）の王家の出身である。",
+    "isTrue": true,
+    "explanation": "クレオパトラが属したプトレマイオス朝は、アレクサンドロス大王の部下だったマケドニア出身の将軍が開いた王朝です。",
+    "genre": "history",
+    "difficulty": 3
+  },
+  {
+    "id": 752,
+    "text": "日本の元号で、最も長く続いたのは昭和である。",
+    "isTrue": true,
+    "explanation": "昭和は1926年から1989年まで、60年以上続きました。日本の元号の中で最も長い元号です。",
+    "genre": "history",
+    "difficulty": 2
+  },
+  {
+    "id": 753,
+    "text": "織田信長は、アフリカ出身とされる家来をそばに置いていた。",
+    "isTrue": true,
+    "explanation": "宣教師が連れてきたアフリカ出身の男性を信長が気に入り、「弥助」と名付けて家来にしたことが記録に残っています。",
+    "genre": "history",
+    "difficulty": 3
+  },
+  {
+    "id": 754,
+    "text": "イギリスのオックスフォード大学は、アステカ帝国の都テノチティトランが築かれるより前から教育を行っていた。",
+    "isTrue": true,
+    "explanation": "オックスフォードでは11世紀末には教育が行われていました。テノチティトランが築かれたのは14世紀です。",
+    "genre": "history",
+    "difficulty": 3
+  },
+  {
+    "id": 755,
+    "text": "第一次世界大戦で、日本はイギリスなどの連合国側として参戦した。",
+    "isTrue": true,
+    "explanation": "日本は日英同盟を理由に連合国側で参戦し、ドイツが持っていた中国の青島などを攻めました。",
+    "genre": "history",
+    "difficulty": 2
+  },
+  {
+    "id": 756,
+    "text": "豊臣秀吉は、征夷大将軍に任命された。",
+    "isTrue": false,
+    "explanation": "秀吉は征夷大将軍にはならず、朝廷の関白・太政大臣として天下を治めました。",
+    "genre": "history",
+    "difficulty": 2
+  },
+  {
+    "id": 757,
+    "text": "江戸時代の「士農工商」という厳しい身分の順番は、今の教科書でもそのまま教えられている。",
+    "isTrue": false,
+    "explanation": "研究が進み、農・工・商の間に厳しい上下関係があったわけではないとわかってきたため、今の教科書では「士農工商」という言い方はあまり使われなくなっています。",
+    "genre": "history",
+    "difficulty": 3
+  },
+  {
+    "id": 758,
+    "text": "ナポレオンは、ワーテルローの戦いに勝って皇帝になった。",
+    "isTrue": false,
+    "explanation": "ナポレオンが皇帝になったのは1804年です。1815年のワーテルローの戦いでは敗れ、その後セントヘレナ島に流されました。",
+    "genre": "history",
+    "difficulty": 2
+  },
+  {
+    "id": 759,
+    "text": "「聖徳太子」という呼び名は、本人が生きていたころから使われていた。",
+    "isTrue": false,
+    "explanation": "「聖徳太子」は亡くなった後に付けられた呼び名で、生前は「厩戸王（うまやとおう）」などと呼ばれていたと考えられています。",
+    "genre": "history",
+    "difficulty": 3
+  },
+  {
+    "id": 760,
+    "text": "室町幕府を開いたのは、足利義満である。",
+    "isTrue": false,
+    "explanation": "室町幕府を開いたのは足利尊氏です。義満は3代将軍で、金閣を建てたことで知られます。",
+    "genre": "history",
+    "difficulty": 2
+  },
+  {
+    "id": 761,
+    "text": "白ワインは、皮の黒いブドウからも作ることができる。",
+    "isTrue": true,
+    "explanation": "ブドウの色は主に皮にあるので、黒ブドウでも皮を除いて果汁だけを発酵させれば白ワインになります。シャンパンにもよく使われる方法です。",
+    "genre": "food",
+    "difficulty": 3
+  },
+  {
+    "id": 762,
+    "text": "わさびのツンとする辛さは、すりおろして細胞が壊れることで生まれる。",
+    "isTrue": true,
+    "explanation": "わさびの細胞の中の成分と酵素が、すりおろして細胞が壊れたときに反応して、辛み成分ができます。細かくすりおろすほど辛くなります。",
+    "genre": "food",
+    "difficulty": 3
+  },
+  {
+    "id": 763,
+    "text": "パプリカとピーマンは、植物としては同じ種類（同じ種）である。",
+    "isTrue": true,
+    "explanation": "パプリカもピーマンも、トウガラシと同じ種を品種改良したものです。肉厚で甘い大型のものがパプリカと呼ばれています。",
+    "genre": "food",
+    "difficulty": 2
+  },
+  {
+    "id": 764,
+    "text": "日本の規格では、乾めんの「そうめん」と「ひやむぎ」は、めんの太さで区別されている。",
+    "isTrue": true,
+    "explanation": "日本農林規格（JAS）では、機械めんの場合、直径1.3mm未満がそうめん、1.3mm以上1.7mm未満がひやむぎとされています。",
+    "genre": "food",
+    "difficulty": 3
+  },
+  {
+    "id": 765,
+    "text": "カリフォルニアロールは、アメリカで生まれた巻き寿司である。",
+    "isTrue": true,
+    "explanation": "カリフォルニアロールはアボカドやカニカマを使った巻き寿司で、生魚になじみのないアメリカの人向けに現地で考え出されました。",
+    "genre": "food",
+    "difficulty": 2
+  },
+  {
+    "id": 766,
+    "text": "日本のしょうゆは、小麦を使わず大豆だけで作るのが一般的である。",
+    "isTrue": false,
+    "explanation": "日本で最も多く作られている「こいくちしょうゆ」は、大豆と小麦をほぼ同じ量使って作ります。大豆が中心の「たまりしょうゆ」もあります。",
+    "genre": "food",
+    "difficulty": 3
+  },
+  {
+    "id": 767,
+    "text": "干ししいたけより生のしいたけの方が、うま味成分のグアニル酸が多い。",
+    "isTrue": false,
+    "explanation": "グアニル酸は、干ししいたけを水で戻して加熱するときに多くできます。干ししいたけが「だし」に使われるのはそのためです。",
+    "genre": "food",
+    "difficulty": 3
+  },
+  {
+    "id": 768,
+    "text": "「中華そば」と「ラーメン」は、まったく違う料理を指す言葉である。",
+    "isTrue": false,
+    "explanation": "「中華そば」はラーメンの古くからの呼び方の一つで、基本的には同じ料理を指します。",
+    "genre": "food",
+    "difficulty": 2
+  },
+  {
+    "id": 769,
+    "text": "日本で最も多く作られているお米の品種は、あきたこまちである。",
+    "isTrue": false,
+    "explanation": "日本で作付けが最も多い品種はコシヒカリで、全体の3分の1ほどを占めています。",
+    "genre": "food",
+    "difficulty": 2
+  },
+  {
+    "id": 770,
+    "text": "日本で売られている生卵は、冷蔵庫に入れるより常温で置いた方が長持ちする。",
+    "isTrue": false,
+    "explanation": "卵は温度が高いと傷みやすくなるので、冷蔵庫で保存する方が長持ちします。パックに書かれた賞味期限も、冷蔵保存を前提にしています。",
+    "genre": "food",
+    "difficulty": 2
+  },
+  {
+    "id": 771,
+    "text": "将棋の「桂馬」は、前にある駒を飛び越えて進むことができる。",
+    "isTrue": true,
+    "explanation": "桂馬は2つ前の左右どちらかに跳ぶように進む駒で、間に駒があっても飛び越えられます。",
+    "genre": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": 772,
+    "text": "ピアノは、もともと「ピアノフォルテ（弱く・強く）」という名前の楽器だった。",
+    "isTrue": true,
+    "explanation": "鍵盤を押す強さで音の強弱をつけられることから「ピアノフォルテ」と名付けられ、略して「ピアノ」と呼ばれるようになりました。",
+    "genre": "culture",
+    "difficulty": 3
+  },
+  {
+    "id": 773,
+    "text": "囲碁では、先に石を打つのは黒の方である。",
+    "isTrue": true,
+    "explanation": "囲碁では黒が先に打ちます。先に打つ方が有利なので、白は「コミ」と呼ばれる点数をもらって調整します。",
+    "genre": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": 774,
+    "text": "「シャボン玉」の「シャボン」は、ポルトガル語で石けんを意味する言葉に由来する。",
+    "isTrue": true,
+    "explanation": "石けんは戦国時代にポルトガル人によって日本に伝わり、ポルトガル語の「sabão（サボン）」から「シャボン」と呼ばれました。",
+    "genre": "culture",
+    "difficulty": 3
+  },
+  {
+    "id": 775,
+    "text": "将棋で同じ局面が何度もくり返される「千日手」になると、その対局は指し直しになる。",
+    "isTrue": true,
+    "explanation": "将棋では同じ局面が4回現れると千日手となり、原則として先手と後手を入れ替えて最初から指し直します。",
+    "genre": "culture",
+    "difficulty": 3
+  },
+  {
+    "id": 776,
+    "text": "サッカーのPK戦では、ゴールキーパーはキッカーとしてボールを蹴ることができない。",
+    "isTrue": false,
+    "explanation": "PK戦のキッカーには、ゴールキーパーも含めた出場選手の誰もがなれます。実際にキーパーが蹴ることもあります。",
+    "genre": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": 777,
+    "text": "テニスで0点を「ラブ」と呼ぶのは、英語の「愛」から付けられたことがはっきりしている。",
+    "isTrue": false,
+    "explanation": "「ラブ」の由来ははっきりしておらず、卵の形が0に似ていることからフランス語の「卵（l'œuf）」がなまったという説などがあります。",
+    "genre": "culture",
+    "difficulty": 3
+  },
+  {
+    "id": 778,
+    "text": "日本のプロ野球の公式戦では、金属バットが使われている。",
+    "isTrue": false,
+    "explanation": "日本のプロ野球では木製バットを使うことが決められています。金属バットは主に高校野球などのアマチュアで使われています。",
+    "genre": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": 779,
+    "text": "『百人一首』に選ばれている歌人は、すべて男性である。",
+    "isTrue": false,
+    "explanation": "百人一首には、小野小町・紫式部・清少納言など、女性の歌人も20人以上選ばれています。",
+    "genre": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": 780,
+    "text": "将棋の「飛車」は、前にある駒を飛び越えて進むことができる。",
+    "isTrue": false,
+    "explanation": "飛車は縦横にどこまでも進めますが、途中に駒があると飛び越えられません。駒を飛び越えられるのは桂馬だけです。",
+    "genre": "culture",
+    "difficulty": 2
   }
 ]

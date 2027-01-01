@@ -3,9 +3,9 @@ import { type AdminQuestionRaw, filterRows, genreRows, questionRows, reviewFlag,
 import type { TriviaCard } from "./game";
 
 const cards: TriviaCard[] = [
-  { id: 1, text: "タコの心臓", isTrue: true, explanation: "", genre: "animals" },
-  { id: 2, text: "月の重さ", isTrue: false, explanation: "", genre: "space" },
-  { id: 3, text: "イカの足", isTrue: false, explanation: "", genre: "animals" },
+  { id: 1, text: "タコの心臓", isTrue: true, explanation: "", genre: "animals", difficulty: 2 },
+  { id: 2, text: "月の重さ", isTrue: false, explanation: "", genre: "space", difficulty: 2 },
+  { id: 3, text: "イカの足", isTrue: false, explanation: "", genre: "animals", difficulty: 2 },
 ];
 
 const raw: AdminQuestionRaw[] = [

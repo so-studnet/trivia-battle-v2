@@ -5,6 +5,7 @@
 do $$ begin
   assert (select count(*) from public.trivia_battle_questions where active) >= 700, '問題データが入っている';
   assert (select text from public.trivia_battle_questions where id = 1) like 'タコ%', '問題文が入っている';
+  assert (select count(*) from public.trivia_battle_questions where difficulty is null) = 0, 'すべての問題に難しさが入っている';
 end $$;
 
 create temp table v (k text primary key, val text);
@@ -91,12 +92,23 @@ do $$ declare j jsonb; begin
 end $$;
 reset role;
 
+-- 対戦開始時の情報に、問題ごとの実際の回答数と正解数が入る（難しさの補正に使う）
+set role anon;
+do $$ declare j jsonb; begin
+  j := public.trivia_battle_deal_info(pg_temp.g('room')::uuid, pg_temp.g('a')::uuid);
+  assert j->'cardStats'->'3' = '[5, 3]', format('問題3: 回答5・正解3 %s', j->'cardStats');
+  assert j->'cardStats'->'5' = '[1, 0]', '問題5: 回答1・正解0';
+  assert j->'cardStats'->'2' is null, '回答のない問題は入らない';
+end $$;
+reset role;
+
 -- 集計ビュー（SQL Editor や AI から読む）
 do $$ declare r record; begin
   select * into r from public.trivia_battle_question_stats where id = 3;
   assert r.answers = 5 and r.correct = 3 and r.correct_rate = 0.6 and r.fool_rate = 0.4, '問題ごとの正答率';
   assert r.offered = 1 and r.picked = 1 and r.pick_rate = 1, '選ばれやすさ';
   assert r.text is not null and r.genre is not null, '問題文とジャンルもいっしょに見られる';
+  assert r.difficulty between 1 and 3, '問題に付けた難しさも見られる';
   select * into r from public.trivia_battle_question_stats where id = 2;
   assert r.offered = 1 and r.picked = 0 and r.pick_rate = 0 and r.answers = 0 and r.correct_rate is null, '選ばれなかった問題';
   assert (select sum(answers) from public.trivia_battle_genre_stats) = 7, 'ジャンルごとの合計';

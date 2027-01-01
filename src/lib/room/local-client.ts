@@ -152,7 +152,14 @@ export function dealInfoOf(db: LocalDb, hostId: string, guestId: string): DealIn
   }
   const keep = (owner: string, opponent: string) =>
     (db.players[owner]?.savedHand ?? []).filter((id) => db.seen[opponent]?.[String(id)] === undefined);
-  return { seenAt, hands: { A: keep(hostId, guestId), B: keep(guestId, hostId) } };
+  // 問題ごとの実際の回答数と正解数（難しさの補正に使う）
+  const cardStats: Record<string, [number, number]> = {};
+  for (const a of Object.values(db.answers)) {
+    const s = (cardStats[String(a.cardId)] ??= [0, 0]);
+    s[0] += 1;
+    if (a.correct) s[1] += 1;
+  }
+  return { seenAt, hands: { A: keep(hostId, guestId), B: keep(guestId, hostId) }, cardStats };
 }
 
 export class LocalRoomClient implements RoomClient {

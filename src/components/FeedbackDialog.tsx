@@ -9,10 +9,13 @@ import { Button, Spinner } from "./ui";
 export function FeedbackDialog({
   session,
   page,
+  preset = "",
   onClose,
 }: {
   session: RoomSession;
   page: string | null;
+  /** 開いたときに入れておく書き出し（例: 「楽しかった：」） */
+  preset?: string;
   onClose: () => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
@@ -27,11 +30,14 @@ export function FeedbackDialog({
     if (page && !d.open) {
       setState("idle");
       setError(null);
+      // 開いたときに書き出しを入れる（書きかけの文があれば残す）
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      if (preset) setMessage((m) => (m.trim() ? m : preset));
       d.showModal();
     } else if (!page && d.open) {
       d.close();
     }
-  }, [page]);
+  }, [page, preset]);
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
