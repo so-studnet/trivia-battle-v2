@@ -688,9 +688,9 @@ function OverPhase({
 /** 試合終了時に、開発者への感想をお願いする */
 function FeedbackAsk({ onFeedback }: { onFeedback: (preset?: string, page?: string) => void }) {
   const reactions = [
-    { emoji: "😆", label: "楽しかった" },
-    { emoji: "🙂", label: "ふつう" },
     { emoji: "😕", label: "いまいち" },
+    { emoji: "🙂", label: "ふつう" },
+    { emoji: "😆", label: "楽しかった" },
   ];
   return (
     <section
